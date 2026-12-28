@@ -1,232 +1,423 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,F,G,C={
-c3f(d){return d.h(0,"done_at")==null?null:B.n.aL(A.bI(d.h(0,"done_at")).cC(A.bI(d.h(0,"created_at"))).a,6e7)},
-AY:function AY(d,e,f){this.c=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,E,H,I,K,L,M,N,C={
+ccJ(d,e){return new C.rc(d,e,null)},
+cc2(d){return new C.uT(d,null)},
+rc:function rc(d,e,f){this.c=d
 this.d=e
 this.a=f},
-aQ2:function aQ2(){},
-aQ3:function aQ3(d,e){this.a=d
-this.b=e},
-aQ1:function aQ1(d){this.a=d},
-aQ4:function aQ4(d,e){this.a=d
-this.b=e},
-aQ5:function aQ5(d,e){this.a=d
-this.b=e},
-aQ6:function aQ6(d,e){this.a=d
-this.b=e},
-aQ7:function aQ7(d,e){this.a=d
-this.b=e},
-aQ8:function aQ8(d){this.a=d},
-aQ_:function aQ_(d,e,f){this.a=d
-this.b=e
-this.c=f},
-aPZ:function aPZ(d,e,f){this.a=d
-this.b=e
-this.c=f},
-aPW:function aPW(d,e,f){this.a=d
-this.b=e
-this.c=f},
-aPV:function aPV(d,e){this.a=d
-this.b=e},
-aPX:function aPX(d){this.a=d},
-aPY:function aPY(d){this.a=d},
-aQ0:function aQ0(d,e,f,g){var _=this
+aBU:function aBU(d){this.a=d},
+aBY:function aBY(d){this.a=d},
+aBZ:function aBZ(d){this.a=d},
+aBX:function aBX(d){this.a=d},
+aBV:function aBV(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
-_.d=g}},D,H
+_.d=g},
+aBW:function aBW(d,e){this.a=d
+this.b=e},
+tN:function tN(d,e,f,g){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.a=g},
+uT:function uT(d,e){this.c=d
+this.a=e},
+azF:function azF(d){this.a=d},
+azG:function azG(d){this.a=d},
+arH(d){var w=0,v=A.o(x.h),u,t,s,r
+var $async$arH=A.k(function(e,f){if(e===1)return A.l(f,v)
+for(;;)switch(w){case 0:s=$.N().b
+s===$&&A.a()
+t=x.z
+r=x.h
+w=3
+return A.e(s.a_("place_feedback",A.I(["p_place",d],x.N,t),t),$async$arH)
+case 3:u=r.a(f)
+w=1
+break
+case 1:return A.m(u,v)}})
+return A.n($async$arH,v)},
+a0A(d){var w=0,v=A.o(x.h),u,t,s,r
+var $async$a0A=A.k(function(e,f){if(e===1)return A.l(f,v)
+for(;;)switch(w){case 0:s=$.N().b
+s===$&&A.a()
+t=x.z
+r=x.h
+w=3
+return A.e(s.a_("place_coach",A.I(["p_place",d],x.N,t),t),$async$a0A)
+case 3:u=r.a(f)
+w=1
+break
+case 1:return A.m(u,v)}})
+return A.n($async$a0A,v)},
+L2(d,e){return C.c9f(d,e)},
+c9f(a1,a2){var w=0,v=A.o(x.D),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
+var $async$L2=A.k(function(a3,a4){if(a3===1){s.push(a4)
+w=t}for(;;)switch(w){case 0:g=$.N()
+f=g.b
+f===$&&A.a()
+l=f.bh("guest_requests").eT("*, bookings(guest_name, guest_phone, rooms(name))").bF("place_id",a1)
+if(a2)l=l.Oa("status",["open","working"])
+f=x.P
+d=A
+w=3
+return A.e((!a2?A.ii(l.fa(l.fe("created_at","gte."+new A.am(Date.now(),0,!1).df(-2592e9).lx().mk())),l.$ti.c):l).dO("created_at",!1).r0(300),$async$L2)
+case 3:r=d.aC(a4,!0,f)
+w=J.bP8(r,new C.arT())?4:5
+break
+case 4:t=7
+k=x.z
+q=A.E(k,f)
+d=j=x.N
+a0=A
+w=10
+return A.e(g.b.a_("request_rooms",A.I(["p_place",a1],j,k),x.R),$async$L2)
+case 10:d,f=a0.aC(a4,!0,f),g=f.length,i=0
+case 11:if(!(i<g)){w=13
+break}p=f[i]
+J.c5(q,J.w(p,"request_id"),p)
+case 12:++i
+w=11
+break
+case 13:o=q
+for(q=r,g=q.length,i=0;i<q.length;q.length===g||(0,A.G)(q),++i){n=q[i]
+m=J.w(o,J.w(n,"id"))
+if(J.w(n,"bookings")==null&&m!=null)J.c5(n,"bookings",A.I(["guest_name",m.h(0,"guest_name"),"rooms",A.I(["name",m.h(0,"room")],j,k)],j,k))}t=2
+w=9
+break
+case 7:t=6
+e=s.pop()
+w=9
+break
+case 6:w=2
+break
+case 9:case 5:u=r
+w=1
+break
+case 1:return A.m(u,v)
+case 2:return A.l(s.at(-1),v)}})
+return A.n($async$L2,v)},
+arT:function arT(){},
+ckL(){return A.oH("repairs","")},
+mr:function mr(d,e,f){this.c=d
+this.d=e
+this.a=f},
+avv:function avv(d){this.a=d},
+avw:function avw(d){this.a=d},
+avi:function avi(d){this.a=d},
+avj:function avj(){},
+avk:function avk(){},
+avn:function avn(){},
+avo:function avo(){},
+avp:function avp(){},
+avq:function avq(){},
+avr:function avr(d){this.a=d},
+avs:function avs(){},
+avt:function avt(){},
+avx:function avx(d){this.a=d},
+avu:function avu(d){this.a=d},
+avl:function avl(){},
+avm:function avm(d,e){this.a=d
+this.b=e},
+avh:function avh(d){this.a=d}},D,G,F
 J=c[1]
 A=c[0]
 B=c[2]
-E=c[30]
-F=c[33]
-G=c[17]
-C=a.updateHolder(c[15],C)
-D=c[52]
-H=c[49]
-C.AY.prototype={
-t(a2){var x,w,v,u,t,s,r,q,p,o=this,n="kind",m=null,l="status",k="created_at",j="items",i="line_nad",h="total_nad",g="started_at",f="working",e="handled_name",d="open",a0=o.c,a1=B.Sh.h(0,a0.h(0,n))
-if(a1==null)a1=B.zq
-x=a0.h(0,"bookings")
-if(x==null){x=y.b
-x=A.E(x,x)}y.B.a(x)
-w=A.bM(x.h(0,"guest_phone"))
-v=A.fU(a1.c,A.bg(a1.b,B.M,m,18),16)
-u=x.h(0,"rooms")
-u=u==null?m:J.w(u,"name")
-t=y.u
-u=A.an(A.b([v,B.br,A.aR(A.j(a1.a+" \xb7 "+A.f(u==null?"":u),m,m,m,m,B.ey,m,m,m),1),A.c3N(a0.h(0,l))],t),B.B,B.t,B.u,0,m)
-x=x.h(0,"guest_name")
-x=A.b([u,B.aE,A.j(A.f(x==null?"":x)+" \xb7 "+A.cv(a0.h(0,k)),m,m,m,m,B.aA,m,m,m),B.aE],t)
-v=y.i
-if(v.b(a0.h(0,j))&&J.i6(v.a(a0.h(0,j)))){u=A.b([],t)
-for(v=J.bi(v.a(a0.h(0,j)));v.p();){s=v.gF()
-r=J.aI(s)
-q=A.j(A.f(r.h(s,"qty"))+" \xd7 "+A.f(r.h(s,"name")),m,m,m,m,B.a_q,m,m,m)
-if(r.h(s,i)==null)r="price?"
-else{r=r.h(s,i)
-p=A.aX("#,##0")
-r="N$ "+p.O(A.ah(r==null?0:r))}u.push(A.an(A.b([new A.cN(1,B.aW,q,m),A.j(r,m,m,m,m,B.ns,m,m,m)],t),B.B,B.t,B.u,0,m))}v=a0.h(0,"body")
-v=B.i.gN(A.b(J.aH(v==null?"":v).split("\n"),y.x))
-r=new A.hn(v,new C.aQ2())
-while(r.p())u.push(A.j(v.gF(),m,m,m,m,E.a_k,m,m,m))
-if(a0.h(0,h)!=null)u.push(A.an(A.b([D.abk,A.j(A.aV(a0.h(0,h)),m,m,m,m,D.ccO,m,m,m)],t),B.B,B.t,B.u,0,m))
-B.i.H(x,u)}else{v=a0.h(0,"body")
-x.push(A.j(v==null?"":v,m,m,m,m,B.ns,m,m,m))}if(a0.h(0,"photo_path")!=null)x.push(new A.cO(B.bZ,m,m,A.dj(D.agn,D.c0z,new C.aQ3(o,a2),m),m))
-if(a0.h(0,"reply")!=null)x.push(new A.I(B.eJ,A.j("Reply: "+A.f(a0.h(0,"reply")),m,m,m,m,B.AH,m,m,m),m))
-x.push(B.aE)
-v=A.b(["Reported "+A.Ka(a0.h(0,k))],y.x)
-if(a0.h(0,g)!=null)v.push("started "+A.Ka(a0.h(0,g)))
-if(a0.h(0,"fix_by")!=null&&J.d(a0.h(0,l),f))v.push("promised by "+A.Ka(a0.h(0,"fix_by")))
-if(a0.h(0,"done_at")!=null){u=A.Ka(a0.h(0,"done_at"))
-r=C.c3f(a0)
-v.push("done "+u+" ("+A.bKz(r==null?0:r)+")")}if(a0.h(0,e)!=null)v.push("by "+A.f(a0.h(0,e)))
-v=B.i.aK(v," \xb7 ")
-u=A.xC(a0)?B.a0:B.aJ
-x.push(A.j(v,m,m,m,m,A.cK(m,m,u,m,m,m,m,m,m,m,m,12,m,m,A.xC(a0)?B.am:m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m))
-if(A.xC(a0))x.push(D.c54)
-if(J.d(a0.h(0,l),d)&&B.n.aL(new A.am(Date.now(),0,!1).cC(A.bI(a0.h(0,k))).a,6e7)>=15)x.push(D.c5G)
-x.push(B.T)
-v=A.b([],t)
-if(J.d(a0.h(0,l),d)){u=A.cg(m,m,D.bZv,m,m,m,m)
-v.push(A.b3(A.j(J.d(a0.h(0,n),"order")?"Preparing":"Working on it",m,m,m,m,m,m,m,m),new C.aQ4(o,a2),u))}if(J.d(a0.h(0,l),f))v.push(A.ca(D.ae_,D.c6g,new C.aQ5(o,a2),A.f3(m,m,m,m,m,m,m,m,m,m,m,B.jj,m,m,m,m,m,m,m,m)))
-if(J.d(a0.h(0,l),d)||J.d(a0.h(0,l),f)){u=A.cg(B.V,m,B.dF,m,m,m,m)
-v.push(A.b3(A.j(J.d(a0.h(0,n),"order")?"Ready / delivered":"Done",m,m,m,m,m,m,m,m),new C.aQ6(o,a2),u))}if((J.d(a0.h(0,l),d)||J.d(a0.h(0,l),f))&&$.mh.n(0,a0.h(0,"place_id")))v.push(A.ca(H.Gf,D.c16,new C.aQ7(o,a2),A.f3(m,m,m,m,m,m,m,m,m,m,m,B.jj,m,m,m,m,m,m,m,m)))
-if(w!=null)v.push(A.ca(F.fG,B.dZ,new C.aQ8(w),A.f3(m,m,m,m,m,m,m,m,m,m,m,B.dk,m,m,m,m,m,m,m,m)))
-x.push(A.bP(B.ac,v,B.ah,8,8))
-return A.aW(new A.I(B.ax,A.P(x,B.aa,B.t,B.u,0,B.y),m),m,m,B.b3,m)},
-v_(d,e){return this.auG(d,e)},
-auG(d,e){var x=0,w=A.o(y.v),v,u=this,t,s,r
-var $async$v_=A.k(function(f,g){if(f===1)return A.l(g,w)
-for(;;)switch(x){case 0:s={}
-r=new A.ae(B.a7,$.a3())
+E=c[23]
+H=c[21]
+I=c[22]
+K=c[29]
+L=c[35]
+M=c[14]
+N=c[47]
+C=a.updateHolder(c[6],C)
+D=c[45]
+G=c[49]
+F=c[15]
+C.rc.prototype={
+au3(d,e){var w,v,u=this,t=null,s={},r=e.toLowerCase()
 s.a=null
-t=e==="working"
-x=3
-return A.e(A.c2(null,null,!0,null,new C.aQ_(s,t,r),d,null,!0,!0,y.e),$async$v_)
-case 3:if(g!==!0||d.e==null){x=1
-break}if(t&&s.a==null&&!J.d(u.c.h(0,"kind"),"order")){A.bo(d,"Choose how long it will take",!0)
-x=1
-break}x=4
-return A.e(A.af(d,new C.aQ0(s,u,e,r),"Guest told"),$async$v_)
-case 4:if(g)u.d.$0()
-case 1:return A.m(v,w)}})
-return A.n($async$v_,w)}}
-var z=a.updateTypes(["x?(u<h,@>)"])
-C.aQ2.prototype={
-$1(d){return!B.p.n(d," \xd7 ")&&!B.p.bD(d,"Total N$")},
-$S:18}
-C.aQ3.prototype={
-$0(){var x=0,w=A.o(y.v),v,u=2,t=[],s=this,r,q,p,o,n,m
-var $async$$0=A.k(function(d,e){if(d===1){t.push(e)
-x=u}for(;;)switch(x){case 0:u=4
-p=s.a.c.h(0,"photo_path")
-o=$.N().b
-o===$&&A.a()
-o=o.ay
-o===$&&A.a()
-x=7
-return A.e(o.bh("request-photos").qG(p,3600),$async$$0)
-case 7:r=e
-p=s.b
-if(p.e==null){x=1
-break}A.c2(null,null,!0,null,new C.aQ1(r),p,null,!0,!0,y.b)
-u=2
-x=6
+if(B.p.n(r,"not visible")||B.p.n(r,"approval"))s.a=new E.fZ(u.c,5,t)
+else if(B.p.n(r,"room(s) have no photo"))s.a=new E.fZ(u.c,3,t)
+else if(B.p.n(r,"photo"))s.a=new E.fZ(u.c,4,t)
+else if(B.p.n(r,"description"))s.a=new E.fZ(u.c,1,t)
+else if(B.p.n(r,"price")||B.p.n(r,"offers"))s.a=new E.fZ(u.c,3,t)
+else if(B.p.n(r,"share")||B.p.n(r,"few travellers")){A.bU8(d,u.d,y.b+u.c)
+return}else{w=B.p.n(r,"request")||B.p.n(r,"problems took")
+v=u.c
+if(w)s.a=new C.mr(v,!1,t)
+else s.a=new C.uT(v,t)}s=A.aK(new C.aBU(s),!1,t,x.z)
+A.K(d,!1).ak(s)},
+t(d){var w=null
+return A.bz(A.bM(A.b([D.ahe],x.p),w,w,w,w,w,w,w,w,D.c6M,w,w),w,new A.bj(new C.aBY(this),new C.aBZ(this),B.bK,w,x.W),w,w)}}
+C.tN.prototype={
+t(d){var w=null,v=A.b([I.uW(A.j(this.c,w,w,w,w,D.ces,w,w,w),B.h4),A.j(this.d,2,w,w,w,B.d8,w,w,w)],x.p),u=this.e
+if(u.length!==0)v.push(A.j(u,1,w,w,w,B.dH,w,w,w))
+return A.aW(new A.J(B.e8,A.P(v,B.Z,B.cH,B.u,0,B.y),w),w,w,w,w)}}
+C.uT.prototype={
+E3(d,e){var w=null,v=A.cJ(A.j(d,w,w,w,w,w,w,w,w),w,130),u=e==null,t=u?w:B.n.aA(A.ac(e))
+return new A.J(K.oJ,A.ao(A.b([v,new A.tk(t,18,w,w),B.bs,A.j(u?"-":A.f(e),w,w,w,w,B.a3,w,w,w)],x.p),B.A,B.t,B.u,0,w),w)},
+t(d){var w=null
+return A.bz(A.bM(A.b([D.aha],x.p),w,w,w,w,w,w,w,w,D.c0k,w,w),w,new A.bj(new C.azF(this),new C.azG(this),A.b([new A.cc("notifications","user_id",A.ek())],x.k),w,x.W),w,w)}}
+C.mr.prototype={
+t(d){return new A.bj(new C.avv(this),new C.avw(this),A.b([new A.cc("guest_requests","place_id",this.c)],x.k),null,x.w)}}
+var z=a.updateTypes(["l0()","aa<@>()"])
+C.aBU.prototype={
+$1(d){var w=this.a.a
+w.toString
+return w},
+$S:20}
+C.aBY.prototype={
+$0(){return C.a0A(this.a.c)},
+$S:62}
+C.aBZ.prototype={
+$3(a3,a4,a5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=null,d="recommended",a0=" in the last 7 days",a1="avg_price",a2="town_avg_price"
+if(a4==null)return G.vP
+w=a4.h(0,"tips")
+if(w==null)w=B.aL
+v=A.aC(w,!0,x.N)
+u=a4.h(0,"occupancy_30")
+if(u==null)u=0
+t=a4.h(0,"town_occupancy_30")
+w=J.d(a4.h(0,d),!0)?B.D4:B.ak
+s=J.d(a4.h(0,d),!0)?B.m8:D.acB
+s=A.bg(s,J.d(a4.h(0,d),!0)?B.Dh:B.W,e,32)
+r=A.j(J.d(a4.h(0,d),!0)?"You are on the Recommended list":"Not on the Recommended list yet",e,e,e,e,B.a3,e,e,e)
+w=A.aW(A.aJ(!1,e,e,e,!0,e,e,e,!0,e,s,e,e,e,e,e,e,!1,e,e,e,e,e,A.j(J.d(a4.h(0,d),!0)?"Keep rooms clean and answer guests fast to stay there.":"You need "+A.f(a4.h(0,"need_for_recommended"))+" more good rating(s) (4 or 5 stars).",e,e,e,e,e,e,e,e),e,r,e,e,e),e,w,e,e)
+s=a4.h(0,"views_30")
+s=A.f(s==null?0:s)
+r=a4.h(0,"views_7")
+r=A.f(r==null?0:r)
+q=a4.h(0,"bookings_30")
+q=A.f(q==null?0:q)
+p=a4.h(0,"bookings_7")
+p=A.f(p==null?0:p)
+o=A.f(u)
+n=t==null?"":"town average "+A.f(t)+"%"
+m=a4.h(0,a1)==null?"-":A.aN(a4.h(0,a1))
+l=a4.h(0,a2)==null?"":"town average "+A.aN(a4.h(0,a2))
+k=a4.h(0,"overall")==null?"-":A.f(a4.h(0,"overall"))+"\u2605"
+j=a4.h(0,"ratings")
+j=A.f(j==null?0:j)
+i=a4.h(0,"service")==null?"-":A.f(a4.h(0,"service"))+"\u2605"
+h=x.p
+h=A.b([w,D.bXn,H.EX(1.35,A.b([new C.tN(s,"travellers looked at your place",r+a0,e),new C.tN(q,"bookings",p+a0,e),new C.tN(o+"%","rooms full",n,e),new C.tN(m,"your average price",l,e),new C.tN(k,"private guest rating",j+" rating(s)",e),new C.tN(i,"service rate","only you see this",e)],h),8,8,170,B.ef,!0),D.bX3],h)
+for(w=this.a,g=0;g<v.length;g=f){f=g+1
+h.push(new A.c1(e,e,e,B.b1,A.aJ(!1,e,e,e,!0,e,e,e,!0,e,A.fU(B.W,A.j(""+f,e,e,e,e,D.cem,e,e,e),14),e,e,e,e,e,new C.aBV(w,a3,v,g),!1,e,e,e,e,e,e,e,A.j(v[g],e,e,e,e,e,e,e,e),e,B.bz,e),e))}h.push(B.S)
+h.push(A.cb(B.xc,D.c5k,new C.aBW(w,a3),e))
+h.push(B.S)
+h.push(D.c4A)
+return A.mS(A.bc(h,e,B.aK,e,B.R,!1),new C.aBX(a5))},
+$S:139}
+C.aBX.prototype={
+$0(){var w=0,v=A.o(x.H),u,t=this
+var $async$$0=A.k(function(d,e){if(d===1)return A.l(e,v)
+for(;;)switch(w){case 0:u=t.a.$0()
+w=1
 break
-case 4:u=3
-m=t.pop()
-q=A.ai(m)
-p=s.b
-if(p.e!=null)A.bo(p,A.fv(q),!0)
-x=6
-break
-case 3:x=2
-break
-case 6:case 1:return A.m(v,w)
-case 2:return A.l(t.at(-1),w)}})
-return A.n($async$$0,w)},
+case 1:return A.m(u,v)}})
+return A.n($async$$0,v)},
 $S:1}
-C.aQ1.prototype={
-$1(d){var x=null
-return A.uJ(x,x,A.a4V(A.zp(this.a,x,x,B.eK,x,!1,x,x,x)),x,x,x,x,B.i2,x,x,x)},
-$S:151}
-C.aQ4.prototype={
-$0(){return this.a.v_(this.b,"working")},
+C.aBV.prototype={
+$0(){var w=this
+return w.a.au3(w.b,w.c[w.d])},
 $S:0}
-C.aQ5.prototype={
-$0(){return this.a.v_(this.b,"working")},
+C.aBW.prototype={
+$0(){var w=this.a
+return A.bU8(this.b,w.d,y.b+w.c)},
 $S:0}
-C.aQ6.prototype={
-$0(){return this.a.v_(this.b,"done")},
+C.azF.prototype={
+$0(){return C.arH(this.a.c)},
+$S:62}
+C.azG.prototype={
+$3(a0,a1,a2){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="overall",i="clean",h="service",g="comfort",f="value",e="avg_fix_minutes",d="disliked"
+if(a1==null)return G.vP
+w=a1.h(0,"items")
+if(w==null)w=B.aL
+v=A.aC(w,!0,x.P)
+w=a1.h(0,"count")
+w=A.f(w==null?0:w)
+u=a1.h(0,"happy_pct")
+w=A.j(w+" rating(s) \xb7 "+A.f(u==null?"-":u)+"% happy guests",k,k,k,k,B.bM,k,k,k)
+u=this.a
+t=u.E3("Overall",a1.h(0,j))
+s=u.E3("Clean",a1.h(0,i))
+r=u.E3("Service rate",a1.h(0,h))
+q=u.E3("Comfort",a1.h(0,g))
+u=u.E3("Value for money",a1.h(0,f))
+p=a1.h(0,"complaints_90")
+p=A.f(p==null?0:p)
+o=a1.h(0,e)==null?"":" \xb7 fixed in "+A.f(a1.h(0,e))+" min on average"
+n=x.p
+o=A.aW(new A.J(B.cd,A.P(A.b([w,B.S,t,s,r,q,u,B.k2,A.j("Complaints (last 90 days): "+p+o,k,k,k,k,k,k,k,k)],n),B.Z,B.t,B.u,0,B.y),k),k,k,k,k)
+p=v.length
+o=A.b([D.bWP,B.ai,o,new A.c8("What guests said ("+p+")",k,k)],n)
+if(p===0)o.push(D.c8J)
+for(w=x.s,m=0;m<p;++m){l=v[m]
+u=l.h(0,j)
+u=J.Df(u==null?5:u,2)?B.b4:k
+t=A.hg(l.h(0,j))
+s=l.h(0,"guest")
+s=A.f(s==null?"Guest":s)
+t=A.b([A.ao(A.b([new A.tk(t,18,k,k),B.bs,new A.cH(1,B.aU,A.j(s+(l.h(0,"room")==null?"":" \xb7 "+A.f(l.h(0,"room"))),k,k,k,k,B.a3,k,k,k),k),A.j(A.as(l.h(0,"at")),k,k,k,k,B.ax,k,k,k)],n),B.A,B.t,B.u,0,k)],n)
+if(l.h(0,"liked")!=null)B.i.H(t,A.b([B.aA,A.ao(A.b([D.agC,B.cv,new A.cH(1,B.aU,A.j(l.h(0,"liked"),k,k,k,k,k,k,k,k),k)],n),B.Z,B.t,B.u,0,k)],n))
+if(l.h(0,d)!=null)B.i.H(t,A.b([B.aA,A.ao(A.b([D.afY,B.cv,new A.cH(1,B.aU,A.j(l.h(0,d),k,k,k,k,L.AF,k,k,k),k)],n),B.Z,B.t,B.u,0,k)],n))
+if(l.h(0,i)!=null||l.h(0,h)!=null){s=A.b([],w)
+if(l.h(0,i)!=null)s.push("clean "+A.f(l.h(0,i)))
+if(l.h(0,h)!=null)s.push("service "+A.f(l.h(0,h)))
+if(l.h(0,g)!=null)s.push("comfort "+A.f(l.h(0,g)))
+if(l.h(0,f)!=null)s.push("value "+A.f(l.h(0,f)))
+t.push(new A.J(B.dP,A.j(B.i.aK(s," \xb7 "),k,k,k,k,B.ax,k,k,k),k))}o.push(new A.c1(u,k,k,B.b1,new A.J(B.av,A.P(t,B.Z,B.t,B.u,0,B.y),k),k))}return A.bc(o,k,B.aK,k,B.R,!1)},
+$S:113}
+C.arT.prototype={
+$1(d){return d.h(0,"bookings")==null},
+$S:3}
+C.avv.prototype={
+$0(){return C.L2(this.a.c,!1)},
+$S:13}
+C.avw.prototype={
+$3(a5,a6,a7){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e="Guest orders",d="Complaints & requests",a0="To attend",a1="Being fixed",a2=this.a,a3=J.d0(a6,new C.avi(a2)),a4=A.O(a3,a3.$ti.i("z.E"))
+a3=A.af(a4).i("ai<1>")
+w=a3.i("z.E")
+v=A.O(new A.ai(a4,new C.avj(),a3),w)
+B.i.e9(v,new C.avk())
+u=A.O(new A.ai(a4,new C.avn(),a3),w)
+B.i.e9(u,new C.avo())
+t=A.O(new A.ai(a4,new C.avp(),a3),w)
+B.i.e9(t,new C.avq())
+s=new A.ai(u,A.cqo(),A.af(u).i("ai<1>")).gv(0)
+w=Date.now()
+r=A.aV("yyyy-MM-dd").O(new A.am(w,0,!1))
+w=A.af(t)
+q=new A.ai(t,new C.avr(r),w.i("ai<1>")).gv(0)
+p=x.t
+o=p.i("ai<z.E>")
+n=A.O(new A.ai(new A.dt(new A.az(t,F.cqn(),w.i("az<1,x?>")),p),new C.avs(),o),o.i("z.E"))
+m=n.length===0?f:B.n.aA(B.i.ik(n,new C.avt())/n.length)
+l=new C.avx(a7)
+w=a2.d
+p=A.j(w?e:d,f,f,f,f,f,f,f,f)
+o=w?e:d
+k=B.yM.h(0,w?"orders":"requests")
+k.toString
+j=x.p
+k=A.b([A.nM(o,k)],j)
+o=w?"New":a0
+i=v.length
+h=w?"Being prepared":a1
+h=A.b([new A.bs(o+" "+i,B.aD,B.aT,f),new A.bs(h+" "+u.length,B.V,B.ak,f)],j)
+if(w)h.push(new A.bs("Today "+A.aN(new A.ai(a4,new C.avu(r),a3).dz(0,0,new C.avl())),B.V,B.ak,f))
+if(s>0)h.push(new A.bs("Late "+s,B.a_,B.b4,f))
+h.push(new A.bs("Done today "+q,B.V,B.ak,f))
+if(m!=null)h.push(new A.bs("Average fix "+A.bL5(m),B.aI,B.e6,f))
+a3=A.bH(B.ac,h,B.ad,4,6)
+o=w?"New":a0
+o=A.lZ(o+" ("+v.length+")")
+i=w?"Preparing":a1
+i=A.lZ(i+" ("+u.length+")")
+h=w?"Delivered":"Attended"
+p=A.bM(k,f,f,new A.AM(A.P(A.b([new A.J(B.en,a3,f),A.Hs(f,f,!1,f,f,f,f,A.b([o,i,A.lZ(h+" ("+t.length+")")],j))],j),B.A,B.t,B.u,0,B.y),D.c_o,f),f,f,f,f,f,p,f,f)
+h=A.b([],j)
+if(!w)h.push(A.aW(new A.J(B.av,A.P(A.b([D.c2w,A.dj(D.m9,D.c0r,new C.avm(a2,a5),f)],j),B.Z,B.t,B.u,0,B.y),f),f,B.ak,D.a9E,f))
+if(v.length===0)h.push(new A.cr(B.ko,w?"No new orders.":"Nothing to attend. Well done!",f,f))
+for(a2=v.length,g=0;g<v.length;v.length===a2||(0,A.G)(v),++g)h.push(new A.J(B.en,new F.B_(v[g],a7,f),f))
+a2=A.bc(h,f,B.a1,f,B.R,!1)
+a3=l.$2(u,w?"No orders being prepared.":"Nothing being fixed right now.")
+return A.uH(A.bz(p,f,A.ww(A.b([a2,a3,l.$2(t,w?"No orders delivered in the last 30 days.":"Nothing attended in the last 30 days.")],j)),f,f),0,3)},
+$S:987}
+C.avi.prototype={
+$1(d){return this.a.d?J.d(d.h(0,"kind"),"order"):!J.d(d.h(0,"kind"),"order")},
+$S:3}
+C.avj.prototype={
+$1(d){return J.d(d.h(0,"status"),"open")},
+$S:3}
+C.avk.prototype={
+$2(d,e){var w="created_at"
+return J.h5(d.h(0,w),e.h(0,w))},
+$S:49}
+C.avn.prototype={
+$1(d){return J.d(d.h(0,"status"),"working")},
+$S:3}
+C.avo.prototype={
+$2(d,e){var w=A.xD(e)?1:0
+return w-(A.xD(d)?1:0)},
+$S:49}
+C.avp.prototype={
+$1(d){return J.d(d.h(0,"status"),"done")||J.d(d.h(0,"status"),"cancelled")},
+$S:3}
+C.avq.prototype={
+$2(d,e){var w,v="updated_at",u=e.h(0,"done_at")
+if(u==null)u=e.h(0,v)
+w=d.h(0,"done_at")
+return J.h5(u,w==null?d.h(0,v):w)},
+$S:49}
+C.avr.prototype={
+$1(d){var w
+if(d.h(0,"done_at")!=null){w=A.bL(d.h(0,"done_at")).eR()
+w=A.aV("yyyy-MM-dd").O(w)===this.a}else w=!1
+return w},
+$S:3}
+C.avs.prototype={
+$1(d){return d>=0},
+$S:84}
+C.avt.prototype={
+$2(d,e){return d+e},
+$S:216}
+C.avx.prototype={
+$2(d,e){var w,v,u,t,s=null
+if(d.length===0)w=new A.cr(B.ko,e,s,s)
+else{w=A.b([],x.p)
+for(v=d.length,u=this.a,t=0;t<d.length;d.length===v||(0,A.G)(d),++t)w.push(new F.B_(d[t],u,s))
+w=A.bc(w,s,B.av,s,B.R,!1)}return w},
+$S:988}
+C.avu.prototype={
+$1(d){var w=A.bL(d.h(0,"created_at")).eR()
+return A.aV("yyyy-MM-dd").O(w)===this.a&&!J.d(d.h(0,"status"),"cancelled")},
+$S:3}
+C.avl.prototype={
+$2(d,e){var w=e.h(0,"total_nad")
+return d+A.ap(w==null?0:w)},
+$S:47}
+C.avm.prototype={
+$0(){return A.Ko(this.b,C.cqm(),new C.avh(this.a),x.z)},
 $S:0}
-C.aQ7.prototype={
-$0(){var x=0,w=A.o(y.v),v,u=this,t,s,r
-var $async$$0=A.k(function(d,e){if(d===1)return A.l(e,w)
-for(;;)switch(x){case 0:x=3
-return A.e(A.oG("team",""),$async$$0)
-case 3:t=u.b
-if(t.e==null){x=1
-break}A.kx("team")
-s=u.a
-r=s.c
-x=4
-return A.e(G.K7(t,r.h(0,"place_id"),r),$async$$0)
-case 4:if(e)s.d.$0()
-case 1:return A.m(v,w)}})
-return A.n($async$$0,w)},
-$S:1}
-C.aQ8.prototype={
-$0(){return A.e7(A.cu("tel:"+this.a,0,null),B.c1)},
-$S:0}
-C.aQ_.prototype={
-$1(d){return new A.dn(new C.aPZ(this.a,this.b,this.c),null)},
-$S:12}
-C.aPZ.prototype={
-$2(d,e){var x,w,v,u,t=null,s=this.b,r=A.j(s?"How long will it take?":"Mark as done",t,t,t,t,t,t,t,t),q=y.u,p=A.b([],q)
-if(s){x=A.b([],q)
-for(w=this.a,v=0;v<7;++v){u=D.b8J[v]
-x.push(A.d1(t,A.j(u===1440?"Tomorrow":A.bKz(u),t,t,t,t,t,t,t,t),t,new C.aPW(w,e,u),w.a===u,t,t))}B.i.H(p,A.b([D.cai,B.T,A.bP(B.ac,x,B.ah,6,6),B.ai],q))}p.push(A.ao(t,B.O,!1,t,!0,B.D,t,A.aq(),this.c,t,t,t,t,t,2,A.ap(t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,s?'Message to the guest (optional), e.g. "The plumber is coming"':"Message to the guest (optional)",t,t,t,t,t,t,t,t,t,!0,!0,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t),B.C,!0,t,!0,t,!1,t,B.Q,t,t,t,t,t,t,500,t,3,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,B.L,t,t,t,t,t,t,t,t,t,t,t,t,!0,B.I,t,B.P,t,t,t,t))
-p=A.dw(A.P(p,B.a_,B.t,B.a3,0,B.y),t,B.C,t,t,t,B.R)
-return A.cl(A.b([A.b5(B.aX,t,t,new C.aPX(d),t,t),A.b3(B.fR,new C.aPY(d),A.cg(t,t,B.dk,t,t,t,t))],q),t,p,t,r)},
-$S:28}
-C.aPW.prototype={
-$1(d){return this.b.$1(new C.aPV(this.a,this.c))},
-$S:4}
-C.aPV.prototype={
-$0(){return this.a.a=this.b},
-$S:0}
-C.aPX.prototype={
-$0(){A.K(this.a,!1).U(!1)
-return null},
-$S:0}
-C.aPY.prototype={
-$0(){A.K(this.a,!1).U(!0)
-return null},
-$S:0}
-C.aQ0.prototype={
-$0(){var x=this,w=x.b.c.h(0,"id"),v=B.p.aj(x.d.a.a),u=x.a.a,t=$.N().b
-t===$&&A.a()
-return t.a2("update_guest_request",A.J(["p_request",w,"p_status",x.c,"p_reply",v,"p_minutes",u],y.w,y.b),y.v)},
-$S:1};(function installTearOffs(){var x=a._static_1
-x(C,"cpN","c3f",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.AY,A.a5)
-w(A.h7,[C.aQ2,C.aQ1,C.aQ_,C.aPW])
-w(A.jf,[C.aQ3,C.aQ4,C.aQ5,C.aQ6,C.aQ7,C.aQ8,C.aPV,C.aPX,C.aPY,C.aQ0])
-x(C.aPZ,A.k4)})()
-A.kw(b.typeUniverse,JSON.parse('{"AY":{"a5":[],"i":[]}}'))
-var y={x:A.a9("F<h>"),u:A.a9("F<i>"),i:A.a9("B<@>"),B:A.a9("u<@,@>"),w:A.a9("h"),e:A.a9("L"),b:A.a9("@"),v:A.a9("~")};(function constants(){var x=a.makeConstList
-D.c81=new A.p("Total",B.a4,null,null,null,null)
-D.abk=new A.cN(1,B.aW,D.c81,null)
-D.ae_=new A.a6(B.pr,18,null,null,null)
-D.agn=new A.a6(E.Fv,null,null,null,null)
-D.b8J=x([10,15,30,60,120,240,1440],A.a9("F<x>"))
-D.bZv=new A.M(120,44)
-D.c0z=new A.p("See photo",null,null,null,null,null)
-D.c16=new A.p("Give to employee",null,null,null,null,null)
-D.c54=new A.p("LATE: the guest is waiting. Fix it or give a new time.",B.dl,null,null,null,null)
-D.c5G=new A.p("Not answered for more than 15 minutes.",B.dl,null,null,null,null)
-D.c6g=new A.p("New time",null,null,null,null,null)
-D.cai=new A.p("The guest sees this time.",B.a9,null,null,null,null)
-D.ccO=new A.H(!0,B.V,null,null,null,null,16,B.am,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["rKeDo+fTnH9Qr1LI6t3KjqDqh8w="]=a.current})($__dart_deferred_initializers__);
+C.avh.prototype={
+$0(){A.ky("repairs")
+return M.cfV(this.a.c)},
+$S:z+0};(function installTearOffs(){var w=a._static_0
+w(C,"cqm","ckL",1)})();(function inheritance(){var w=a.inheritMany
+w(A.a5,[C.rc,C.tN,C.uT,C.mr])
+w(A.h7,[C.aBU,C.aBZ,C.azG,C.arT,C.avw,C.avi,C.avj,C.avn,C.avp,C.avr,C.avs,C.avu])
+w(A.jh,[C.aBY,C.aBX,C.aBV,C.aBW,C.azF,C.avv,C.avm,C.avh])
+w(A.k5,[C.avk,C.avo,C.avq,C.avt,C.avx,C.avl])})()
+A.kx(b.typeUniverse,JSON.parse('{"rc":{"a5":[],"i":[]},"uT":{"a5":[],"i":[]},"tN":{"a5":[],"i":[]},"mr":{"a5":[],"i":[]}}'))
+var y={b:"https://osksalote.github.io/roomnow-app/?place="}
+var x=(function rtii(){var w=A.a9
+return{R:w("z<@>"),k:w("F<cc>"),s:w("F<h>"),p:w("F<i>"),D:w("B<u<h,@>>"),w:w("bj<B<u<h,@>>>"),W:w("bj<u<h,@>?>"),P:w("u<h,@>"),N:w("h"),t:w("dt<x>"),z:w("@"),h:w("u<h,@>?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+D.a9E=new A.ab(12,12,12,0)
+D.acB=new A.a1(57900,"MaterialIcons",!1)
+D.m9=new A.a6(N.kl,null,null,null,null)
+D.adr=new A.a1(58969,"MaterialIcons",!1)
+D.afY=new A.a6(D.adr,16,B.a_,null,null)
+D.ads=new A.a1(58972,"MaterialIcons",!1)
+D.agC=new A.a6(D.ads,16,B.V,null,null)
+D.aha=new A.hw("Guest feedback","What guests said after their stay. Only you see it, not other guests.",null)
+D.ahe=new A.hw("Grow my business","How many people looked at your place and booked, compared with the town. Tips to get more guests.",null)
+D.c0K=new A.p("Only you, your manager and the guest see this. Not the public, not other guesthouses.",B.a_p,null,null,null,null)
+D.abs=new A.cH(1,B.aU,D.c0K,null)
+D.bjR=w([B.G1,B.cv,D.abs],x.p)
+D.bWP=new A.ob(B.bq,B.t,B.u,B.A,null,B.y,null,0,D.bjR,null)
+D.bX3=new A.c8("What to do now",null,null)
+D.bXn=new A.c8("Last 30 days",null,null)
+D.c_o=new A.M(1/0,96)
+D.c0k=new A.p("Guest feedback (private)",null,null,null,null,null)
+D.c0r=new A.p("Open the Repairs list",null,null,null,null,null)
+D.c2w=new A.p("What guests report during their stay: things not working and damage. Orders are on their own list. Answer fast and tell the guest how long it will take. Repairs also go on the Repairs list, where you choose who fixes them and record the cost.",B.ht,null,null,null,null)
+D.c4A=new A.p("Fair for everyone: NamStay changes the order of guesthouses every day, and places with fewer recent bookings are shown first. Good private ratings put you on the Recommended list. Your numbers are private: only you and your manager see them.",B.ax,null,null,null,null)
+D.c5k=new A.p("Share my NamStay link",null,null,null,null,null)
+D.c6M=new A.p("Grow my business",null,null,null,null,null)
+D.c8J=new A.p("No feedback yet. Guests are asked for it when they check out.",B.a9,null,null,null,null)
+D.cem=new A.H(!0,B.M,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.ces=new A.H(!0,B.W,null,null,null,null,24,B.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["PjsouP/aCDJmW2qunxWZfq0gIlE="]=a.current})($__dart_deferred_initializers__);

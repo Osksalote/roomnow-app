@@ -1,7 +1,19 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
+y0(d){var x=0,w=A.o(y.g),v,u,t
+var $async$y0=A.k(function(e,f){if(e===1)return A.l(f,w)
+for(;;)switch(x){case 0:u=$.N().b
+u===$&&A.a()
+t=A
+x=3
+return A.e(u.bh("rooms").fY().bF("place_id",d).dO("sort",!0).dO("name",!0),$async$y0)
+case 3:v=t.aC(f,!0,y.a)
+x=1
+break
+case 1:return A.m(v,w)}})
+return A.n($async$y0,w)}}
 A=c[0]
-B=c[35]
-var z=a.updateTypes([]);(function constants(){B.Fw=new A.a0(58571,"MaterialIcons",!1)
-B.nm=new A.p("Done",null,null,null,null,null)})()};
-(a=>{a["7YR98NR/jsAj28E2cLZ+5fQh/L8="]=a.current})($__dart_deferred_initializers__);
+B=a.updateHolder(c[24],B)
+var z=a.updateTypes([])
+var y={g:A.a9("B<u<h,@>>"),a:A.a9("u<h,@>")}};
+(a=>{a["12MxqYuJ8FeGpWrmwvyNwHVIiXE="]=a.current})($__dart_deferred_initializers__);
