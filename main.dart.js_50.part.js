@@ -1,166 +1,109 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,F,C,D,B={
-a6e(d,e,f){var x=A.b([],y.l),w=new C.a6U(f,D.ST,e,null,!1,null)
-return new B.a6d(d,x,w,new B.aJ3())},
-W_:function W_(d,e,f){this.a=d
-this.b=e
-this.c=f},
-ah0:function ah0(d,e,f,g,h){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h},
-a6d:function a6d(d,e,f,g){var _=this
-_.d=d
-_.x=e
-_.a=f
-_.b=g
-_.c=null},
-aJ3:function aJ3(){},
-BB(d){var x=new C.y9(d,1,D.uD)
-return new C.aaG(x,x,x,x,x,x)}},E
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,D,E,B={
+cdF(d,e){return new B.v2(e,d,null)},
+v2:function v2(d,e,f){this.c=d
+this.d=e
+this.a=f},
+V5:function V5(d){var _=this
+_.d=null
+_.e=d
+_.c=_.a=null},
+bbV:function bbV(d){this.a=d},
+bbU:function bbU(d,e){this.a=d
+this.b=e},
+bbW:function bbW(){},
+bbP:function bbP(d,e){this.a=d
+this.b=e},
+bbQ:function bbQ(d){this.a=d},
+bbT:function bbT(d,e){this.a=d
+this.b=e},
+bbR:function bbR(d){this.a=d},
+bbS:function bbS(d,e){this.a=d
+this.b=e}},C
 J=c[1]
 A=c[0]
-F=c[2]
-C=c[19]
-D=c[40]
-B=a.updateHolder(c[16],B)
-E=c[46]
-B.W_.prototype={}
-B.ah0.prototype={}
-B.a6d.prototype={
-aLf(d,e,f,g,h){var x,w,v,u
-if(this.a.gr7()){x=this.gx7()
-x.toString
-w=d.b
-w.hA()
-v=A.f1()
-v.B_(-1.5707963267948966)
-u=x.a
-v.dB(f-h+x.b-u,g+u-x.d,0,1)
-w.uF(v)
-e.hv(d)
-w.rk()}else{x=e.a
-w=x.c
-x=x.d
-e.a=new C.fD(f,g,w,x)
-e.hv(d)}},
-a_R(b6,b7){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3=this,b4=null,b5=b3.gx7()
-b5.toString
-x=b3.a
-w=x.gr7()
-v=w?b3.gfE().a:b3.gfE().b
-u=w?b5.gcV():b5.b+b5.d
-t=w?b3.gfE().b-(b5.b+b5.d):b3.gfE().a-b5.gcV()
-s=new C.ff(0,t,0,1/0)
-r=b5.b
-q=b5.d
-p=r+q
-o=x.gr7()?new C.ff(0,b3.gfE().b-p,0,b3.gfE().a-b5.gcV()):new C.ff(0,b3.gfE().a-b5.gcV(),0,b3.gfE().b-p)
-n=C.c0A()
-p=b6.a
-m=A.jP(b4,b4,b4,y.t,y.C)
-l=A.b([n],y.c)
-k=new C.it(b4,b4,m,p).ahN(l)
-j=b3.d.$1(k)
-for(m=J.aH(j),l=y.u,i=b3.x,h=y.j,x=x.a,g=u-q,f=u-b5.a,b5=v-u,e=b4,d=e,a0=d,a1=0,a2=0;a2<m.gv(j);){a3=m.h(j,a2)
-if(a0==null){a4=b3.c
-a4=a4==null?b4:a4.cx
-if(a4==null)a4=x
-if(b7==null)a5=b4
-else{a6=b7+1
-a5=b7
-b7=a6}a7=C.c__(p,a5,a4)
-a8=a7.a01()
-a4=a8.e
-a5=new A.bU("0 Tr ")
-a4.dt(a5.gv(0))
-F.a0.f8(a4.a,a4.b,a5)
-a4.b=a4.b+a5.gv(0)
-a0=k.aWq(a8,a7)
-d=v-(w?g:r)
-a1=w?f:q
-i.push(new B.ah0(a0,s,o,d,A.b([],h)))}a4=l.b(a3)
-if(a4&&a3.gp_()){if(e!=null){a3.x9(e)
-e=b4}a9=a3.hA().bJ()}else a9=b4
-a3.h9(a0,s,!1)
-b0=a4&&a3.gp_()
-d.toString
-a5=a3.a.d
-b1=b4
-if(d-a5<a1){if(a5<=b5&&!b0){a0=b1
-continue}if(!b0)throw A.r(A.ex("Widget won't fit into the page as its height ("+A.f(a5)+") exceed a page height ("+A.f(b5)+"). You probably need a SpanningWidget or use a single page layout"))
-if(a9!=null)a3.hA().h0(a9)
-b2=new C.ff(0,t,0,d-a1)
-a3.h9(a0,b2,!1)
-e=a3.hA()
-F.i.gaD(i).e.push(new B.W_(a3,b2,e.bJ()))
-if(!a3.gwu())++a2
-a0=b1
-continue}a5=F.i.gaD(i)
-a4=a4&&b0?a3.hA().bJ():b4
-a5.e.push(new B.W_(a3,s,a4))
-d-=a3.a.d;++a2}},
-ajr(b8){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6=this,b7=b6.gx7()
-b7.toString
-x=b6.a
-w=x.gr7()
-v=w?b6.gfE().a:b6.gfE().b
-if(w)b6.gfE()
-else b6.gfE()
-u=w?b7.gcV():b7.b+b7.d
-if(!w)b7.gcV()
-for(t=b6.x,s=t.length,r=b7.a,q=y.u,x=x.a,p=y.v,o=b7.d,b7=b7.b,n=u-o,m=u-r,l=0;l<t.length;t.length===s||(0,A.G)(t),++l){k=t[l]
-j=v-(w?n:b7)
-i=w?m:o
-for(h=k.e,g=h.length,f=k.a,e=0,d=0,a0=null,a1=0;a2=h.length,a1<a2;h.length===g||(0,A.G)(h),++a1){a3=h[a1]
-a4=a3.a
-a5=p.b(a4)?a4.d:0
-if(a5>0){e+=a5
-a0=a4}else{if(q.b(a4)&&a4.gp_()){a2=a3.c
-a2.toString
-a4.hA().h0(a2)}a4.h9(f,a3.b,!1)
-d+=a4.a.d}}a6=Math.max(0,j-i-d)
-a7=e>0?a6/e:0/0
-for(a8=0,a1=0;g=h.length,a1<g;h.length===a2||(0,A.G)(h),++a1){a3=h[a1]
-a4=a3.a
-g=p.b(a4)
-a5=g?a4.d:0
-a9=g?a4.e:D.ER
-if(a5>0){b0=a4===a0?a6-a8:a7*a5
-b1=A.d9()
-switch(a9.a){case 0:b1.b=b0
+D=c[2]
+E=c[23]
+B=a.updateHolder(c[5],B)
+C=c[37]
+B.v2.prototype={
+S(){return new B.V5(new A.bL())}}
+B.V5.prototype={
+aj(){this.aA()
+A.a0O().bo(new B.bbV(this),y.p).dD(new B.bbW())},
+Jn(d){return this.aL3(d)},
+aL3(d){var x=0,w=A.o(y.f),v=this,u,t
+var $async$Jn=A.k(function(e,f){if(e===1)return A.l(f,w)
+for(;;)switch(x){case 0:t=v.c
+t.toString
+u=A.aL(new B.bbP(v,d),!1,null,y.b)
+x=2
+return A.d(A.K(t,!1).ak(u),$async$Jn)
+case 2:if(v.c!=null)v.C(new B.bbQ(v))
+return A.m(null,w)}})
+return A.n($async$Jn,w)},
+t(d){var x=this,w=null,v=A.bO(w,w,w,w,w,w,w,w,w,C.c2F,w,w),u=A.b([],y.e),t=x.a.d
+if(t!=null)u.push(A.aW(A.aK(!1,w,w,w,!0,w,w,w,!0,w,D.Gt,w,w,w,w,w,w,!1,w,w,w,w,w,A.j(t,w,w,w,w,w,w,w,w),w,C.caP,w,w,w),w,D.ak,w,w))
+u.push(C.bP7)
+t=x.e
+u.push(new E.Eo(x.a.c,x.gaAZ(),!0,t))
+t=x.d
+if(t!=null)u.push(A.fP(D.a1,w,new B.bbT(x,d),w,A.j("Only complete guesthouses are shown to travellers. These reminders help you get your first bookings sooner.",w,w,w,w,w,w,w,w),C.c9W,!t))
+return A.bz(v,w,A.bb(u,w,D.aK,w,D.R,!1),w,w)}}
+var z=a.updateTypes(["aa<~>(x)","fZ(y)"])
+B.bbV.prototype={
+$1(d){var x=this.a
+if(x.c!=null)x.C(new B.bbU(x,d))},
+$S:325}
+B.bbU.prototype={
+$0(){return this.a.d=J.uf(this.b,"finish_profile")},
+$S:0}
+B.bbW.prototype={
+$1(d){},
+$S:15}
+B.bbP.prototype={
+$1(d){return new E.fZ(this.a.a.c,this.b,null)},
+$S:z+1}
+B.bbQ.prototype={
+$0(){return this.a.e=new A.bL()},
+$S:0}
+B.bbT.prototype={
+$1(d){return this.alr(d)},
+alr(d){var x=0,w=A.o(y.f),v,u=this,t,s,r
+var $async$$1=A.k(function(e,f){if(e===1)return A.l(f,w)
+for(;;)switch(x){case 0:r=!d
+if(r){x=3
+break}else f=r
+x=4
 break
-case 1:b1.b=0
-break}g=a3.b.b
-b2=b1.b
-if(b2===b1)A.au(A.ru(b1.a))
-a4.h9(f,new C.ff(g,g,b2,b0),!1)
-d+=a4.a.d
-a8+=b0}}for(b3=j,a1=0;a1<h.length;h.length===g||(0,A.G)(h),++a1){a3=h[a1]
-a2=a3.a
-b3-=a2.a.d
-b4=A.d9()
-switch(0){case 3:case 0:b4.b=0
-break}if(q.b(a2)&&a2.gp_()){b2=a3.c
-b2.toString
-a2.hA().h0(b2)}b2=b4.b
-if(b2===b4)A.au(A.ru(b4.a))
-b5=b6.c
-b5=b5==null?null:b5.cx
-if(b5==null)b5=x
-b6.aLf(f,a2,r+b2,b3,b5.b)}}}}
-var z=a.updateTypes(["dQ(it)"])
-B.aJ3.prototype={
-$1(d){return new C.dQ(null,null,null)},
-$S:z+0};(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.a2,[B.W_,B.ah0])
-w(B.a6d,C.rI)
-w(B.aJ3,A.h7)})()
-A.kx(b.typeUniverse,JSON.parse('{"a6d":{"rI":[]}}'))
-var y={v:A.a9("r7"),C:A.a9("ro"),c:A.a9("F<ro>"),l:A.a9("F<ah0>"),j:A.a9("F<W_>"),u:A.a9("fk"),t:A.a9("j2")};(function constants(){E.uB=new C.y9(D.rE,0,D.C0)
-E.wB=new A.a1(57409,"MaterialIcons",!1)
-E.FE=new A.a1(58627,"MaterialIcons",!1)
-E.hY=new C.o2(1,0.8784313725490196,0.8784313725490196,0.8784313725490196)})()};
-(a=>{a["vNKfkrx2F7TctE/kBiyfPdVRlTo="]=a.current})($__dart_deferred_initializers__);
+case 3:x=5
+return A.d(A.bKt(u.b,"finish_profile"),$async$$1)
+case 5:f=!f
+case 4:if(f){x=1
+break}t=u.b
+if(t.e==null){x=1
+break}s=d?"Reminders on":"Reminders off"
+x=6
+return A.d(A.ag(t,new B.bbR(d),s),$async$$1)
+case 6:if(f){t=u.a
+t.C(new B.bbS(t,d))}case 1:return A.m(v,w)}})
+return A.n($async$$1,w)},
+$S:59}
+B.bbR.prototype={
+$0(){return A.a12("finish_profile",!this.a)},
+$S:991}
+B.bbS.prototype={
+$0(){return this.a.d=!this.b},
+$S:0};(function installTearOffs(){var x=a._instance_1u
+x(B.V5.prototype,"gaAZ","Jn",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.v2,A.W)
+x(B.V5,A.Y)
+w(A.h7,[B.bbV,B.bbW,B.bbP,B.bbT])
+w(A.jl,[B.bbU,B.bbQ,B.bbR,B.bbS])})()
+A.kz(b.typeUniverse,JSON.parse('{"v2":{"W":[],"i":[]},"V5":{"Y":["v2"]}}'))
+var y={e:A.a9("F<i>"),p:A.a9("bJ"),b:A.a9("@"),f:A.a9("~")};(function constants(){C.c99=new A.p("Why finish? Travellers only see complete guesthouses. Photos, prices and a phone number give them the confidence to book. It takes about 10 minutes, and you can skip a step and come back later.",D.nt,null,null,null,null)
+C.bP7=new A.J(D.he,C.c99,null)
+C.c2F=new A.p("Finish your guesthouse",null,null,null,null,null)
+C.c9W=new A.p("Remind me every 24 hours until it is finished",null,null,null,null,null)
+C.caP=new A.p("Message from the NamStay team",D.a3,null,null,null,null)})()};
+(a=>{a["uly9sOik4cUX8eoZzA6qj3c9IH8="]=a.current})($__dart_deferred_initializers__);
