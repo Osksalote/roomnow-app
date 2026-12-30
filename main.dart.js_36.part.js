@@ -324,21 +324,21 @@ break}w=a2?C.b4:m
 v=A.cn(6)
 u=a3.h(0,"room")
 t=y.p
-v=A.b([A.ao(A.b([A.cR(m,A.j(u==null?"General":u,m,m,m,m,C.AF,m,m,m),C.a2,m,m,new A.cw(C.W,m,m,v,m,m,C.aV),m,m,m,H.En,m,m,m),C.bs,A.aR(A.j(a3.h(0,"title"),m,m,m,m,C.ez,m,m,m),1)],t),C.B,C.t,C.u,0,m)],t)
+v=A.b([A.ao(A.b([A.cR(m,A.j(u==null?"General":u,m,m,m,m,C.AF,m,m,m),C.a2,m,m,new A.cw(C.W,m,m,v,m,m,C.aV),m,m,m,H.Eo,m,m,m),C.bs,A.aR(A.j(a3.h(0,"title"),m,m,m,m,C.ez,m,m,m),1)],t),C.B,C.t,C.u,0,m)],t)
 if(a3.h(0,"details")!=null)v.push(new A.J(C.en,A.j(a3.h(0,"details"),m,m,m,m,m,m,m,m),m))
 if(a1&&a3.h(0,"room_id")!=null){u=J.e(a3.h(0,l),!0)
 s=J.e(a3.h(0,l),!0)?"Room closed: guests cannot book it":"Room can still be used"
 v.push(A.fP(C.a1,!0,new B.bug(o,a3),m,m,A.j(s,m,m,m,m,A.cF(m,m,J.e(a3.h(0,l),!0)?C.a_:C.bh,m,m,m,m,m,m,m,m,m,m,m,C.br,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),u))}v.push(C.b_)
 u=a3.h(0,k)==null?"":" \xb7 "+A.f(a3.h(0,k))
 v.push(A.j(x+u+" \xb7 "+A.ci(a3.h(0,"created_at")),m,m,m,m,C.at,m,m,m))
-if(a3.h(0,j)!=null){x=D.Sj.h(0,a3.h(0,"assignee_type"))
+if(a3.h(0,j)!=null){x=D.Sk.h(0,a3.h(0,"assignee_type"))
 if(x==null)x=""
 u=A.f(a3.h(0,j))
 s=a3.h(0,i)==null?"":" \xb7 "+A.f(a3.h(0,i))
 r=a3.h(0,"fix_by")==null||!a1?"":" \xb7 fix by "+A.ci(a3.h(0,"fix_by"))
 q=a2?" \xb7 LATE":""
 v.push(A.j(x+": "+u+s+r+q,m,m,m,m,A.cF(m,m,a2?C.a_:C.W,m,m,m,m,m,m,m,m,m,m,m,C.br,m,m,!0,m,m,m,m,m,m,m,m),m,m,m))}x=!a1
-if(x&&a3.h(0,h)!=null){u=a3.h(0,g)==null?"":A.f(D.S9.h(0,a3.h(0,g)))+" \xb7 "
+if(x&&a3.h(0,h)!=null){u=a3.h(0,g)==null?"":A.f(D.Sa.h(0,a3.h(0,g)))+" \xb7 "
 s=A.ci(a3.h(0,h))
 r=a3.h(0,f)==null?"":" by "+A.f(a3.h(0,f))
 q=a3.h(0,e)==null?"":" \xb7 took "+F.a_z(a3.h(0,e))
@@ -349,11 +349,11 @@ u=A.b([],t)
 if(a1&&$.it.n(0,o.a.c))u.push(A.ca(D.agS,A.j(a3.h(0,j)==null?"Who fixes it?":"Change",m,m,m,m,m,m,m,m),new B.buh(o,a3),m))
 if(a1)t=$.it.n(0,o.a.c)||J.e(a3.h(0,"mine"),!0)
 else t=!1
-if(t)u.push(A.cV(D.Ga,D.Aq,new B.bui(o,a3),A.cb(C.U,m,m,m,m,m,m)))
+if(t)u.push(A.cV(D.Gb,D.Aq,new B.bui(o,a3),A.cb(C.U,m,m,m,m,m,m)))
 if(a1&&a3.h(0,i)!=null)u.push(A.dj(I.fH,C.e0,new B.buj(a3),m))
-if(x&&$.it.n(0,o.a.c)&&J.e(a3.h(0,n),"fixed"))u.push(A.dj(D.G0,D.c2Z,new B.buk(o,a3),m))
+if(x&&$.it.n(0,o.a.c)&&J.e(a3.h(0,n),"fixed"))u.push(A.dj(D.G1,D.c2W,new B.buk(o,a3),m))
 if(a1&&$.it.n(0,o.a.c))u.push(A.b0(C.tk,m,m,new B.bul(o,a3),m,A.la(m,m,m,m,m,m,m,m,m,C.a_,m,m,m,m,m,m,m,m,m,m)))
-v.push(A.bw(C.ab,u,C.ad,6,6))
+v.push(A.bx(C.ab,u,C.ad,6,6))
 return A.aW(new A.J(C.aw,A.P(v,C.aa,C.t,C.u,0,C.y),m),m,w,C.b2,m)},
 t(d){var x=this,w=x.d
 return new A.bj(new B.buA(x),new B.buB(x),A.b([new A.cc("repairs","place_id",x.a.c)],y.k),w,y.V)}}
@@ -370,12 +370,12 @@ for(x=J.bf(q.a);x.p();){w=x.gF()
 v=A.j(w.h(0,"name"),s,s,s,s,s,s,s,s)
 u=q.b
 t=w.h(0,"id")
-o.push(A.cL(s,v,s,new B.btZ(q,e,w),u==null?t==null:u===t,s,s))}p=A.b([D.c4N,C.S,D.c7O,A.bw(C.ab,o,C.ad,6,6)],p)
-if(q.b!=null)p.push(A.fP(C.a1,s,new B.bu_(q,e),s,D.c8d,D.c4Y,q.c))
+o.push(A.cL(s,v,s,new B.btZ(q,e,w),u==null?t==null:u===t,s,s))}p=A.b([D.c4F,C.S,D.c7H,A.bx(C.ab,o,C.ad,6,6)],p)
+if(q.b!=null)p.push(A.fP(C.a1,s,new B.bu_(q,e),s,D.c89,D.c4R,q.c))
 p.push(C.S)
 p.push(A.ap(s,C.N,!1,s,!0,C.D,s,A.ar(),this.b,s,s,s,s,s,2,A.aq(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.z("What needs fixing?"),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),C.A,!0,s,!0,s,!1,s,C.P,s,s,s,s,s,s,s,160,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.J,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.I,s,C.O,s,s,s,s))
 p.push(A.ap(s,C.N,!1,s,!0,C.D,s,A.ar(),this.c,s,s,s,s,s,2,A.aq(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.z("Details (optional)"),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),C.A,!0,s,!0,s,!1,s,C.P,s,s,s,s,s,s,s,1000,s,3,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.J,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.I,s,C.O,s,s,s,s))
-p.push(A.b1(D.c5k,new B.bu0(d),s))
+p.push(A.b1(D.c5b,new B.bu0(d),s))
 return new A.J(new A.ab(20,20,20,r.f.d+20),A.du(A.P(p,C.aa,C.t,C.a4,0,C.y),s,C.A,s,s,s,C.R),s)},
 $S:23}
 B.btY.prototype={
@@ -423,8 +423,8 @@ return new A.di(new B.bub(x.a,x.b,x.c,x.d,x.e),null)},
 $S:12}
 B.bub.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.aC(d,n,y.l).w,l=A.j("Who fixes: "+A.f(o.b.h(0,"title")),n,n,n,n,C.cK,n,n,n),k=y.p,j=A.b([],k)
-for(x=D.Sj.gct(),x=x.gO(x),w=o.a;x.p();){v=x.gF()
-j.push(A.cL(n,A.j(v.b,n,n,n,n,n,n,n,n),n,new B.bu7(w,e,v),w.a===v.a,n,n))}l=A.b([l,C.S,A.bw(C.ab,j,C.ad,0,6),C.S],k)
+for(x=D.Sk.gct(),x=x.gO(x),w=o.a;x.p();){v=x.gF()
+j.push(A.cL(n,A.j(v.b,n,n,n,n,n,n,n,n),n,new B.bu7(w,e,v),w.a===v.a,n,n))}l=A.b([l,C.S,A.bx(C.ab,j,C.ad,0,6),C.S],k)
 j=w.a
 if(j==="employee"){j=A.b([],k)
 for(x=o.c,v=x.length,u=0;u<x.length;x.length===v||(0,A.G)(x),++u){t=x[u]
@@ -432,15 +432,15 @@ s=A.f(t.h(0,"name"))
 s=A.j(s+(J.e(t.h(0,"on_shift"),!0)?" \xb7 on shift":""),n,n,n,n,n,n,n,n)
 r=w.b
 q=t.h(0,"id")
-j.push(A.cL(n,s,n,new B.bu8(w,e,t),r==null?q==null:r===q,n,n))}l.push(A.bw(C.ab,j,C.ad,6,6))}else C.i.H(l,A.b([A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.d,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,j==="company"?"Company name":"Technician name",!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n),A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.e,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Phone (optional)"),!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,C.cQ,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n)],k))
+j.push(A.cL(n,s,n,new B.bu8(w,e,t),r==null?q==null:r===q,n,n))}l.push(A.bx(C.ab,j,C.ad,6,6))}else C.i.H(l,A.b([A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.d,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,j==="company"?"Company name":"Technician name",!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n),A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.e,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Phone (optional)"),!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,C.cQ,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n)],k))
 l.push(C.ai)
-l.push(D.c8_)
+l.push(D.c7V)
 k=A.b([],k)
-for(u=0;u<7;++u){p=D.b2p[u]
+for(u=0;u<7;++u){p=D.b2t[u]
 if(p===1440)j="1 day"
 else if(p===2880)j="2 days"
 else j=p===10080?"1 week":F.a_z(p)
-k.push(A.cL(n,A.j(j,n,n,n,n,n,n,n,n),n,new B.bu9(w,e,p),w.c===p,n,n))}l.push(A.bw(C.ab,k,C.ad,6,6))
+k.push(A.cL(n,A.j(j,n,n,n,n,n,n,n,n),n,new B.bu9(w,e,p),w.c===p,n,n))}l.push(A.bx(C.ab,k,C.ad,6,6))
 l.push(C.ai)
 l.push(A.b1(C.ce,new B.bua(d),n))
 return new A.J(new A.ab(20,20,20,m.f.d+20),A.du(A.P(l,C.aa,C.t,C.a4,0,C.y),n,C.A,n,n,n,C.R),n)},
@@ -480,8 +480,8 @@ return new A.di(new B.buu(x.a,x.b,x.c,x.d),null)},
 $S:12}
 B.buu.prototype={
 $2(d,e){var x,w,v,u=this,t=null,s=y.p,r=A.b([],s)
-for(x=D.S9.gct(),x=x.gO(x),w=u.a;x.p();){v=x.gF()
-r.push(A.cL(t,A.j(v.b,t,t,t,t,t,t,t,t),t,new B.bur(w,e,v),w.a===v.a,t,t))}r=A.b([D.ca2,A.bw(C.ab,r,C.ad,6,6),A.ap(t,C.N,!1,t,!0,C.D,t,A.ar(),u.c,t,t,t,t,t,2,A.aq(t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,A.z("What was done? (optional)"),!0,!0,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t),C.A,!0,t,!0,t,!1,t,C.P,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.J,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.I,t,C.O,t,t,t,t)],s)
+for(x=D.Sa.gct(),x=x.gO(x),w=u.a;x.p();){v=x.gF()
+r.push(A.cL(t,A.j(v.b,t,t,t,t,t,t,t,t),t,new B.bur(w,e,v),w.a===v.a,t,t))}r=A.b([D.c9Y,A.bx(C.ab,r,C.ad,6,6),A.ap(t,C.N,!1,t,!0,C.D,t,A.ar(),u.c,t,t,t,t,t,2,A.aq(t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,A.z("What was done? (optional)"),!0,!0,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t),C.A,!0,t,!0,t,!1,t,C.P,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.J,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.I,t,C.O,t,t,t,t)],s)
 if($.it.n(0,u.b.a.c))r.push(A.ap(t,C.N,!1,t,!0,C.D,t,A.ar(),u.d,t,t,t,t,t,2,A.aq(t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,A.z("Cost to fix (optional)"),!0,!0,!1,t,t,t,t,t,"N$ ",t,t,t,t,t,t,t,t),C.A,!0,t,!0,t,!1,t,C.P,t,t,t,t,t,C.b7,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.J,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.I,t,C.O,t,t,t,t))
 r=A.du(A.P(r,C.X,C.t,C.a4,0,C.y),t,C.A,t,t,t,C.R)
 return A.cg(A.b([A.b0(C.aX,t,t,new B.bus(d),t,t),A.b1(D.Aq,new B.but(d),t)],s),t,r,t,D.Aq)},
@@ -507,7 +507,7 @@ return t.Z("fix_repair",A.I(["p_repair",w,"p_note",v,"p_cost",x.d,"p_solution",u
 $S:1}
 B.buo.prototype={
 $1(d){var x=null,w=A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,!0,!0,!1,x,x,x,x,x,"N$ ",x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,C.b7,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.bum(d),x,x),A.b1(C.ce,new B.bun(d),x)],y.p),x,w,x,D.c5a)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.bum(d),x,x),A.b1(C.ce,new B.bun(d),x)],y.p),x,w,x,D.c53)},
 $S:7}
 B.bum.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -622,11 +622,11 @@ i=h.dj(i,new B.buz())
 x=A.O(i,i.$ti.i("A.E"))
 w=e.b
 i=y.p
-h=A.bO(A.b([A.nQ("Repairs","Things that are broken. Choose who fixes them, by when, and write the cost.")],i),j,j,A.HE(j,j,!1,j,j,j,j,A.b([A.m1("To fix ("+f.length+")"),A.m1("Fixed ("+x.length+")")],i)),j,j,j,j,j,D.c5x,j,j)
+h=A.bO(A.b([A.nQ("Repairs","Things that are broken. Choose who fixes them, by when, and write the cost.")],i),j,j,A.HE(j,j,!1,j,j,j,j,A.b([A.m1("To fix ("+f.length+")"),A.m1("Fixed ("+x.length+")")],i)),j,j,j,j,j,D.c5o,j,j)
 g=this.a
-v=A.Ny(j,j,C.fI,D.c7P,g.gaNX())
-u=A.b([A.aW(D.bOE,j,C.ak,j,j),C.S],i)
-if(f.length===0)u.push(D.aaX)
+v=A.Ny(j,j,C.fI,D.c7I,g.gaNX())
+u=A.b([A.aW(D.bOF,j,C.ak,j,j),C.S],i)
+if(f.length===0)u.push(D.aaV)
 for(t=f.length,s=0;s<f.length;f.length===t||(0,A.G)(f),++s)u.push(g.a3q(f[s]))
 u=A.bb(u,j,C.oL,j,C.R,!1)
 t=A.b([],i)
@@ -651,9 +651,9 @@ m=A.f(n.h(0,"room"))
 l=n.h(0,"amount")
 k=A.aO("#,##0")
 r.push(A.j(m+": "+("N$ "+k.N(A.ac(l==null?0:l)))+" ("+A.f(n.h(0,"count"))+" repair(s))",j,j,j,j,C.a9,j,j,j))}r.push(C.S)
-C.i.H(t,r)}if(x.length===0)t.push(D.aaU)
+C.i.H(t,r)}if(x.length===0)t.push(D.aaS)
 for(r=x.length,s=0;s<x.length;x.length===r||(0,A.G)(x),++s)t.push(g.a3q(x[s]))
-return A.uP(A.bz(h,j,A.wC(A.b([u,A.bb(t,j,C.oL,j,C.R,!1)],i)),j,v),0,2)},
+return A.uP(A.bA(h,j,A.wC(A.b([u,A.bb(t,j,C.oL,j,C.R,!1)],i)),j,v),0,2)},
 $S:994}
 B.buy.prototype={
 $1(d){return J.e(d.h(0,"status"),"open")||J.e(d.h(0,"status"),"assigned")},
@@ -670,31 +670,31 @@ w(A.k7,[B.bu1,B.bub,B.buu])})()
 A.kz(b.typeUniverse,JSON.parse('{"l2":{"W":[],"i":[]},"Xy":{"Y":["l2"]}}'))
 var y=(function rtii(){var x=A.a9
 return{w:x("c<h,h>"),R:x("A<@>"),k:x("F<cc>"),t:x("F<u<h,@>>"),p:x("F<i>"),D:x("C<u<h,@>>"),V:x("bj<+(C<u<h,@>>,u<h,@>?)>"),P:x("u<h,@>"),l:x("iE"),m:x("+(C<u<h,@>>,u<h,@>?)"),N:x("h"),y:x("L"),z:x("@"),S:x("x"),h:x("u<h,@>?"),T:x("h?"),H:x("~")}})();(function constants(){var x=a.makeConstList
-D.aaU=new A.cq(C.kp,"Nothing fixed yet.",null,null)
-D.aaX=new A.cq(K.km,"Nothing to fix. Well done!",null,null)
-D.G0=new A.a6(C.dU,18,null,null,null)
-D.Ga=new A.a6(C.kj,18,null,null,null)
+D.aaS=new A.cq(C.kp,"Nothing fixed yet.",null,null)
+D.aaV=new A.cq(K.km,"Nothing to fix. Well done!",null,null)
+D.G1=new A.a6(C.dU,18,null,null,null)
+D.Gb=new A.a6(C.kj,18,null,null,null)
 D.acL=new A.a1(57908,"MaterialIcons",!1)
 D.agS=new A.a6(D.acL,18,null,null,null)
-D.b2p=x([30,60,120,240,1440,2880,10080],A.a9("F<x>"))
+D.b2t=x([30,60,120,240,1440,2880,10080],A.a9("F<x>"))
 D.bMx={repaired:0,replaced:1,new_furniture:2,building_work:3,cleaned:4,other:5}
-D.S9=new A.c(D.bMx,["Repaired","Replaced a part","Bought new furniture / item","Building work","Cleaned","Other"],y.w)
+D.Sa=new A.c(D.bMx,["Repaired","Replaced a part","Bought new furniture / item","Building work","Cleaned","Other"],y.w)
 D.bMD={employee:0,company:1,technician:2}
-D.Sj=new A.c(D.bMD,["Our employee","A company","A technician"],y.w)
-D.c6i=new A.p("Everything that needs fixing in one list: guest complaints arrive here by themselves with the room, and the manager or any employee can add other things (a broken tap, a door, the garden). The manager chooses who fixes it (our employee, a company or a technician) and how long it may take; the guest is told. When it is fixed it moves to the Fixed list, where the owner or manager enters the cost.",C.hu,null,null,null,null)
-D.bOE=new A.J(C.aw,D.c6i,null)
-D.c2Z=new A.p("Cost",null,null,null,null,null)
-D.c4N=new A.p("Something to fix",C.dr,null,null,null,null)
-D.c4Y=new A.p("The room cannot be used until it is fixed",null,null,null,null,null)
-D.c5a=new A.p("Cost to fix",null,null,null,null,null)
-D.c5k=new A.p("Add to the list",null,null,null,null,null)
-D.c5x=new A.p("Repairs",null,null,null,null,null)
-D.c7O=new A.p("Where?",C.aH,null,null,null,null)
-D.c7P=new A.p("Something to fix",null,null,null,null,null)
-D.c8_=new A.p("How long will it take to fix?",C.aH,null,null,null,null)
-D.c8d=new A.p('Guests see "Being fixed" and cannot book it. It opens again when you press "Fixed".',null,null,null,null,null)
-D.ca2=new A.p("How was it solved?",C.aH,null,null,null,null)
+D.Sk=new A.c(D.bMD,["Our employee","A company","A technician"],y.w)
+D.c65=new A.p("Everything that needs fixing in one list: guest complaints arrive here by themselves with the room, and the manager or any employee can add other things (a broken tap, a door, the garden). The manager chooses who fixes it (our employee, a company or a technician) and how long it may take; the guest is told. When it is fixed it moves to the Fixed list, where the owner or manager enters the cost.",C.hu,null,null,null,null)
+D.bOF=new A.J(C.aw,D.c65,null)
+D.c2W=new A.p("Cost",null,null,null,null,null)
+D.c4F=new A.p("Something to fix",C.dr,null,null,null,null)
+D.c4R=new A.p("The room cannot be used until it is fixed",null,null,null,null,null)
+D.c53=new A.p("Cost to fix",null,null,null,null,null)
+D.c5b=new A.p("Add to the list",null,null,null,null,null)
+D.c5o=new A.p("Repairs",null,null,null,null,null)
+D.c7H=new A.p("Where?",C.aH,null,null,null,null)
+D.c7I=new A.p("Something to fix",null,null,null,null,null)
+D.c7V=new A.p("How long will it take to fix?",C.aH,null,null,null,null)
+D.c89=new A.p('Guests see "Being fixed" and cannot book it. It opens again when you press "Fixed".',null,null,null,null,null)
+D.c9Y=new A.p("How was it solved?",C.aH,null,null,null,null)
 D.Aq=new A.p("Fixed",null,null,null,null,null)
 D.cb0=new A.p("Not a room (garden, kitchen, \u2026)",null,null,null,null,null)
 D.cdc=new A.H(!0,C.W,null,null,null,null,20,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["9mAZVMmu+Do/T1pfUcFpeq82sz8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["6mJdLB+Qxx7A0CH2pMe4unt1Xm8="]=a.current})($__dart_deferred_initializers__);

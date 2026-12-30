@@ -1,5 +1,5 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,K,L,P,A5,A0,X,V,R,G,O,A6,A7,E,A1,A2,A_,A8,T,A3,F,A9,B={G6:function G6(d){this.a=d},Ap:function Ap(d,e,f){this.c=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,K,L,P,A5,A1,X,V,R,G,O,A6,A7,E,A2,A3,A_,A8,T,A4,F,A9,B={G6:function G6(d){this.a=d},Ap:function Ap(d,e,f){this.c=d
 this.d=e
 this.a=f},Ww:function Ww(d,e){var _=this
 _.d=d
@@ -768,7 +768,7 @@ return C.p.cJ(C.o.j(A.jx(x)),2,"0")+":"+C.p.cJ(C.o.j(A.oa(x)),2,"0")},
 coE(b6,b7,b8,b9,c0){var x,w,v,u,t,s,r,q,p,o,n="pay_proofs",m=null,l="overdue",k="cancel_requests",j="chats",i="cleaning",h="held",g="proofs",f="paid",e="occupied",d="being_cleaned",a0="arrived_today",a1="booked_out",a2="reserved_ahead",a3="requests",a4="orders",a5="extensions",a6="moves",a7="rooms_fixing",a8="repairs",a9="owing_total",b0="money_today",b1=new B.bIV(b7),b2=new B.bIU(b7),b3=new B.bIW(b6),b4=y.p,b5=A.b([],b4)
 if(b1.$1(n)>0){x=J.e(b1.$1(n),1)?"1 proof of payment to check":A.f(b1.$1(n))+" proofs of payment to check"
 b5.push(new B.wZ(C.pu,x,"Look in your bank or e-wallet, then accept or decline.",new B.bIm(b3,c0),m))}if(b1.$1(l)>0){x=J.e(b1.$1(l),1)?"1 guest should have left already":A.f(b1.$1(l))+" guests should have left already"
-b5.push(new B.wZ(C.hO,x,"Check them out, or extend the stay. Until then the room cannot be booked.",new B.bIn(b9),m))}if(b1.$1("at_gate")>0)b5.push(new B.wZ(D.Fo,"Guest at the gate ("+A.f(b1.$1("at_gate"))+")","Go and open for them.",new B.bIo(b9),m))
+b5.push(new B.wZ(C.hO,x,"Check them out, or extend the stay. Until then the room cannot be booked.",new B.bIn(b9),m))}if(b1.$1("at_gate")>0)b5.push(new B.wZ(D.Fp,"Guest at the gate ("+A.f(b1.$1("at_gate"))+")","Go and open for them.",new B.bIo(b9),m))
 if(b1.$1(k)>0)b5.push(new B.wZ(C.wM,A.f(b1.$1(k))+" want to cancel","Tap to answer them.",new B.bIz(b9),m))
 if(b2.$1(j)&&b1.$1(j)>0)b5.push(new B.wZ(C.dT,A.f(b1.$1(j))+" chats not answered","Guests are waiting for your reply.",new B.bIK(b9),m))
 x=A.f(b1.$1("free"))
@@ -2070,8 +2070,8 @@ _.Q=o
 _.as=p},
 bVy(d,e,f){var x=0,w=A.o(y.E),v,u,t
 var $async$bVy=A.k(function(g,h){if(g===1)return A.l(h,w)
-for(;;)switch(x){case 0:u=E.uS("NamStay "+A.f(d.h(0,"invoice_no")))
-t=E.aL8(!1,A4.oN,null,F.i_,null,null)
+for(;;)switch(x){case 0:u=E.uS("NamCheckin "+A.f(d.h(0,"invoice_no")))
+t=E.aL8(!1,A0.oN,null,F.i_,null,null)
 u.qt(new E.rM(t,new B.bPt(d,e,f)))
 v=u.fG()
 x=1
@@ -2109,7 +2109,7 @@ n=new A.bW(p,A.w(p).i("bW<2>")).dz(0,0,new B.bMj())
 l=new A.bW(o,A.w(o).i("bW<2>")).dz(0,0,new B.bMk())
 u=C.i.dz(r,0,new B.bMl())
 m=E.uS("Money "+f)
-m.qt(W.a6t(new B.bMm(d,e,f,n,p,l+u,t,s,r),H.El,F.i_))
+m.qt(W.a6t(new B.bMm(d,e,f,n,p,l+u,t,s,r),H.Em,F.i_))
 v=m.fG()
 x=1
 break
@@ -2400,7 +2400,7 @@ v=t==null?0:t
 x=1
 break
 case 1:return A.m(v,w)}})
-return A.n($async$aZz,w)}},D,S,M,U,I,H,N,Y,Aa,W,Z,A4,Q
+return A.n($async$aZz,w)}},D,S,M,U,I,H,N,Y,Aa,W,Z,A0,Q
 J=c[1]
 A=c[0]
 C=c[2]
@@ -2408,7 +2408,7 @@ K=c[23]
 L=c[30]
 P=c[24]
 A5=c[36]
-A0=c[21]
+A1=c[21]
 X=c[22]
 V=c[12]
 R=c[13]
@@ -2417,12 +2417,12 @@ O=c[28]
 A6=c[32]
 A7=c[29]
 E=c[19]
-A1=c[18]
-A2=c[33]
+A2=c[18]
+A3=c[33]
 A_=c[34]
 A8=c[35]
 T=c[14]
-A3=c[44]
+A4=c[44]
 F=c[40]
 A9=c[47]
 B=a.updateHolder(c[9],B)
@@ -2437,7 +2437,7 @@ Y=c[45]
 Aa=c[15]
 W=c[16]
 Z=c[46]
-A4=c[39]
+A0=c[39]
 Q=c[11]
 B.G6.prototype={
 k(d,e){if(e==null)return!1
@@ -2460,7 +2460,7 @@ x=1
 break}t=u.c
 t.toString
 x=3
-return A.d(A.eY(t,"Check carefully","After you save, you cannot change or delete these details yourself. Only NamStay Billing can change them, after checking that the request really comes from you.","Save"),$async$Ej)
+return A.d(A.eY(t,"Check carefully","After you save, you cannot change or delete these details yourself. Only NamCheckin Billing can change them, after checking that the request really comes from you.","Save"),$async$Ej)
 case 3:if(!e){x=1
 break}t=u.c
 if(t==null){x=1
@@ -2481,12 +2481,12 @@ case 3:if(f!==!0||u.c==null){x=1
 break}s=u.c
 s.toString
 x=4
-return A.d(A.ag(s,new B.bo5(u,t),"Request sent to NamStay Billing (see Ask NamStay for help)"),$async$Ch)
+return A.d(A.ag(s,new B.bo5(u,t),"Request sent to NamCheckin Billing (see Ask NamCheckin for help)"),$async$Ch)
 case 4:if(f&&d!=null){s=u.a.d
-A.e8(A.nk(null,null,d,null,null,null,A.I(["subject","Bank details change: "+s,"body","Hello NamStay Billing,\n\nPlease change / remove the bank details of "+s+".\n\n"+t.a.a+"\n"],y.N,y.z),"mailto",null),C.c1)}case 1:return A.m(v,w)}})
+A.e8(A.nk(null,null,d,null,null,null,A.I(["subject","Bank details change: "+s,"body","Hello NamCheckin Billing,\n\nPlease change / remove the bank details of "+s+".\n\n"+t.a.a+"\n"],y.N,y.z),"mailto",null),C.c1)}case 1:return A.m(v,w)}})
 return A.n($async$Ch,w)},
 t(d){var x=null
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,D.c4a,x,x),x,new A.bj(new B.bo9(this),new B.boa(this),C.bK,this.d,y.bk),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,D.c46,x,x),x,new A.bj(new B.bo9(this),new B.boa(this),C.bK,this.d,y.bk),x,x)}}
 B.a6p.prototype={
 t(d){var x,w=new A.am(Date.now(),0,!1)
 w=A.aw(A.aj(w),A.an(w),A.b7(w),0,0,0,0)
@@ -2541,20 +2541,20 @@ v=A.as(A.aQ(q).N(v))
 u=s.e.b
 u=v+" \u2013 "+A.as(A.aQ(q).N(u))
 v=u}else v=A.z("Choose dates")
-n.push(A.cL(G.Gk,A.j(v,r,r,r,r,r,r,r,r),r,new B.bj6(s),s.d==="custom",r,r))
-n=A.bw(C.ab,n,C.ad,6,6)
+n.push(A.cL(G.Gl,A.j(v,r,r,r,r,r,r,r,r),r,new B.bj6(s),s.d==="custom",r,r))
+n=A.bx(C.ab,n,C.ad,6,6)
 v=s.d
 u=s.e
 u=A.f(u==null?r:u.a)
 t=s.e
 t=A.f(t==null?r:t.b)
-return A.aW(new A.J(C.ca,A.P(A.b([D.c4o,C.aB,n,new A.fq(B.a0K(s.a.c,p.a,p.b),new B.bj7(s,d,p),new A.dk(v+u+t,y.O),y.d)],o),C.X,C.t,C.u,0,C.y),r),r,r,C.dz,r)}}
+return A.aW(new A.J(C.ca,A.P(A.b([D.c4i,C.aB,n,new A.fq(B.a0K(s.a.c,p.a,p.b),new B.bj7(s,d,p),new A.dk(v+u+t,y.O),y.d)],o),C.X,C.t,C.u,0,C.y),r),r,r,C.dz,r)}}
 B.H0.prototype={
 t(d){var x=null
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,D.c3j,x,x),x,new A.bj(new B.aSo(this),new B.aSp(),A.b([new A.cc("sales","place_id",this.c)],y.k),x,y.V),x,new A.ej(new B.aSq(this),x))}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,D.c3e,x,x),x,new A.bj(new B.aSo(this),new B.aSp(),A.b([new A.cc("sales","place_id",this.c)],y.k),x,y.V),x,new A.ej(new B.aSq(this),x))}}
 B.YS.prototype={
 t(d){var x=null
-return A.aW(new A.J(C.aw,A.P(A.b([A.j(A.aE(this.d),x,x,x,x,D.a_H,x,x,x),A.j(this.c,x,x,x,x,C.a9,x,x,x)],y.p),C.X,C.t,C.u,0,C.y),x),x,C.ak,x,x)}}
+return A.aW(new A.J(C.aw,A.P(A.b([A.j(A.aE(this.d),x,x,x,x,D.a_I,x,x,x),A.j(this.c,x,x,x,x,C.a9,x,x,x)],y.p),C.X,C.t,C.u,0,C.y),x),x,C.ak,x,x)}}
 B.yi.prototype={
 S(){return new B.TP()}}
 B.TP.prototype={
@@ -2624,15 +2624,15 @@ s.a_k(u,new B.b4B(q),new B.b4C(q))}}p=new A.bW(t,t.$ti.i("bW<2>")).dz(0,0,new B.
 o=h?p*15/115:0
 n=new A.bW(s,s.$ti.i("bW<2>")).dz(0,0,new B.b4E())
 m=E.uS("Profit and loss "+g)
-m.qt(W.a6t(new B.b4F(e,f,g,t,new B.b4G(new B.b4H()),p,h,o,s,n,p-o-n,k),A4.oN,F.i_))
+m.qt(W.a6t(new B.b4F(e,f,g,t,new B.b4G(new B.b4H()),p,h,o,s,n,p-o-n,k),A0.oN,F.i_))
 v=m.fG()
 x=1
 break
 case 1:return A.m(v,w)}})
 return A.n($async$TV,w)},
-t(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=new B.b4R(p),m=A.bO(o,o,o,o,o,o,o,o,o,D.c9E,o,o),l=y.p,k=A.b([],l)
+t(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=new B.b4R(p),m=A.bO(o,o,o,o,o,o,o,o,o,D.c9A,o,o),l=y.p,k=A.b([],l)
 for(x=0;x<3;++x){w=D.bjX[x]
-k.push(A.cL(o,A.j(w.b,o,o,o,o,o,o,o,o),o,new B.b4S(p,w),p.d===w.a,o,o))}k=A.b([D.c5L,C.ar,A.bw(C.ab,k,C.ad,0,6)],l)
+k.push(A.cL(o,A.j(w.b,o,o,o,o,o,o,o,o),o,new B.b4S(p,w),p.d===w.a,o,o))}k=A.b([D.c0K,C.ar,A.bx(C.ab,k,C.ad,0,6)],l)
 if(p.d==="month"){v=A.cE(o,o,o,O.iT,o,o,new B.b4T(p),o,o,o,o,o)
 u=A.aR(A.j(p.gnB().c,o,o,o,o,C.ei,C.aY,o,o),1)
 t=p.gnA()
@@ -2649,8 +2649,8 @@ if(p.f)k.push(D.bOY)
 k.push(C.ar)
 l=A.b([],l)
 for(v=D.eT.ghO(),v=v.gO(v);v.p();){q=v.gF()
-l.push(new A.cO(C.bV,o,o,A.j(q.a+"  "+q.b,o,o,o,o,D.ceI,o,o,o),o))}k.push(A.azG(l,o,o,o,o,o,D.c2n,C.a1,D.caX))
-return A.bz(m,o,A.bb(k,o,C.aK,o,C.R,!1),o,o)}}
+l.push(new A.cO(C.bV,o,o,A.j(q.a+"  "+q.b,o,o,o,o,D.ceI,o,o,o),o))}k.push(A.azG(l,o,o,o,o,o,D.c2j,C.a1,D.caW))
+return A.bA(m,o,A.bb(k,o,C.aK,o,C.R,!1),o,o)}}
 B.Ab.prototype={
 S(){return new B.aha(new A.bL())}}
 B.aha.prototype={
@@ -2671,7 +2671,7 @@ t=y.S
 t=A.q1(!1,new B.bjd(q),D.bjW,A.dt([q.d],t),!1,t)
 s=A.j(A.as(w)+" \u2013 "+A.as(v),p,p,p,p,C.a9,C.aY,p,p)
 r=q.e
-return A.bz(u,p,A.bb(A.b([t,C.aB,s,C.ar,new A.bj(new B.bje(o,q),new B.bjf(q),A.b([new A.cc("bookings","place_id",q.a.c)],y.k),r,y.W)],y.p),p,C.aK,p,C.R,!1),p,p)}}
+return A.bA(u,p,A.bb(A.b([t,C.aB,s,C.ar,new A.bj(new B.bje(o,q),new B.bjf(q),A.b([new A.cc("bookings","place_id",q.a.c)],y.k),r,y.W)],y.p),p,C.aK,p,C.R,!1),p,p)}}
 B.JZ.prototype={
 t(d){var x=null
 return A.aW(new A.J(D.aat,A.P(A.b([A.bg(this.e,C.W,x,20),A.j(this.c,x,x,x,x,C.at,x,x,x),X.v3(A.j(this.d,x,x,x,x,C.a3,x,x,x),C.h4)],y.p),C.B,C.t,C.u,0,C.y),x),x,x,x,x)}}
@@ -2682,7 +2682,7 @@ gawh(d){var x=this.d
 if(x===$)x=this.d=this.a.d?1:0
 return x},
 t(d){var x=null
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,D.c9e,x,x),x,new A.bj(new B.bdv(this),new B.bdw(this),A.b([new A.cc("bookings","place_id",this.a.c)],y.k),x,y.w),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,D.c9b,x,x),x,new A.bj(new B.bdv(this),new B.bdw(this),A.b([new A.cc("bookings","place_id",this.a.c)],y.k),x,y.w),x,x)}}
 B.zJ.prototype={
 S(){var x=$.a3()
 return new B.ags(new A.ad(C.a7,x),new A.ad(C.a7,x),new A.ad(C.a7,x))}}
@@ -2690,7 +2690,7 @@ B.ags.prototype={
 aj(){var x=this
 x.aA()
 A.oT(x.a.c).bo(new B.bfW(x),y.a).dD(new B.bfX(x))},
-t(d){var x,w,v,u,t,s,r=this,q=null,p=A.bO(q,q,q,q,q,q,q,q,q,D.c8Z,q,q)
+t(d){var x,w,v,u,t,s,r=this,q=null,p=A.bO(q,q,q,q,q,q,q,q,q,D.c8V,q,q)
 if(r.w)x=C.dw
 else{x=r.r
 w=A.cJ(new A.mJ(x,90,12,q),90,90)
@@ -2704,16 +2704,16 @@ w=A.z("Registered business name (optional)")
 w=A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.d,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("e.g. Acacia Rest CC"),q,q,q,q,q,q,q,q,w,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q)
 t=r.e
 s=A.z("VAT number (if VAT registered)")
-s=A.b([D.c4k,C.dZ,x,C.dZ,w,C.ar,A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),t,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("With a VAT number, receipts and invoices show 15% VAT and say TAX INVOICE."),q,q,q,q,q,q,q,q,q,q,q,q,q,s,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,new B.bfP(r),q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q)],u)
+s=A.b([D.c4e,C.dZ,x,C.dZ,w,C.ar,A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),t,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("With a VAT number, receipts and invoices show 15% VAT and say TAX INVOICE."),q,q,q,q,q,q,q,q,q,q,q,q,q,s,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,new B.bfP(r),q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q)],u)
 if(C.p.ab(t.a.a).length!==0){x=r.y
 w=y.y
-C.i.H(s,A.b([C.ar,D.ca7,A.w0(C.a1,q,x,new B.bfQ(r),q,D.c67,D.c3r,!0,w),A.w0(C.a1,q,x,new B.bfR(r),q,D.c3E,D.c2K,!1,w),D.c1F],u))}s.push(C.ar)
+C.i.H(s,A.b([C.ar,D.ca2,A.w0(C.a1,q,x,new B.bfQ(r),q,D.c5W,D.c3n,!0,w),A.w0(C.a1,q,x,new B.bfR(r),q,D.c3A,D.c6N,!1,w),D.c1E],u))}s.push(C.ar)
 x=A.z("Note at the bottom of invoices (optional)")
 s.push(A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.f,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("e.g. Thank you for staying with us!"),q,q,q,q,q,q,q,q,x,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,q,q,3,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q))
 s.push(C.lc)
 s.push(A.b1(C.ce,new B.bfS(r,d),q))
 s=A.bb(s,q,C.aK,q,C.R,!1)
-x=s}return A.bz(p,q,x,q,q)}}
+x=s}return A.bA(p,q,x,q,q)}}
 B.z8.prototype={
 S(){return new B.V1()}}
 B.V1.prototype={
@@ -2742,18 +2742,18 @@ return A.d(A.ag(u,new B.bad(v),null),$async$IQ)
 case 2:if(v.c!=null)v.C(new B.bae(v))
 return A.m(null,w)}})
 return A.n($async$IQ,w)},
-t(d){var x,w=this,v=null,u=A.bO(v,v,v,v,v,v,v,v,v,D.c7Q,v,v),t=A.cE(v,v,v,O.iT,v,v,new B.bal(w),v,v,v,v,v),s=A.aR(A.j(C.ms[A.an(w.glL())-1]+" "+A.aj(w.glL()),v,v,v,v,C.ei,C.aY,v,v),1),r=y.p
+t(d){var x,w=this,v=null,u=A.bO(v,v,v,v,v,v,v,v,v,D.c7L,v,v),t=A.cE(v,v,v,O.iT,v,v,new B.bal(w),v,v,v,v,v),s=A.aR(A.j(C.ms[A.an(w.glL())-1]+" "+A.aj(w.glL()),v,v,v,v,C.ei,C.aY,v,v),1),r=y.p
 s=A.aW(A.ao(A.b([t,s,A.cE(v,v,v,C.bz,v,v,w.glL().i1(A.aw(A.aj(new A.am(Date.now(),0,!1)),A.an(new A.am(Date.now(),0,!1)),1,0,0,0,0))?new B.bam(w):v,v,v,v,v,v)],r),C.B,C.t,C.u,0,v),v,v,v,v)
 t=w.e
-x=A.cV(C.px,D.c45,t?v:w.gaLR(),v)
-s=A.b([D.c5p,C.cB,s,C.cB,x,C.ai,A.ca(C.Gu,D.c0z,t?v:w.gavx(),v)],r)
+x=A.cV(C.px,D.c40,t?v:w.gaLR(),v)
+s=A.b([D.c5g,C.cB,s,C.cB,x,C.ai,A.ca(C.Gv,D.c0v,t?v:w.gavx(),v)],r)
 if(w.e)s.push(C.rE)
-return A.bz(u,v,A.bb(s,v,C.aK,v,C.R,!1),v,v)}}
+return A.bA(u,v,A.bb(s,v,C.aK,v,C.R,!1),v,v)}}
 B.BJ.prototype={
 S(){return new B.alj(new A.bL())}}
 B.alj.prototype={
 t(d){var x=null
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,D.c6y,x,x),x,new A.bj(new B.bzt(),new B.bzu(this),C.bK,this.d,y.cA),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,D.c6o,x,x),x,new A.bj(new B.bzt(),new B.bzu(this),C.bK,this.d,y.cA),x,x)}}
 B.amD.prototype={
 Cm(d,e){return this.avb(d,e)},
 avb(d,e){var x=0,w=A.o(y.H),v,u,t
@@ -2767,7 +2767,7 @@ case 3:if(g!==!0||d.e==null){x=1
 break}if(C.p.ab(u.a.a).length<10){A.bi(d,"Please explain the reason in a few words.",!0)
 x=1
 break}x=4
-return A.d(A.ag(d,new B.bDZ(t,u),"Sent. The NamStay team will answer."),$async$Cm)
+return A.d(A.ag(d,new B.bDZ(t,u),"Sent. The NamCheckin team will answer."),$async$Cm)
 case 4:if(g)e.$0()
 case 1:return A.m(v,w)}})
 return A.n($async$Cm,w)},
@@ -2826,11 +2826,11 @@ return A.d(A.ag(n,new B.bbj(d,u,e,r,t,q,p),"Saved"),$async$CO)
 case 4:if(a1)u.C(new B.bbk(u))
 case 1:return A.m(v,w)}})
 return A.n($async$CO,w)},
-t(d){var x,w,v=this,u=null,t="place_id",s=y.p,r=A.bO(A.b([A.cE(u,u,u,D.aeg,u,u,new B.bbJ(v,d),u,u,u,"Shop and sales",u),A.cE(u,u,u,D.afp,u,u,new B.bbK(v,d),u,u,u,"Books for the accountant (Sage, Pastel, Odoo, audit)",u),A.cE(u,u,u,D.Gb,u,u,new B.bbL(v,d),u,u,u,"Proofs of payment",u),A.nQ("Money in and out","Money that came in, money spent, and the profit.")],s),u,u,u,u,u,u,u,u,D.c2e,u,u)
-s=A.eG(!0,new A.J(D.a9R,A.ao(A.b([A.aR(A.cV(D.Gh,D.c7L,new B.bbM(v,d),A.cb(C.U,u,H.jn,u,u,u,u)),1),C.ew,A.aR(A.cV(D.afo,D.c38,v.gaAN(),A.cb(C.a_,u,H.jn,u,u,u,u)),1)],s),C.B,C.t,C.u,0,u),u),!0,!1,C.a1,!0,!0)
+t(d){var x,w,v=this,u=null,t="place_id",s=y.p,r=A.bO(A.b([A.cE(u,u,u,D.aeg,u,u,new B.bbJ(v,d),u,u,u,"Shop and sales",u),A.cE(u,u,u,D.afp,u,u,new B.bbK(v,d),u,u,u,"Books for the accountant (Sage, Pastel, Odoo, audit)",u),A.cE(u,u,u,D.Gc,u,u,new B.bbL(v,d),u,u,u,"Proofs of payment",u),A.nQ("Money in and out","Money that came in, money spent, and the profit.")],s),u,u,u,u,u,u,u,u,D.c2a,u,u)
+s=A.eG(!0,new A.J(D.a9R,A.ao(A.b([A.aR(A.cV(D.Gi,D.c7E,new B.bbM(v,d),A.cb(C.U,u,H.jn,u,u,u,u)),1),C.ew,A.aR(A.cV(D.afo,D.c32,v.gaAN(),A.cb(C.a_,u,H.jn,u,u,u,u)),1)],s),C.B,C.t,C.u,0,u),u),!0,!1,C.a1,!0,!0)
 x=v.f
 w=v.a.c
-return A.bz(r,u,new A.bj(new B.bbN(v),new B.bbO(v,d),A.b([new A.cc("expenses",t,w),new A.cc("repairs",t,w)],y.k),x,y.aC),s,u)}}
+return A.bA(r,u,new A.bj(new B.bbN(v),new B.bbO(v,d),A.b([new A.cc("expenses",t,w),new A.cc("repairs",t,w)],y.k),x,y.aC),s,u)}}
 B.Jq.prototype={
 t(d){var x=null,w=this.d
 return A.aR(A.P(A.b([X.v3(A.j(A.aE(w==null?0:w),x,x,x,x,A.cF(x,x,this.e,x,x,x,x,x,x,x,x,18,x,x,C.al,x,x,!0,x,x,x,x,x,x,x,x),x,x,x),C.h4),A.j(this.c,x,x,x,x,C.dI,x,x,x)],y.p),C.X,C.t,C.u,0,C.y),1)}}
@@ -2847,8 +2847,8 @@ return A.d(I.ap0(u,v.a.c,d),$async$L_)
 case 2:if(f&&v.c!=null)v.C(new B.bnN(v))
 return A.m(null,w)}})
 return A.n($async$L_,w)},
-t(d){var x=this,w=null,v=A.bO(A.b([A.nQ("Rooms that owe money","Rooms that still owe money, and the total owed.")],y.p),w,w,w,w,w,w,w,w,D.c8D,w,w),u=x.d
-return A.bz(v,w,new A.bj(new B.bo0(x),new B.bo1(x),A.b([new A.cc("bookings","place_id",x.a.c)],y.k),u,y.v),w,w)}}
+t(d){var x=this,w=null,v=A.bO(A.b([A.nQ("Rooms that owe money","Rooms that still owe money, and the total owed.")],y.p),w,w,w,w,w,w,w,w,D.c8B,w,w),u=x.d
+return A.bA(v,w,new A.bj(new B.bo0(x),new B.bo1(x),A.b([new A.cc("bookings","place_id",x.a.c)],y.k),u,y.v),w,w)}}
 B.acT.prototype={
 t(d){return new A.fq(B.DI(this.c,new A.am(Date.now(),0,!1),new A.am(Date.now(),0,!1)),new B.b2V(),null,y.d)}}
 B.pC.prototype={
@@ -2860,7 +2860,7 @@ else{t=A.as(A.aQ(u).N(s))
 s=w.a.f
 x=t+" \u2192 "+A.as(A.aQ(u).N(s))}t=y.p
 s=A.P(A.b([A.j(w.a.d,v,v,v,v,v,v,v,v),A.j(x,v,v,v,v,C.at,v,v,v)],t),C.X,C.t,C.u,0,C.y)
-return A.uP(A.bz(A.bO(A.b([A.cE(v,v,v,M.xj,v,v,new B.biR(w,d),v,v,v,A.z("Choose dates"),v),A.c0e(C.iU,new B.biS(),new B.biT(w,d),"Print or download",y.N)],t),v,v,D.cbl,v,v,v,v,v,s,v,v),v,new A.bj(new B.biU(w),new B.biV(w),C.bK,v,y.V),v,v),0,2)}}
+return A.uP(A.bA(A.bO(A.b([A.cE(v,v,v,M.xj,v,v,new B.biR(w,d),v,v,v,A.z("Choose dates"),v),A.c0e(C.iU,new B.biS(),new B.biT(w,d),"Print or download",y.N)],t),v,v,D.cbl,v,v,v,v,v,s,v,v),v,new A.bj(new B.biU(w),new B.biV(w),C.bK,v,y.V),v,v),0,2)}}
 B.E9.prototype={
 yr(d,e,f,g){return this.aA1(d,e,f,g)},
 aCy(d,e,f){return this.yr(d,e,null,f)},
@@ -2891,17 +2891,17 @@ case 4:if(i)e.$0()
 case 1:return A.m(v,w)}})
 return A.n($async$yr,w)},
 t(d){var x=null
-return A.bz(A.bO(A.b([A.nQ("Check-in form","Instead of the paper book, choose what you ask every guest when they book in: ID or passport number, car registration, where they come from, reason for travel, and so on.\n\nGuests fill it on their phone when they book in at your guesthouse. Reception can fill it at the desk for walk-ins. Only your guesthouse sees the answers. You find them in the Guest book and in the Register.")],y.p),x,x,x,x,x,x,x,x,D.c2a,x,x),x,new A.bj(new B.avi(this),new B.avj(this),A.b([new A.cc("place_checkin_fields","place_id",this.c)],y.k),x,y.w),x,x)}}
+return A.bA(A.bO(A.b([A.nQ("Check-in form","Instead of the paper book, choose what you ask every guest when they book in: ID or passport number, car registration, where they come from, reason for travel, and so on.\n\nGuests fill it on their phone when they book in at your guesthouse. Reception can fill it at the desk for walk-ins. Only your guesthouse sees the answers. You find them in the Guest book and in the Register.")],y.p),x,x,x,x,x,x,x,x,D.c26,x,x),x,new A.bj(new B.avi(this),new B.avj(this),A.b([new A.cc("place_checkin_fields","place_id",this.c)],y.k),x,y.w),x,x)}}
 B.zs.prototype={
 S(){return new B.afL(new A.ad(C.a7,$.a3()))}}
 B.afL.prototype={
-t(d){var x,w,v,u=this,t=null,s=y.p,r=A.bO(A.b([A.nQ("Guest book","Every guest who booked with you, from the app or as a walk-in. One guest = the same phone number.\n\nSee how often they came, how many nights, what they paid and what they still owe. Guests with 3 or more stays are marked Regular: give them a discount to keep them coming back.\n\nRed: the guest is on the NamStay unpaid list.")],s),t,t,t,t,t,t,t,t,D.c7u,t,t),q=A.z("Name or phone")
+t(d){var x,w,v,u=this,t=null,s=y.p,r=A.bO(A.b([A.nQ("Guest book","Every guest who booked with you, from the app or as a walk-in. One guest = the same phone number.\n\nSee how often they came, how many nights, what they paid and what they still owe. Guests with 3 or more stays are marked Regular: give them a discount to keep them coming back.\n\nRed: the guest is on the NamCheckin unpaid list.")],s),t,t,t,t,t,t,t,t,D.c7o,t,t),q=A.z("Name or phone")
 q=A.ap(t,C.N,!1,t,!0,C.D,t,A.ar(),u.d,t,t,t,t,t,2,A.aq(t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,q,t,t,t,t,t,t,t,t,t,!0,!0,!1,t,C.pA,t,t,t,t,t,t,u.e.length===0?t:A.cE(t,t,t,D.afH,t,t,new B.bdi(u),t,t,t,t,t),t,t,t,t,t),C.A,!0,t,!0,t,!1,t,C.P,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,new B.bdj(u),t,!1,t,t,!1,t,!0,t,C.J,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.I,t,C.O,t,t,t,t)
 x=A.b([],s)
-for(w=D.bmi.gct(),w=w.gO(w);w.p();){v=w.gF()
+for(w=D.bmj.gct(),w=w.gO(w);w.p();){v=w.gF()
 x.push(new A.J(C.fB,A.cL(t,A.j(v.b,t,t,t,t,t,t,t,t),t,new B.bdk(u,v),u.f===v.a,t,t),t))}x=A.du(A.ao(x,C.B,C.t,C.u,0,t),t,C.A,C.ea,t,t,C.bq)
 w=u.e
-return A.bz(r,t,A.P(A.b([new A.J(D.aa4,q,t),x,A.aR(new A.bj(new B.bdl(u),new B.bdm(u),A.b([new A.cc("bookings","place_id",u.a.c)],y.k),new A.dk(w,y.O),y.w),1)],s),C.B,C.t,C.u,0,C.y),t,t)}}
+return A.bA(r,t,A.P(A.b([new A.J(D.aa4,q,t),x,A.aR(new A.bj(new B.bdl(u),new B.bdm(u),A.b([new A.cc("bookings","place_id",u.a.c)],y.k),new A.dk(w,y.O),y.w),1)],s),C.B,C.t,C.u,0,C.y),t,t)}}
 B.F9.prototype={
 DB(d){return this.aJS(d)},
 aJS(d){var x=0,w=A.o(y.H),v,u=this,t,s,r,q,p
@@ -2922,7 +2922,7 @@ case 4:if(f&&d.e!=null)A.K(d,!1).U(null)
 case 1:return A.m(v,w)}})
 return A.n($async$DB,w)},
 t(d){var x=null,w=this.d,v=w.h(0,"name")
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,A.j(v==null?"Guest":v,x,x,x,x,x,x,x,x),x,x),x,new A.bj(new B.aCI(this,w),new B.aCJ(this,w),C.bK,x,y.w),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,A.j(v==null?"Guest":v,x,x,x,x,x,x,x,x),x,x),x,new A.bj(new B.aCI(this,w),new B.aCJ(this,w),C.bK,x,y.w),x,x)}}
 B.B3.prototype={
 S(){return new B.ajk()}}
 B.ajk.prototype={
@@ -2940,12 +2940,12 @@ case"year":x.d=A.aw(A.aj(v),1,1,0,0,0,0)
 x.e=v
 break
 default:x.e=x.d=v}},
-t(d){var x,w=this,v=null,u=A.bO(A.b([A.nQ("Register","Your guest register: everyone who stayed, with booking-in and booking-out time, who did it, the check-in form answers and what they paid. It replaces the paper book. Download it as PDF for the police, tourism board or your own records.")],y.p),v,v,v,v,v,v,v,v,D.c5E,v,v),t=w.d
+t(d){var x,w=this,v=null,u=A.bO(A.b([A.nQ("Register","Your guest register: everyone who stayed, with booking-in and booking-out time, who did it, the check-in form answers and what they paid. It replaces the paper book. Download it as PDF for the police, tourism board or your own records.")],y.p),v,v,v,v,v,v,v,v,D.c5s,v,v),t=w.d
 t===$&&A.a()
 t=t.j(0)
 x=w.e
 x===$&&A.a()
-return A.bz(u,v,new A.bj(new B.bsU(w),new B.bsV(w),C.bK,new A.dk(t+x.j(0),y.O),y.w),v,v)}}
+return A.bA(u,v,new A.bj(new B.bsU(w),new B.bsV(w),C.bK,new A.dk(t+x.j(0),y.O),y.w),v,v)}}
 B.vM.prototype={
 S(){return new B.Wx()}}
 B.Wx.prototype={
@@ -2993,24 +2993,24 @@ this.C(new B.boc(this,d))},
 gKd(){var x=this.e
 return J.e(x==null?null:x.h(0,"is_owner"),!0)},
 t(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h="id"
-if(j.f!=null){x=A.bO(i,i,i,i,i,i,i,i,i,D.a_6,i,i)
+if(j.f!=null){x=A.bO(i,i,i,i,i,i,i,i,i,D.a_7,i,i)
 w=j.f
 w.toString
-return A.bz(x,i,new A.cq(C.eO,A.fe(w),A.fc(C.hs,j.ga93(),i),i),i,i)}x=j.d
-if(x==null)return C.XF
-if(J.fn(x)){x=A.bO(i,i,i,i,i,i,i,i,i,D.a_6,i,i)
+return A.bA(x,i,new A.cq(C.eO,A.fe(w),A.fc(C.hs,j.ga93(),i),i),i,i)}x=j.d
+if(x==null)return C.XG
+if(J.fn(x)){x=A.bO(i,i,i,i,i,i,i,i,i,D.a_7,i,i)
 w=$.cW.c==="staff"?"You are not working at any place yet.":"Register your guesthouse, hotel or self-catering."
 v=A.b([],y.p)
 if($.cW.c!=="staff")v.push(A.b1(U.As,new B.bon(j,d),i))
 v.push(C.ai)
-v.push(A.fc(D.cam,new B.boo(j,d),i))
-return A.bz(x,i,new A.cq(C.dA,w,A.P(v,C.B,C.t,C.u,0,C.y),i),i,i)}u=j.e
+v.push(A.fc(D.cah,new B.boo(j,d),i))
+return A.bA(x,i,new A.cq(C.dA,w,A.P(v,C.B,C.t,C.u,0,C.y),i),i,i)}u=j.e
 if(J.e(u.h(0,"blocked"),!0)){x=u.h(0,"name")
 x=A.bO(i,i,i,i,i,i,i,i,i,A.j(x==null?"My place":x,i,i,i,i,i,i,i,i),i,i)
-w=j.gKd()?"Your NamStay account is blocked because this month is not paid.\n\nPay the monthly fee and upload the proof. Your account opens again straight away for 72 hours while the NamStay team checks it.":"This place is blocked because the owner has not paid the NamStay subscription.\nPlease ask the owner to pay."
+w=j.gKd()?"Your NamCheckin account is blocked because this month is not paid.\n\nPay the monthly fee and upload the proof. Your account opens again straight away for 72 hours while the NamCheckin team checks it.":"This place is blocked because the owner has not paid the NamCheckin subscription.\nPlease ask the owner to pay."
 v=y.p
 t=A.b([],v)
-if(j.gKd())t.push(A.cV(D.Gb,D.c7f,new B.bop(j,d),i))
+if(j.gKd())t.push(A.cV(D.Gc,D.c74,new B.bop(j,d),i))
 t.push(C.ai)
 t.push(A.fc(D.cb1,j.ga93(),i))
 s=j.d
@@ -3022,7 +3022,7 @@ s=J.d1(s,new B.boq(u))
 r=J.bf(s.a)
 s=new A.hF(r,s.b)
 while(s.p()){q=r.gF()
-v.push(A.b0(A.j("Open "+A.f(q.h(0,"name")),i,i,i,i,i,i,i,i),i,i,new B.bor(j,q),i,i))}C.i.H(t,v)}return A.bz(x,i,new A.cq(H.Fx,w,A.P(t,C.B,C.t,C.u,0,C.y),i),i,i)}if(D.bYL.n(0,u.h(0,"role"))){x=A.f(u.h(0,h))
+v.push(A.b0(A.j("Open "+A.f(q.h(0,"name")),i,i,i,i,i,i,i,i),i,i,new B.bor(j,q),i,i))}C.i.H(t,v)}return A.bA(x,i,new A.cq(H.Fy,w,A.P(t,C.B,C.t,C.u,0,C.y),i),i,i)}if(D.bYL.n(0,u.h(0,"role"))){x=A.f(u.h(0,h))
 w=j.d
 w.toString
 return new B.a9a(u,w,j.ga3S(),new B.bos(j),new A.dk("p"+x,y.O))}x=A.f(u.h(0,h))
@@ -3037,10 +3037,10 @@ o=j.gKd()||J.e(u.h(0,"is_manager"),!0)
 n=j.d
 n.toString
 m=A.b([],y.p)
-if($.hX!=null)m.push(new A.J(C.vK,B.bYZ(D.afE,new A.p("Switch user",i,i,i,i,i),A.ap1(),A.cb(i,i,C.YO,C.eo,i,i,i)),i))
+if($.hX!=null)m.push(new A.J(C.vK,B.bYZ(D.afE,new A.p("Switch user",i,i,i,i,i),A.ap1(),A.cb(i,i,C.YP,C.eo,i,i,i)),i))
 l=$.KO()
 k=y.S
-return A.bz(A.bO(m,i,i,new A.AY(new A.J(D.lX,A.q1(!1,new B.bot(j),D.bcc,A.dt([l.a],k),!1,k),i),H.jn,i),i,i,i,i,i,new B.Q0(u,n,j.ga3S(),new B.bou(j),i),8,66),i,[new B.amb(u,new B.bov(j),new A.dk("t"+x,w)),new B.a9b(t,new A.dk("r"+v,w)),new B.acY(r,new A.dk("b"+s,w)),new B.ahb(u,p,o,new B.bow(j),new A.dk("m"+q,w))][l.a],i,i)}}
+return A.bA(A.bO(m,i,i,new A.AY(new A.J(D.lX,A.q1(!1,new B.bot(j),D.bcc,A.dt([l.a],k),!1,k),i),H.jn,i),i,i,i,i,i,new B.Q0(u,n,j.ga3S(),new B.bou(j),i),8,66),i,[new B.amb(u,new B.bov(j),new A.dk("t"+x,w)),new B.a9b(t,new A.dk("r"+v,w)),new B.acY(r,new A.dk("b"+s,w)),new B.ahb(u,p,o,new B.bow(j),new A.dk("m"+q,w))][l.a],i,i)}}
 B.Q0.prototype={
 KG(d){return this.aMq(d)},
 aMq(d){var x=0,w=A.o(y.H),v=this,u
@@ -3062,7 +3062,7 @@ p=p.h(0,"name")
 w=y.p
 p=A.aR(A.P(A.b([A.j(p==null?"":p,1,C.bk,u,u,D.cg4,u,u,u),A.j(x,1,C.bk,u,u,C.AJ,u,u,u)],w),C.X,C.t,C.a4,0,C.y),1)
 v=A.cn(99)
-return A.e_(!1,C.ap,!0,q,A.dC(!1,o,!0,new A.J(D.Ed,A.ao(A.b([D.a5Y,C.ew,p,C.bs,A.cR(u,A.ao(A.b([D.aft,C.lb,A.j(r>1?A.z("Change")+" ("+s.gv(t)+")":A.z("Details"),u,u,u,u,U.a_K,u,u,u)],w),C.B,C.t,C.a4,0,u),C.a2,u,u,new A.cw(C.W,u,u,v,u,u,C.aV),u,u,u,D.Ed,u,u,u)],w),C.B,C.t,C.u,0,u),u),u,!0,u,u,u,u,u,u,u,u,u,u,u,new B.aMi(this,d),u,u,u,u,u,u,u),C.a2,D.a6N,0,u,u,u,u,u,C.bT)}}
+return A.e_(!1,C.ap,!0,q,A.dC(!1,o,!0,new A.J(D.Ee,A.ao(A.b([D.a5Y,C.ew,p,C.bs,A.cR(u,A.ao(A.b([D.aft,C.lb,A.j(r>1?A.z("Change")+" ("+s.gv(t)+")":A.z("Details"),u,u,u,u,U.a_L,u,u,u)],w),C.B,C.t,C.a4,0,u),C.a2,u,u,new A.cw(C.W,u,u,v,u,u,C.aV),u,u,u,D.Ee,u,u,u)],w),C.B,C.t,C.u,0,u),u),u,!0,u,u,u,u,u,u,u,u,u,u,u,new B.aMi(this,d),u,u,u,u,u,u,u),C.a2,D.a6N,0,u,u,u,u,u,C.bT)}}
 B.I_.prototype={
 ta(d,e,f,g){return this.aOs(d,e,f,g)},
 aOs(d,e,f,g){var x=0,w=A.o(y.H),v,u=this,t,s
@@ -3103,7 +3103,7 @@ v=A.j(q,s,s,s,s,s,s,s,s)
 u=A.b([],y.p)
 if(C.yP.h(0,o)!=null){o=C.yP.h(0,o)
 o.toString
-u.push(A.nQ(q,o))}return A.bz(A.bO(u,s,s,s,s,s,s,s,s,v,s,s),s,new A.bj(new B.aZ0(t,p,x),new B.aZ1(t,w),A.b([new A.cc("bookings",r,p),new A.cc("rooms",r,p)],y.k),s,y.Z),s,s)}}
+u.push(A.nQ(q,o))}return A.bA(A.bO(u,s,s,s,s,s,s,s,s,v,s,s),s,new A.bj(new B.aZ0(t,p,x),new B.aZ1(t,w),A.b([new A.cc("bookings",r,p),new A.cc("rooms",r,p)],y.k),s,y.Z),s,s)}}
 B.GD.prototype={
 DI(d){return this.aJR(d)},
 aJR(d){var x=0,w=A.o(y.H),v,u=this,t
@@ -3122,7 +3122,7 @@ r=r==null?v:J.v(r,"name")
 s=A.j(s+" \xb7 "+A.f(r==null?"":r),v,v,v,v,C.ez,v,v,v)
 r=A.j(A.as(u.h(0,"check_in"))+" \u2192 "+A.as(u.h(0,"check_out"))+" \xb7 ref "+A.f(u.h(0,"ref"))+" \xb7 sent "+A.ci(u.h(0,"proof_at")),v,v,v,v,C.at,v,v,v)
 x=y.p
-return A.aW(new A.J(C.aw,A.P(A.b([s,r,A.j("Check your bank or e-wallet: did "+A.aE(t>0?t:u.h(0,"total_nad"))+" arrive with reference "+A.f(u.h(0,"ref"))+"?",v,v,v,v,C.aH,v,v,v),C.S,A.bw(C.ab,A.b([A.ca(G.FW,G.ZX,new B.aNx(w,d),v),A.cV(A3.Ga,A6.ti,new B.aNy(w,d),A.cb(C.U,v,v,v,v,v,v)),A.fc(G.a_7,new B.aNz(w,d),A.f3(v,v,v,v,v,v,v,v,v,C.a_,v,v,v,v,v,v,v,v,v,v)),A.b0(C.Ar,v,v,new B.aNA(w,d),v,v)],x),C.ad,8,8)],x),C.aa,C.t,C.u,0,C.y),v),v,C.aT,C.b2,v)}}
+return A.aW(new A.J(C.aw,A.P(A.b([s,r,A.j("Check your bank or e-wallet: did "+A.aE(t>0?t:u.h(0,"total_nad"))+" arrive with reference "+A.f(u.h(0,"ref"))+"?",v,v,v,v,C.aH,v,v,v),C.S,A.bx(C.ab,A.b([A.ca(G.FX,G.ZY,new B.aNx(w,d),v),A.cV(A4.Gb,A6.ti,new B.aNy(w,d),A.cb(C.U,v,v,v,v,v,v)),A.fc(G.a_8,new B.aNz(w,d),A.f3(v,v,v,v,v,v,v,v,v,C.a_,v,v,v,v,v,v,v,v,v,v)),A.b0(C.Ar,v,v,new B.aNA(w,d),v,v)],x),C.ad,8,8)],x),C.aa,C.t,C.u,0,C.y),v),v,C.aT,C.b2,v)}}
 B.x_.prototype={
 t(d){var x,w,v,u,t,s,r=this,q="status",p=null,o="guest_country",n="cancel_reason",m="arrived_at",l=r.c,k=A.mj(l),j=A.bN(l.h(0,"guest_phone")),i=y.s,h=C.i.n(A.b(["held","paid","checked_in"],i),l.h(0,q)),g=A.f(l.h(0,"guest_name")),f=l.h(0,"rooms")
 f=f==null?p:J.v(f,"name")
@@ -3147,18 +3147,18 @@ f=A.j(C.i.aK(f," \xb7 "),p,p,p,p,p,p,p,p)
 t=A.b([A.j("Paid "+A.aE(l.h(0,"paid_nad"))+" of "+A.aE(l.h(0,"total_nad")),p,p,p,p,C.aH,p,p,p)],v)
 s=k>0
 if(s&&h)t.push(new A.br("Owes "+A.aE(k),C.a_,C.b4,p))
-if(k<=0)t.push(D.bRP)
-g=A.b([w,C.ex,g,f,C.b_,A.bw(C.ab,t,C.tN,4,6)],v)
+if(k<=0)t.push(D.bRO)
+g=A.b([w,C.ex,g,f,C.b_,A.bx(C.ab,t,C.tN,4,6)],v)
 if(s&&h&&!J.e(l.h(0,q),"held")){f=A.cn(12)
-g.push(A.cR(p,A.P(A.b([A.j("Owing "+A.aE(k),p,p,p,p,C.a_s,p,p,p),D.c0Q,C.S,A.ao(A.b([A.aR(A.cV(C.xa,D.c9g,new B.b4i(r,d,k),A.cb(C.U,p,C.la,p,p,p,p)),1),C.bs,A.aR(A.ca(C.px,D.c3I,new B.b4j(r,d,k),A.f3(p,p,C.M,p,p,p,p,p,p,p,p,C.la,p,p,p,p,p,p,p,p)),1)],v),C.B,C.t,C.u,0,p)],v),C.aa,C.t,C.u,0,C.y),C.a2,p,p,new A.cw(C.b4,p,p,f,p,p,C.aV),p,p,C.dQ,C.e9,p,p,p))}if(l.h(0,"cancel_requested_at")!=null&&C.i.n(A.b(["held","paid"],i),l.h(0,q)))g.push(new A.J(C.en,A.j("Wants to cancel"+(l.h(0,n)==null?"":": "+A.f(l.h(0,n))),p,p,p,p,C.dq,p,p,p),p))
+g.push(A.cR(p,A.P(A.b([A.j("Owing "+A.aE(k),p,p,p,p,C.a_t,p,p,p),D.c0O,C.S,A.ao(A.b([A.aR(A.cV(C.xa,D.c9d,new B.b4i(r,d,k),A.cb(C.U,p,C.la,p,p,p,p)),1),C.bs,A.aR(A.ca(C.px,D.c3E,new B.b4j(r,d,k),A.f3(p,p,C.M,p,p,p,p,p,p,p,p,C.la,p,p,p,p,p,p,p,p)),1)],v),C.B,C.t,C.u,0,p)],v),C.aa,C.t,C.u,0,C.y),C.a2,p,p,new A.cw(C.b4,p,p,f,p,p,C.aV),p,p,C.dQ,C.e9,p,p,p))}if(l.h(0,"cancel_requested_at")!=null&&C.i.n(A.b(["held","paid"],i),l.h(0,q)))g.push(new A.J(C.en,A.j("Wants to cancel"+(l.h(0,n)==null?"":": "+A.f(l.h(0,n))),p,p,p,p,C.dq,p,p,p),p))
 if(l.h(0,m)!=null&&C.i.n(A.b(["held","paid"],i),l.h(0,q)))g.push(A.j("Arrived at "+B.bV3(l.h(0,m))+", not booked in yet",p,p,p,p,C.lh,p,p,p))
 if(h||J.e(l.h(0,q),"checked_out"))g.push(new I.LK(l,r.d,p))
 if(h)i=!x||s
 else i=!1
 if(i){i=A.b([],v)
 if(u)i.push(A.dj(A_.fH,C.e0,new B.b4k(j),p))
-if(s&&!J.e(l.h(0,q),"held"))i.push(A.dj(D.xi,D.cal,new B.b4l(r,d),p))
-g.push(A.bw(C.ab,i,C.ad,0,4))}return new A.J(C.b2,A.aW(A.dC(!1,p,!0,new A.J(C.aw,A.P(g,C.X,C.t,C.u,0,C.y),p),p,!0,p,p,p,p,p,p,p,p,p,p,p,new B.b4m(r,d),p,p,p,p,p,p,p),C.bG,p,p,p),p)}}
+if(s&&!J.e(l.h(0,q),"held"))i.push(A.dj(D.xi,D.cag,new B.b4l(r,d),p))
+g.push(A.bx(C.ab,i,C.ad,0,4))}return new A.J(C.b2,A.aW(A.dC(!1,p,!0,new A.J(C.aw,A.P(g,C.X,C.t,C.u,0,C.y),p),p,!0,p,p,p,p,p,p,p,p,p,p,p,new B.b4m(r,d),p,p,p,p,p,p,p),C.bG,p,p,p),p)}}
 B.acY.prototype={
 t(d){return new A.bj(new B.b4r(this),new B.b4s(),A.b([new A.cc("bookings","place_id",this.c)],y.k),null,y.w)}}
 B.ahb.prototype={
@@ -3191,13 +3191,13 @@ B.amb.prototype={
 t(d){var x="place_id",w="id",v=this.c
 return new A.bj(new B.bDt(this),new B.bDu(this),A.b([new A.cc("bookings",x,v.h(0,w)),new A.cc("rooms",x,v.h(0,w)),new A.cc("shifts",x,v.h(0,w)),new A.cc("places",w,v.h(0,w)),new A.cc("guest_requests",x,v.h(0,w)),new A.cc("repairs",x,v.h(0,w)),new A.cc("stay_extensions",x,v.h(0,w)),new A.cc("relocations",x,v.h(0,w)),new A.cc("place_chats",x,v.h(0,w)),new A.cc("notifications","user_id",A.dJ()),new A.cc("payment_proofs",x,v.h(0,w))],y.k),null,y.aU)}}
 B.wZ.prototype={
-t(d){var x=this,w=null,v=A.bg(x.c,C.a_,w,30),u=A.j(x.d,w,w,w,w,D.a_E,w,w,w)
+t(d){var x=this,w=null,v=A.bg(x.c,C.a_,w,30),u=A.j(x.d,w,w,w,w,D.a_F,w,w,w)
 return A.aW(A.aK(!1,w,w,w,!0,w,w,w,!0,w,v,w,w,w,w,w,x.f,!1,w,w,w,w,w,A.j(x.e,w,w,w,w,w,w,w,w),w,u,w,D.agK,w),w,C.b4,C.b2,w)}}
 B.Cg.prototype={
 t(d){var x=this,w=null,v=x.e,u=y.p
 return A.aW(A.dC(!1,w,!0,new A.J(C.e9,A.P(A.b([X.v3(A.ao(A.b([A.bg(x.f,v,w,26),C.bs,A.j(x.c,w,w,w,w,A.cF(w,w,v,w,w,w,w,w,w,w,w,34,w,w,C.al,w,1.1,!0,w,w,w,w,w,w,w,w),w,w,w)],u),C.B,C.t,C.a4,0,w),C.nW),C.b_,A.j(x.d,2,C.bk,w,w,D.ccA,C.aY,w,w)],u),C.B,C.cH,C.u,0,C.y),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,x.r,w,w,w,w,w,w,w),C.bG,w,w,w)}}
 B.akQ.prototype={
-t(d){var x,w,v=null,u=J.e(this.c.h(0,"on_shift"),!0),t=u?C.ak:C.M,s=u?D.FQ:D.FR
+t(d){var x,w,v=null,u=J.e(this.c.h(0,"on_shift"),!0),t=u?C.ak:C.M,s=u?D.FR:D.FS
 s=A.bg(s,u?C.U:C.aJ,v,30)
 x=A.aR(A.j(u?"You are ON shift. You get the alerts.":"You are OFF shift.",v,v,v,v,C.a3,v,v,v),1)
 w=A.cb(u?C.bh:C.U,v,D.c_9,v,v,v,v)
@@ -3218,19 +3218,19 @@ if(h!=null)s.push(A.j(h,u,u,u,u,C.at,u,u,u))
 s.push(C.b_)
 t=A.b([],t)
 for(x=f.length,w=0;w<x;++w){v=f[w]
-t.push(A.cL(u,A.j(g.$1(v),u,u,u,u,u,u,u,u),u,new B.buR(this,e,v),J.e(this.d.h(0,e),v),u,u))}s.push(A.bw(C.ab,t,C.ad,6,6))
+t.push(A.cL(u,A.j(g.$1(v),u,u,u,u,u,u,u,u),u,new B.buR(this,e,v),J.e(this.d.h(0,e),v),u,u))}s.push(A.bx(C.ab,t,C.ad,6,6))
 return A.P(s,C.X,C.t,C.u,0,C.y)},
 y9(d,e,f,g){return this.a3R(d,e,f,g,null)},
-t(d){var x,w,v,u,t,s=this,r=null,q="keep_pct",p=s.d,o=y.p,n=A.bO(A.b([A.nQ("Reservation rules","Your own conditions for reservations. Guests see them before they reserve and on their booking.\n\nA reservation that is not paid in time is released automatically, so the room can be sold again. A smaller payment does not keep the room: it stays in your books and is marked to give back.\n\nAdvance reservation: a stay that starts many days from now. You can give guests more time to pay for those.")],o),r,r,r,r,r,r,r,r,D.c6v,r,r)
+t(d){var x,w,v,u,t,s=this,r=null,q="keep_pct",p=s.d,o=y.p,n=A.bO(A.b([A.nQ("Reservation rules","Your own conditions for reservations. Guests see them before they reserve and on their booking.\n\nA reservation that is not paid in time is released automatically, so the room can be sold again. A smaller payment does not keep the room: it stays in your books and is marked to give back.\n\nAdvance reservation: a stay that starts many days from now. You can give guests more time to pay for those.")],o),r,r,r,r,r,r,r,r,D.c6l,r,r)
 if(p==null)o=C.dw
-else{x=A.b([s.a3R("Time to pay to keep the room","hold_hours",D.b_J,new B.buV(),"If not paid in this time, the reservation is released."),s.y9("How much must be paid to keep the room",q,D.auz,new B.buW())],o)
+else{x=A.b([s.a3R("Time to pay to keep the room","hold_hours",D.b_L,new B.buV(),"If not paid in this time, the reservation is released."),s.y9("How much must be paid to keep the room",q,D.auz,new B.buW())],o)
 if(J.e(p.h(0,q),0)){w=A.b([],o)
-for(v=0;v<5;++v){u=D.b3R[v]
+for(v=0;v<5;++v){u=D.b3U[v]
 t=u==null?"Reception decides":u
-w.push(A.cL(r,new A.p(t,r,r,r,r,r),r,new B.buX(s,u),s.r==u,r,r))}C.i.H(x,A.b([C.dZ,D.cbc,D.caS,C.b_,A.bw(C.ab,w,C.ad,6,6)],o))}x.push(s.y9("Advance reservation = stay starts at least","advance_days",D.b5u,new B.buY()))
-x.push(A.fP(C.a1,r,new B.buZ(s,p),r,r,D.c53,!s.f))
+w.push(A.cL(r,new A.p(t,r,r,r,r,r),r,new B.buX(s,u),s.r==u,r,r))}C.i.H(x,A.b([C.dZ,D.cbc,D.caS,C.b_,A.bx(C.ab,w,C.ad,6,6)],o))}x.push(s.y9("Advance reservation = stay starts at least","advance_days",D.b5w,new B.buY()))
+x.push(A.fP(C.a1,r,new B.buZ(s,p),r,r,D.c4X,!s.f))
 if(!s.f)x.push(s.y9("Time to pay for advance reservations","advance_hold_hours",D.aOE,new B.bv_()))
-x.push(s.y9("Minimum stay","min_nights",D.ba3,new B.bv0()))
+x.push(s.y9("Minimum stay","min_nights",D.ba4,new B.bv0()))
 x.push(s.y9("Guests can reserve up to","max_days_ahead",D.aiq,new B.bv1()))
 x.push(s.y9("Free cancellation","free_cancel_days",D.ain,new B.bv2()))
 x.push(C.dZ)
@@ -3241,11 +3241,11 @@ x.push(D.bXA)
 o=A.b([],o)
 for(t=A.cY(p,y.N,y.z),t.l(0,"rules",w.a.a),w=new A.am(Date.now(),0,!1),w=A.bVm(t,A.aw(A.aj(w),A.an(w),A.b7(w),0,0,0,0).df(1728e8),1000),t=w.length,v=0;v<w.length;w.length===t||(0,A.G)(w),++v)o.push(A.j("\u2022 "+w[v],r,r,r,r,r,r,r,r))
 o.push(C.b_)
-o.push(D.c0U)
+o.push(D.c0R)
 x.push(A.aW(new A.J(C.aw,A.P(o,C.X,C.t,C.u,0,C.y),r),r,C.aT,r,r))
 x.push(C.ar)
 x.push(A.b1(C.ce,new B.bv3(s,d,p),r))
-o=A.bb(x,r,C.aK,r,C.R,!1)}return A.bz(n,r,o,r,r)}}
+o=A.bb(x,r,C.aK,r,C.R,!1)}return A.bA(n,r,o,r,r)}}
 B.a9b.prototype={
 t(d){var x="place_id",w=this.c
 return new A.bj(new B.aRZ(this),new B.aS_(this),A.b([new A.cc("bookings",x,w),new A.cc("rooms",x,w),new A.cc("repairs",x,w)],y.k),null,y.aD)},
@@ -3265,8 +3265,8 @@ else s=J.e(w.h(0,"pay_state"),"part")?"Booked \xb7 part paid":"Booked \xb7 not p
 return new B.qs("booked",C.ax,s,w.h(0,t),w)}return new B.qs("available",C.U,"Available",v==null?"No bookings ahead":"Available until "+A.as(v.h(0,"check_in")),null)},
 aRh(d,e,f,g){var x,w="housekeeping",v="being_cleaned",u=null,t=J.e(e.h(0,w),"cleaning")||J.e(e.h(0,w),v),s=J.e(e.h(0,w),v),r=f.d,q=A.cn(16),p=A.cn(16),o=y.p,n=A.b([A.aR(A.j(e.h(0,"name"),u,u,u,u,D.ccE,u,u,u),1)],o)
 if(t)n.push(D.aer)
-o=A.b([A.ao(n,C.B,C.t,C.u,0,u),C.eX,A.j(f.c,u,u,u,u,C.a_J,u,u,u)],o)
-if(r!=null)o.push(A.j(r,2,C.bk,u,u,C.a_w,u,u,u))
+o=A.b([A.ao(n,C.B,C.t,C.u,0,u),C.eX,A.j(f.c,u,u,u,u,C.a_K,u,u,u)],o)
+if(r!=null)o.push(A.j(r,2,C.bk,u,u,C.a_x,u,u,u))
 if(t){n=s?C.bh:C.a_
 x=A.cn(99)
 o.push(A.cR(u,A.j(s?"Being cleaned":"Needs cleaning",u,u,u,u,D.cgF,u,u,u),C.a2,u,u,new A.cw(n,u,u,x,u,u,C.aV),u,u,C.en,D.aay,u,u,u))}return A.e_(!1,C.ap,!0,q,A.dC(!1,p,!0,new A.J(C.aw,A.P(o,C.X,C.t,C.u,0,C.y),u),u,!0,u,u,u,u,u,u,u,u,u,u,u,new B.aRM(this,d,e,f.e,t,g),u,u,u,u,u,u,u),C.a2,f.b,0,u,u,u,u,u,C.bT)},
@@ -3391,7 +3391,7 @@ return A.n($async$zi,w)},
 Lo(d,e){var x=null
 return new A.J(C.b2,A.ao(A.b([A.fU(C.W,A.j(d,x,x,x,x,C.AK,x,x,x),12),C.ew,A.aR(A.j(A.z(e),x,x,x,x,x,x,x,x),1)],y.p),C.X,C.t,C.u,0,x),x)},
 t(d){var x=null
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,new A.p("Shared front-desk device",x,x,x,x,x),x,x),x,new A.dE($.bQ9(),new B.bya(this),x,x,y.J),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,new A.p("Shared front-desk device",x,x,x,x,x),x,x),x,new A.dE($.bQ9(),new B.bya(this),x,x,y.J),x,x)}}
 B.a9a.prototype={
 t(d){var x,w,v,u,t,s=this,r=null,q=s.c,p=A.aG(q.h(0,"id")),o=J.e(q.h(0,"on_shift"),!0),n=y.p,m=A.b([],n)
 if($.hX!=null)m.push(A.cE(r,r,r,C.xg,r,r,A.ap1(),r,r,r,"Switch user",r))
@@ -3399,11 +3399,11 @@ m.push(A.cE(r,r,r,D.afs,r,r,new B.aRq(d,p),r,r,r,"My tasks and leave",r))
 m.push(A.cE(r,r,r,C.xd,r,r,new B.aRr(d,p),r,r,r,"Help",r))
 m=A.bO(m,r,r,r,r,r,r,r,r,new B.Q0(q,s.d,s.e,s.f,r),8,66)
 x=o?C.ak:C.aT
-w=o?D.FQ:D.FR
+w=o?D.FR:D.FS
 w=A.bg(w,o?C.U:C.ax,r,r)
 v=A.j(o?"You are on shift":"You are not on shift",r,r,r,r,C.a3,r,r,r)
 u=A.j(o?"Alerts for your work come to this phone.":"Start your shift when you begin work.",r,r,r,r,r,r,r,r)
-t=A.cb(o?C.bh:C.U,r,D.Z_,r,r,r,r)
+t=A.cb(o?C.bh:C.U,r,D.Z0,r,r,r,r)
 x=A.aW(A.aK(!1,r,r,r,!0,r,r,r,!0,r,w,r,r,r,r,r,r,!1,r,r,r,r,r,u,r,v,r,A.b1(A.j(o?"End":"Start",r,r,r,r,r,r,r,r),new B.aRs(s,d,o,p),t),r),r,x,r,r)
 switch(A.aG(q.h(0,"role"))){case"cleaner":q=new B.ads(p,r)
 break
@@ -3411,8 +3411,8 @@ case"security":q=new B.afF(p,r)
 break
 case"kitchen":q=B.aQT(!0,p,!0)
 break
-default:q=A.P(A.b([A.ca(Y.mb,D.c8b,new B.aRt(d,p),r),D.bXO,B.aQT(!1,p,!0)],n),C.aa,C.t,C.u,0,C.y)
-break}return A.bz(m,r,A.bb(A.b([x,C.zf,C.vI,C.S,q],n),r,C.aK,r,C.R,!1),r,r)}}
+default:q=A.P(A.b([A.ca(Y.mb,D.c87,new B.aRt(d,p),r),D.bXO,B.aQT(!1,p,!0)],n),C.aa,C.t,C.u,0,C.y)
+break}return A.bA(m,r,A.bb(A.b([x,C.zf,C.vI,C.S,q],n),r,C.aK,r,C.R,!1),r,r)}}
 B.ads.prototype={
 t(d){var x="place_id",w=this.c
 return new A.bj(new B.b6u(this),new B.b6v(),A.b([new A.cc("rooms",x,w),new A.cc("guest_requests",x,w)],y.k),null,y.ax)}}
@@ -3422,7 +3422,7 @@ B.a7G.prototype={
 t(d){return new A.bj(new B.aM7(this),new B.aM8(),A.b([new A.cc("price_offers","place_id",this.c)],y.k),null,y.w)}}
 B.At.prototype={
 t(d){var x=null,w=this.c
-return A.uP(A.bz(A.bO(x,x,x,D.cbm,x,x,x,x,x,D.c6R,x,x),x,A.wC(A.b([new B.WT(w,!0,x),new B.WT(w,!1,x)],y.p)),x,x),0,2)}}
+return A.uP(A.bA(A.bO(x,x,x,D.cbm,x,x,x,x,x,D.c6H,x,x),x,A.wC(A.b([new B.WT(w,!0,x),new B.WT(w,!1,x)],y.p)),x,x),0,2)}}
 B.WT.prototype={
 t(d){return new A.bj(new B.brW(this),new B.brX(this),A.b([new A.cc("payment_proofs","place_id",this.c)],y.k),null,y.w)}}
 B.aiF.prototype={
@@ -3495,9 +3495,9 @@ x=$.M().b
 x===$&&A.a()
 x=x.ay
 x===$&&A.a()
-u.push(new A.fq(x.bf("proofs").qH(j,3600),new B.brR(t,d),r,y.b))}else u.push(A.ca(D.aek,D.c9F,new B.brS(t,d),r))
+u.push(new A.fq(x.bf("proofs").qH(j,3600),new B.brR(t,d),r,y.b))}else u.push(A.ca(D.aek,D.c9B,new B.brS(t,d),r))
 u.push(C.ai)
-if(l)u.push(A.ao(A.b([A.aR(A.cV(C.xa,O.np,new B.brT(t,d),A.cb(C.U,r,H.jn,r,r,r,r)),1),C.bs,A.aR(A.ca(C.Gn,D.Ao,new B.brU(t,d),A.f3(r,r,r,r,r,r,r,r,r,C.a_,r,H.jn,r,r,r,r,r,r,r,r)),1)],w),C.B,C.t,C.u,0,r))
+if(l)u.push(A.ao(A.b([A.aR(A.cV(C.xa,O.np,new B.brT(t,d),A.cb(C.U,r,H.jn,r,r,r,r)),1),C.bs,A.aR(A.ca(C.Go,D.Ao,new B.brU(t,d),A.f3(r,r,r,r,r,r,r,r,r,C.a_,r,H.jn,r,r,r,r,r,r,r,r)),1)],w),C.B,C.t,C.u,0,r))
 else{if(J.e(m.h(0,s),p)){j=A.aE(m.h(0,"accepted_nad"))
 x=m.h(0,o)
 j="\u2705 Accepted "+j+" by "+A.f(x==null?"":x)+" \xb7 "+A.bUI(m.h(0,n))}else{j=m.h(0,o)
@@ -3611,14 +3611,14 @@ w.toString
 x=A.aL(new B.bhM(this,d),!1,null,y.z)
 return A.K(w,!1).ak(x)},
 aHE(){return this.a7E(null)},
-t(d){var x=this,w=null,v=A.bO(A.b([A.cE(w,w,w,M.xk,w,w,new B.bic(x),w,w,w,A.z("Stock history"),w)],y.p),w,w,w,w,w,w,w,w,D.c35,w,w),u=A.Ny(w,w,C.fI,D.a_5,new B.bid(x)),t=x.d
-return A.bz(v,w,new A.bj(new B.bie(x),new B.bif(x),A.b([new A.cc("menu_items","place_id",x.a.c)],y.k),t,y.w),w,u)}}
+t(d){var x=this,w=null,v=A.bO(A.b([A.cE(w,w,w,M.xk,w,w,new B.bic(x),w,w,w,A.z("Stock history"),w)],y.p),w,w,w,w,w,w,w,w,D.c31,w,w),u=A.Ny(w,w,C.fI,D.a_6,new B.bid(x)),t=x.d
+return A.bA(v,w,new A.bj(new B.bie(x),new B.bif(x),A.b([new A.cc("menu_items","place_id",x.a.c)],y.k),t,y.w),w,u)}}
 B.K1.prototype={
 t(d){var x=this,w=null
 return A.aR(A.dC(!1,A.cn(10),!0,new A.J(C.vM,A.P(A.b([A.j(x.c,w,w,w,w,A.cF(w,w,x.e,w,w,w,w,w,w,w,w,24,w,w,C.al,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),A.j(A.z(x.d),w,w,w,w,C.at,C.aY,w,w)],y.p),C.B,C.t,C.u,0,C.y),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,x.f,w,w,w,w,w,w,w),1)}}
 B.Hu.prototype={
 t(d){var x=null,w=this.e
-return A.bz(A.bO(x,x,x,x,x,x,x,x,x,A.j(w==null?A.z("Stock history"):w,x,x,x,x,x,x,x,x),x,x),x,new A.bj(new B.aWG(this),new B.aWH(),C.bK,x,y.w),x,x)}}
+return A.bA(A.bO(x,x,x,x,x,x,x,x,x,A.j(w==null?A.z("Stock history"):w,x,x,x,x,x,x,x,x),x,x),x,new A.bj(new B.aWG(this),new B.aWH(),C.bK,x,y.w),x,x)}}
 var z=a.updateTypes(["aa<~>()","fZ(y)","mu(y)","pC(y)","l2(y)","BJ(y)","qe(y)","C<dn>(ix)","rI(y)","vc(y)","rg(y)","~(u<h,@>)","dn(h,aA{bold:L})","aa<~>({select:h?})","zs(y)","B3(y)","Bc(y)","Bt(y)","E9(y)","v1(y)","At(y)","~()","v0(y)","Ap(y)","pY(y)","pO(y)","F9(y)","aa<u<h,@>?>()","zJ(y)","z8(y)","A9(y)","qf(y)","yi(y)","H0(y)","Ab(y)","I_(y)","L(qs)","aa<~>(L)","p2(ix)","Hu(y)","L(u<h,@>)","vL(y)"])
 B.bo6.prototype={
 $0(){var x,w,v,u,t,s,r=this.a,q=r.a.c
@@ -3638,8 +3638,8 @@ $0(){return this.a.d=new A.bL()},
 $S:0}
 B.bo4.prototype={
 $1(d){var x=null,w=A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("What must change and why? (do not type the new account number here)"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,500,x,3,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),v=this.b,u=y.p
-v=A.P(A.b([w,A.j(v==null?"NamStay Billing will call you to confirm before anything is changed.":"Also send the request from your own email to "+v+". NamStay Billing checks it before changing anything.",x,x,x,x,C.at,x,x,x)],u),C.X,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.bo2(d),x,x),A.b1(D.c7U,new B.bo3(d),x)],u),x,v,x,D.c4b)},
+v=A.P(A.b([w,A.j(v==null?"NamCheckin Billing will call you to confirm before anything is changed.":"Also send the request from your own email to "+v+". NamCheckin Billing checks it before changing anything.",x,x,x,x,C.at,x,x,x)],u),C.X,C.t,C.a4,0,C.y)
+return A.cg(A.b([A.b0(C.aX,x,x,new B.bo2(d),x,x),A.b1(D.c7P,new B.bo3(d),x)],u),x,v,x,D.caD)},
 $S:7}
 B.bo2.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -3670,15 +3670,15 @@ case 1:return A.m(v,w)}})
 return A.n($async$$0,w)},
 $S:924}
 B.boa.prototype={
-$3(d,e,f){var x,w,v,u=null,t="updated_at",s=e.a,r=this.a,q=y.p,p=A.b([A.j(r.a.d,u,u,u,u,C.dr,u,u,u),D.cay,C.ar],q)
-if(s==null){q=A.b([A.aW(D.aij,u,C.aT,u,u)],q)
+$3(d,e,f){var x,w,v,u=null,t="updated_at",s=e.a,r=this.a,q=y.p,p=A.b([A.j(r.a.d,u,u,u,u,C.dr,u,u,u),D.caw,C.ar],q)
+if(s==null){q=A.b([A.aW(D.aii,u,C.aT,u,u)],q)
 C.i.H(q,r.e.agz())
 q.push(C.ar)
-q.push(A.cV(H.Gf,D.c0s,r.gaQJ(),u))
+q.push(A.cV(H.Gg,D.c0q,r.gaQJ(),u))
 C.i.H(p,q)}else{x=A.aW(new A.J(C.ca,A.aoE(s,u,!1),u),u,u,u,u)
 w=A.ci(s.h(0,"submitted_at"))
-v=s.h(0,t)!=null?" \xb7 last changed by NamStay Billing "+A.ci(s.h(0,t)):""
-C.i.H(p,A.b([x,A.j("Saved "+w+v,u,u,u,u,C.at,u,u,u),C.ar,D.c4e,C.S,A.ca(D.FV,D.c8t,new B.bo8(r,e),u)],q))}return A.bb(p,u,C.aK,u,C.R,!1)},
+v=s.h(0,t)!=null?" \xb7 last changed by NamCheckin Billing "+A.ci(s.h(0,t)):""
+C.i.H(p,A.b([x,A.j("Saved "+w+v,u,u,u,u,C.at,u,u,u),C.ar,D.caY,C.S,A.ca(D.FW,D.c8q,new B.bo8(r,e),u)],q))}return A.bb(p,u,C.aK,u,C.R,!1)},
 $S:925}
 B.bo8.prototype={
 $0(){return this.a.Ch(this.b.b)},
@@ -3738,7 +3738,7 @@ a3=x.h(a3,"occupancy")
 a3=A.b([new B.Ct(C.eN,"Rooms full",""+C.n.aC(A.ac(a3==null?0:a3))+"%",a2),new B.Ct(D.ad5,"Nights sold",A.f(k),a2),new B.Ct(M.ps,"Average per night",A.aE(m),a2)],d)
 x=q>0
 if(x)a3.push(new B.Ct(H.wP,"Nights to cover costs",""+l,a2))
-e.push(A.bw(C.ab,a3,C.ad,8,16))
+e.push(A.bx(C.ab,a3,C.ad,8,16))
 if(x&&v)e.push(new A.J(C.dQ,A.j(k>=l?"You sold enough nights to pay this month's costs. Every extra night is profit.":"Sell "+A.f(l-k)+" more night(s) this month to cover your costs.",a2,a2,a2,a2,C.tt,a2,a2,a2),a2))
 return A.aW(new A.J(C.ca,A.P(e,C.X,C.t,C.u,0,C.y),a2),a2,u,C.dz,a2)},
 $S:355}
@@ -3788,7 +3788,7 @@ j=A.z("Out")
 a4=x.h(a4,"cur")
 a4=a4==null?a1:J.v(a4,"spent")
 x=y.p
-a4=A.ao(A.b([A.aR(A.j(w+" "+v+" \xb7 "+j+" "+A.aE(a4==null?0:a4),a1,a1,a1,a1,C.a3,a1,a1,a1),1),A.dj(G.G5,D.c9o,new B.bj3(this.a,this.b,this.c),a1)],x),C.B,C.t,C.u,0,a1)
+a4=A.ao(A.b([A.aR(A.j(w+" "+v+" \xb7 "+j+" "+A.aE(a4==null?0:a4),a1,a1,a1,a1,C.a3,a1,a1,a1),1),A.dj(G.G6,D.c9k,new B.bj3(this.a,this.b,this.c),a1)],x),C.B,C.t,C.u,0,a1)
 j=A.b([],x)
 for(w=p.length,i=0;i<p.length;p.length===w||(0,A.G)(p),++i){h=p[i]
 v=A.as(h.a)
@@ -3799,20 +3799,20 @@ e=h.c
 d=A.aO(a2)
 d=d.N(e)
 j.push(new A.cH(1,C.aU,A.abo(A.ao(A.b([new A.cH(1,C.aU,A.cR(a1,a1,C.a2,C.U,a1,a1,a1,80*(g/k),a1,a1,a1,a1,a1),a1),new A.cH(1,C.aU,A.cR(a1,a1,C.a2,C.a_,a1,a1,a1,80*(e/k),a1,a1,a1,a1,a1),a1)],x),C.f4,C.t,C.u,0,a1),a1,v+": in "+("N$ "+f)+", out "+("N$ "+d),a1,a1),a1))}w=A.cJ(A.ao(j,C.f4,C.t,C.u,0,a1),80,a1)
-a4=A.b([C.ai,a4,w,A.j(o===7?"Green = in, red = out, per week":"Green = in, red = out, per day",a1,a1,a1,a1,C.dI,a1,a1,a1),C.ai,D.c3a],x)
-if(u.length===0)a4.push(G.Zs)
+a4=A.b([C.ai,a4,w,A.j(o===7?"Green = in, red = out, per week":"Green = in, red = out, per day",a1,a1,a1,a1,C.dI,a1,a1,a1),C.ai,D.c33],x)
+if(u.length===0)a4.push(G.Zt)
 for(w=u.length,i=0;i<u.length;u.length===w||(0,A.G)(u),++i){a0=u[i]
 v=a0.h(0,"source")
 if(v==null)v=""
 a4.push(q.$3(v,A.ac(a0.h(0,a3)),C.U))}a4.push(C.ai)
-a4.push(D.c0F)
-if(t.length===0)a4.push(D.caC)
+a4.push(D.c0B)
+if(t.length===0)a4.push(D.caA)
 for(w=t.length,i=0;i<t.length;t.length===w||(0,A.G)(t),++i){a0=t[i]
 v=a0.h(0,"category")
 j=D.bmB.h(0,v)
 if(j==null)v=J.aF(v==null?"":v)
 else v=j
-a4.push(q.$3(v,A.ac(a0.h(0,a3)),C.a_))}if(r.length!==0){x=A.b([C.ai,D.c9d],x)
+a4.push(q.$3(v,A.ac(a0.h(0,a3)),C.a_))}if(r.length!==0){x=A.b([C.ai,D.c9a],x)
 for(w=A.iI(r,0,A.qA(5,"count",y.S),A.ae(r).c),v=w.$ti,w=new A.c9(w,w.gv(0),v.i("c9<b_.E>")),v=v.i("b_.E");w.p();){j=w.d
 if(j==null)j=v.a(j)
 g=C.n.aC(A.ac(j.h(0,"qty")))
@@ -3829,7 +3829,7 @@ $1(d){return A.ac(d.h(0,"amount"))},
 $S:373}
 B.bj8.prototype={
 $3(d,e,f){var x=null,w=A.cJ(A.j(d,1,C.bk,x,x,C.tt,x,x,x),x,120),v=C.n.aI(e/this.a,0.02,1)
-return new A.J(A7.oJ,A.ao(A.b([w,A.aR(new A.cO(C.bV,x,x,A.bZb(C.b0,A.cR(x,x,C.a2,x,x,new A.cw(f,x,x,A.cn(6),x,x,C.aV),x,12,x,x,x,x,x),x,v),x),1),A.cJ(A.j(A.aE(e),x,x,x,x,G.a_B,C.fT,x,x),x,86)],y.p),C.B,C.t,C.u,0,x),x)},
+return new A.J(A7.oJ,A.ao(A.b([w,A.aR(new A.cO(C.bV,x,x,A.bZb(C.b0,A.cR(x,x,C.a2,x,x,new A.cw(f,x,x,A.cn(6),x,x,C.aV),x,12,x,x,x,x,x),x,v),x),1),A.cJ(A.j(A.aE(e),x,x,x,x,G.a_C,C.fT,x,x),x,86)],y.p),C.B,C.t,C.u,0,x),x)},
 $S:928}
 B.bj0.prototype={
 $2(d,e){return d+A.ac(e.h(0,"in"))},
@@ -3895,11 +3895,11 @@ B.bJs.prototype={
 $2(d,a0){var x,w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j="price_nad",i="\u2022",h=l.b.$0(),g=A.aC(d,k,y.l).w,f=y.p,e=A.b([],f)
 for(x=D.mP.gct(),x=x.gO(x),w=l.a;x.p();){v=x.gF()
 u=v.b
-e.push(A.cL(A.bg(u.b,k,k,16),A.j(u.a,k,k,k,k,k,k,k,k),k,new B.bJj(w,a0,v),w.a===v.a,k,k))}e=A.b([D.c9X,D.c1B,C.ai,A.bw(C.ab,e,C.ad,6,6),C.ai,D.c60],f)
+e.push(A.cL(A.bg(u.b,k,k,16),A.j(u.a,k,k,k,k,k,k,k,k),k,new B.bJj(w,a0,v),w.a===v.a,k,k))}e=A.b([D.c9S,D.c1A,C.ai,A.bx(C.ab,e,C.ad,6,6),C.ai,D.c5P],f)
 if(w.c.length!==0){x=A.b([],f)
 for(v=w.c,u=v.length,t=l.c,s=0;s<v.length;v.length===u||(0,A.G)(v),++s){r=v[s]
 q=A.jg(r)
-q=(q==null?1:q)<=0?D.afR:C.G1
+q=(q==null?1:q)<=0?D.afR:C.G2
 p=A.f(r.h(0,"name"))
 if(r.h(0,j)==null)o=""
 else{o=r.h(0,j)
@@ -3907,9 +3907,9 @@ n=A.aO("#,##0")
 o=" \xb7 "+("N$ "+n.N(A.ac(o==null?0:o)))}n=A.jg(r)==null?"":" ("+A.f(A.jg(r))+")"
 n=A.j(p+o+n,k,k,k,k,k,k,k,k)
 p=A.jg(r)
-x.push(A.oR(q,n,(p==null?1:p)<=0?k:new B.bJk(a0,t,r),k))}C.i.H(e,A.b([C.b_,D.c77,C.b_,A.bw(C.ab,x,C.ad,6,6)],f))}for(x=l.d,v=x.length,u=l.e,s=0;s<x.length;x.length===v||(0,A.G)(x),++s){m=x[s]
+x.push(A.oR(q,n,(p==null?1:p)<=0?k:new B.bJk(a0,t,r),k))}C.i.H(e,A.b([C.b_,D.c6X,C.b_,A.bx(C.ab,x,C.ad,6,6)],f))}for(x=l.d,v=x.length,u=l.e,s=0;s<x.length;x.length===v||(0,A.G)(x),++s){m=x[s]
 t=m.a
-e.push(new A.J(C.dh,A.ao(A.b([new A.cH(5,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),t,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Item"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,k,k,k,k,1,k,k,!1,i,k,new B.bJl(u,m),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),C.cv,new A.cH(2,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),m.b,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Qty"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,C.b7,k,k,k,1,k,k,!1,i,k,new B.bJm(a0),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),C.cv,new A.cH(3,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),m.c,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Price"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,"N$ ",k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,C.b7,k,k,k,1,k,k,!1,i,k,new B.bJn(a0),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),A.cE(k,C.uG,k,D.afq,k,k,new B.bJo(a0,u,m,x),C.a1,k,k,A.z("Remove item"),C.Be)],f),C.B,C.t,C.u,0,k),new B.G6(t)))}e.push(new A.cO(C.bV,k,k,A.dj(C.fI,D.c0l,new B.bJp(a0,l.f),k),k))
+e.push(new A.J(C.dh,A.ao(A.b([new A.cH(5,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),t,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Item"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,k,k,k,k,1,k,k,!1,i,k,new B.bJl(u,m),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),C.cv,new A.cH(2,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),m.b,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Qty"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,C.b7,k,k,k,1,k,k,!1,i,k,new B.bJm(a0),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),C.cv,new A.cH(3,C.aU,A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),m.c,k,k,k,k,k,2,new A.iW(k,k,k,k,k,k,k,k,k,k,A.z("Price"),k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,!0,k,k,k,k,k,"N$ ",k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,C.b7,k,k,k,1,k,k,!1,i,k,new B.bJn(a0),k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k),k),A.cE(k,C.uG,k,D.afq,k,k,new B.bJo(a0,u,m,x),C.a1,k,k,A.z("Remove item"),C.Bf)],f),C.B,C.t,C.u,0,k),new B.G6(t)))}e.push(new A.cO(C.bV,k,k,A.dj(C.fI,D.c0l,new B.bJp(a0,l.f),k),k))
 f=A.z("Total received")
 e.push(A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),l.r,k,k,k,k,k,2,A.aq(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,h>0?"Items add up to "+A.aE(h)+". Leave empty to use that.":k,k,k,k,k,k,k,k,k,k,k,k,k,k,f,!0,!0,!1,k,k,k,k,k,"N$ ",k,k,k,k,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,C.b7,k,k,k,1,k,k,!1,i,k,k,k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,C.bO,!0,C.I,k,C.O,k,k,k,k))
 e.push(C.ai)
@@ -3921,7 +3921,7 @@ e.push(C.S)
 e.push(A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),l.w,k,k,k,k,k,2,A.aq(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,A.z("Customer (optional)"),!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,k,k,80,k,1,k,k,!1,i,k,k,k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k))
 e.push(A.ap(k,C.N,!1,k,!0,C.D,k,A.ar(),l.x,k,k,k,k,k,2,A.aq(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,A.z("Note (optional)"),!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k),C.A,!0,k,!0,k,!1,k,C.P,k,k,k,k,k,k,k,200,k,1,k,k,!1,i,k,k,k,k,k,!1,k,k,!1,k,!0,k,C.J,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.I,k,C.O,k,k,k,k))
 e.push(C.S)
-e.push(A.cV(C.iR,D.c7H,new B.bJr(d),A.cb(C.U,k,C.nj,k,k,k,k)))
+e.push(A.cV(C.iR,D.c7A,new B.bJr(d),A.cb(C.U,k,C.nj,k,k,k,k)))
 return new A.J(new A.ab(16,16,16,g.f.d+16),A.du(A.P(e,C.aa,C.t,C.a4,0,C.y),k,C.A,k,k,k,C.R),k)},
 $S:23}
 B.bJj.prototype={
@@ -3992,7 +3992,7 @@ v===$&&A.a()
 return v.Z("add_sale",A.I(["p_place",u.b,"p_kind",s,"p_items",r,"p_amount",u.d,"p_method",t,"p_customer",x,"p_note",w,"p_day",null],y.N,y.z),y.H)},
 $S:1}
 B.aSq.prototype={
-$1(d){return A.Ny(C.U,C.M,D.Gh,D.c5u,new B.aSh(this.a,d))},
+$1(d){return A.Ny(C.U,C.M,D.Gi,D.c5l,new B.aSh(this.a,d))},
 $S:933}
 B.aSh.prototype={
 $0(){return B.a_t(this.b,this.a.c)},
@@ -4015,7 +4015,7 @@ v=new A.ai(w,new B.aSj(),f.i("ai<A.E>")).dz(0,0,new B.aSk())
 u=w.dz(0,0,new B.aSl())
 f=y.p
 f=A.b([A.ao(A.b([A.aR(new B.YS("Today",v,j),1),C.bs,A.aR(new B.YS("This month",u,j),1)],f),C.B,C.t,C.u,0,j),C.S],f)
-if(x.length===0)f.push(D.aba)
+if(x.length===0)f.push(D.ab9)
 for(t=x.length,s=y.z,r=0;r<x.length;x.length===t||(0,A.G)(x),++r){q=x[r]
 p=q.h(0,i)!=null?C.of:j
 o=D.mP.h(0,q.h(0,h))
@@ -4083,8 +4083,8 @@ return A.m(null,w)}})
 return A.n($async$$0,w)},
 $S:1}
 B.aSf.prototype={
-$1(d){var x=null,w=y.p,v=A.P(A.b([D.c7I,A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Why?"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.aSd(d),x,x),A.b1(D.c7b,new B.aSe(d),x)],w),x,v,x,D.cah)},
+$1(d){var x=null,w=y.p,v=A.P(A.b([D.c7B,A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Why?"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
+return A.cg(A.b([A.b0(C.aX,x,x,new B.aSd(d),x,x),A.b1(D.c70,new B.aSe(d),x)],w),x,v,x,D.cad)},
 $S:7}
 B.aSd.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -4274,18 +4274,18 @@ B.b4H.prototype={
 $1(d){return"N$ "+A.aO("#,##0.00").N(d)},
 $S:940}
 B.b4G.prototype={
-$3$bold(d,e,f){var x=null,w=V.azF(E.bA(d,E.dx(x,x,x,x,x,x,x,x,x,F.b5,x,x,x,x,f?F.bb:x,x,!0,x,x,x,x),x,x)),v=this.a.$1(e)
-return new E.Ar(D.a9A,V.aS9(A.b([w,E.bA(v,E.dx(x,x,x,x,x,x,x,x,x,F.b5,x,x,x,x,f?F.bb:x,x,!0,x,x,x,x),x,x)],y.n),F.Dy))},
+$3$bold(d,e,f){var x=null,w=V.azF(E.bw(d,E.dx(x,x,x,x,x,x,x,x,x,F.b5,x,x,x,x,f?F.bb:x,x,!0,x,x,x,x),x,x)),v=this.a.$1(e)
+return new E.Ar(D.a9A,V.aS9(A.b([w,E.bw(v,E.dx(x,x,x,x,x,x,x,x,x,F.b5,x,x,x,x,f?F.bb:x,x,!0,x,x,x,x),x,x)],y.n),F.Dz))},
 $2(d,e){return this.$3$bold(d,e,!1)},
 $S:z+12}
 B.b4F.prototype={
-$1(d){var x,w,v,u,t,s=this,r=null,q=A.b([E.bA(s.a,E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,18,r,F.bb,r,!0,r,r,r,r),r,r)],y.n),p=s.b
-if(C.p.ab(p).length!==0)q.push(E.bA("VAT no. "+p,r,r,r))
+$1(d){var x,w,v,u,t,s=this,r=null,q=A.b([E.bw(s.a,E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,18,r,F.bb,r,!0,r,r,r,r),r,r)],y.n),p=s.b
+if(C.p.ab(p).length!==0)q.push(E.bw("VAT no. "+p,r,r,r))
 q.push(new E.dR(r,10,r))
-q.push(E.bA("INCOME STATEMENT (PROFIT AND LOSS) \xb7 "+s.c,E.dx(r,E.Gj("#0E6A6C"),r,r,r,r,r,r,r,F.b5,r,r,13,r,F.bb,r,!0,r,r,r,r),r,r))
-q.push(E.bA("Printed "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1))+" \xb7 cash basis (money received and paid)",H.d9,r,r))
+q.push(E.bw("INCOME STATEMENT (PROFIT AND LOSS) \xb7 "+s.c,E.dx(r,E.Gj("#0E6A6C"),r,r,r,r,r,r,r,F.b5,r,r,13,r,F.bb,r,!0,r,r,r,r),r,r))
+q.push(E.bw("Printed "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1))+" \xb7 cash basis (money received and paid)",H.d9,r,r))
 q.push(new E.dR(r,14,r))
-q.push(E.bA("Income",E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,r,r,F.bb,r,!0,r,r,r,r),r,r))
+q.push(E.bw("Income",E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,r,r,F.bb,r,!0,r,r,r,r),r,r))
 for(p=s.d,p=new A.dP(p,A.w(p).i("dP<1,2>")).gO(0),x=s.e;p.p();){w=p.d
 v=w.a
 u=D.eT.h(0,v)
@@ -4300,7 +4300,7 @@ v=s.r
 if(v)q.push(x.$2("Less VAT 15% (to SARS/NamRA)",-s.w))
 if(v)q.push(x.$3$bold("Income excl. VAT",p-s.w,!0))
 q.push(new E.dR(r,10,r))
-q.push(E.bA("Expenses",E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,r,r,F.bb,r,!0,r,r,r,r),r,r))
+q.push(E.bw("Expenses",E.dx(r,r,r,r,r,r,r,r,r,F.b5,r,r,r,r,F.bb,r,!0,r,r,r,r),r,r))
 for(p=s.x,p=new A.dP(p,A.w(p).i("dP<1,2>")).gO(0);p.p();){w=p.d
 v=w.a
 u=D.eT.h(0,v)
@@ -4314,8 +4314,8 @@ q.push(I.axt(r))
 p=s.z
 q.push(x.$3$bold(p>=0?"NET PROFIT":"NET LOSS",p,!0))
 q.push(new E.dR(r,16,r))
-q.push(E.bA(""+s.Q.length+" transactions. Voided sales are not counted (they are in the audit file).",H.d9,r,r))
-q.push(E.bA("Made with NamStay",H.tu,r,r))
+q.push(E.bw(""+s.Q.length+" transactions. Voided sales are not counted (they are in the audit file).",H.d9,r,r))
+q.push(E.bw("Made with NamCheckin",H.tu,r,r))
 return q},
 $S:z+7}
 B.b4R.prototype={
@@ -4366,21 +4366,21 @@ return B.arP(this.b.a.c,x.b,x.a)},
 $S:63}
 B.bjf.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m,l=null,k="owed"
-if(e==null)return D.aaQ
+if(e==null)return D.aaO
 x=e.h(0,"days")
 if(x==null)x=[]
 w=A.aB(x,!0,y.P)
 v=C.i.dz(w,1,new B.bja())
-x=A.j(A.aE(e.h(0,"total")),l,l,l,l,G.a_z,l,l,l)
+x=A.j(A.aE(e.h(0,"total")),l,l,l,l,G.a_A,l,l,l)
 u=A.f(e.h(0,"nights"))
 t=J.e(e.h(0,"nights"),1)?"":"s"
 s=y.p
-t=A.aW(new A.J(C.oM,A.P(A.b([D.c92,x,A.j(u+" room-night"+t+" sold",l,l,l,l,G.AG,l,l,l)],s),C.B,C.t,C.u,0,C.y),l),l,C.W,l,l)
+t=A.aW(new A.J(C.oM,A.P(A.b([D.c8Z,x,A.j(u+" room-night"+t+" sold",l,l,l,l,G.AG,l,l,l)],s),C.B,C.t,C.u,0,C.y),l),l,C.W,l,l)
 u=A.ao(A.b([A.aR(new B.JZ("Cash",A.aE(e.h(0,"cash")),C.dU,l),1),C.bs,A.aR(new B.JZ("EFT / card",A.aE(e.h(0,"eft")),C.iM,l),1),C.bs,A.aR(new B.JZ("E-wallet",A.aE(e.h(0,"ewallet")),C.m6,l),1)],s),C.B,C.t,C.u,0,l)
 x=e.h(0,k)
 x=J.dz(x==null?0:x,0)?C.b4:C.M
 r=e.h(0,k)
-x=A.b([t,C.ai,u,C.S,A.aW(A.aK(!1,l,l,l,!0,l,l,l,!0,l,A.bg(C.x7,J.dz(r==null?0:r,0)?C.a_:C.aJ,l,l),l,l,l,l,l,new B.bjb(this.a,d),!1,l,l,l,l,l,D.c8w,l,A.j("Still owed by guests: "+A.aE(e.h(0,k)),l,l,l,l,C.a3,l,l,l),l,C.bz,l),l,x,l,l)],s)
+x=A.b([t,C.ai,u,C.S,A.aW(A.aK(!1,l,l,l,!0,l,l,l,!0,l,A.bg(C.x7,J.dz(r==null?0:r,0)?C.a_:C.aJ,l,l),l,l,l,l,l,new B.bjb(this.a,d),!1,l,l,l,l,l,D.c8t,l,A.j("Still owed by guests: "+A.aE(e.h(0,k)),l,l,l,l,C.a3,l,l,l),l,C.bz,l),l,x,l,l)],s)
 if(w.length!==0){u=A.b([],s)
 for(t=A.ae(w).i("d8<1>"),r=new A.d8(w,t),r=new A.c9(r,r.gv(0),t.i("c9<b_.E>")),t=t.i("b_.E");r.p();){q=r.d
 if(q==null)q=t.a(q)
@@ -4412,12 +4412,12 @@ d=J.d1(a3,new B.bdq(a1,a0,A.aQ("yyyy-MM-dd").N(new A.am(d,0,!1))))
 x=A.O(d,d.$ti.i("A.E"))
 d=y.p
 w=A.b([],d)
-for(v=0;v<4;++v){u=D.b8t[v]
+for(v=0;v<4;++v){u=D.b8u[v]
 t=A.j(u.b,k,k,k,k,k,k,k,k)
 s=a1.d
 if(s===$)s=a1.d=a1.a.d?1:0
 w.push(new A.J(C.fB,A.cL(k,t,k,new B.bdr(a1,u),s===u.a,k,k),k))}a1=A.b([A.cJ(A.bb(w,k,k,k,C.bq,!1),40,k),C.S],d)
-if(x.length===0)a1.push(D.aaP)
+if(x.length===0)a1.push(D.aaN)
 for(w=x.length,v=0;v<x.length;x.length===w||(0,A.G)(x),++v){r=x[v]
 t=new A.bc(16,16)
 q=A.f(r.h(0,"guest_name"))
@@ -4446,7 +4446,7 @@ if(a0.$1(r)>0&&!J.e(r.h(0,j),"held")){p=a0.$1(r)
 o=A.aO(e)
 q.push(new A.br("Owes "+("N$ "+o.N(A.ac(p==null?0:p))),C.a_,C.b4,k))}if(a0.$1(r)<=0)q.push(C.zh)
 q=A.b([n,C.ex,l,C.aB,A.ao(q,C.B,C.t,C.u,0,k)],d)
-if(a0.$1(r)>0&&!J.e(r.h(0,j),"held")){p=A.b([A.dj(D.xi,D.c2c,new B.bds(a2,r),k)],d)
+if(a0.$1(r)>0&&!J.e(r.h(0,j),"held")){p=A.b([A.dj(D.xi,D.c28,new B.bds(a2,r),k)],d)
 if(r.h(0,g)!=null)p.push(A.dj(D.agq,C.i4,new B.bdt(r,a0),k))
 q.push(new A.hf(C.ab,8,0,C.ad,p,k))}a1.push(new A.c2(k,k,k,C.b2,A.dC(!1,new A.cU(t,t,t,t),!0,new A.J(C.aw,A.P(q,C.X,C.t,C.u,0,C.y),k),k,!0,k,k,k,k,k,k,k,k,k,k,k,new B.bdu(a2,r),k,k,k,k,k,k,k),k))}return A.bb(a1,k,C.aw,k,C.R,!1)},
 $S:52}
@@ -4685,7 +4685,7 @@ $1(d){return A.b([],y.X)},
 $S:120}
 B.bzu.prototype={
 $3(a8,a9,b0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e="due_this_month",d="temp_until",a0="note",a1="invoice_no",a2="amount_nad",a3="#,##0",a4="status",a5="approved",a6="bank_ref",a7=a9.a
-if(a7==null)return D.aaK
+if(a7==null)return D.aaJ
 x=J.e(a7.h(0,"paused"),!0)
 w=J.e(a7.h(0,"in_trial"),!0)
 v=J.e(a7.h(0,"on_temp"),!0)
@@ -4704,16 +4704,16 @@ else p=w?"Free month until "+A.as(a7.h(0,"trial_ends")):"Active until "+A.as(a7.
 o=y.p
 p=A.b([A.j(p,f,f,f,f,A.cF(f,f,x?C.a_:C.bh,f,f,f,f,f,f,f,f,18,f,f,C.al,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.aB],o)
 if(t){n=a7.h(0,"block_reason")
-C.i.H(p,A.b([A.j("Reason: "+A.f(n==null?"-":n),f,f,f,f,C.aH,f,f,f),A.j("Outstanding: "+A.aE(q)+". Guests cannot book your places until NamStay Billing confirms the payment. Nothing is deleted: your bookings, invoices and payments are kept.",f,f,f,f,f,f,f,f)],o))}n=!x
+C.i.H(p,A.b([A.j("Reason: "+A.f(n==null?"-":n),f,f,f,f,C.aH,f,f,f),A.j("Outstanding: "+A.aE(q)+". Guests cannot book your places until NamCheckin Billing confirms the payment. Nothing is deleted: your bookings, invoices and payments are kept.",f,f,f,f,f,f,f,f)],o))}n=!x
 if(n&&!v&&s){n=a7.h(0,e)
 n=A.aE(n==null?0:n)
 m=q>0?" Still owed: "+A.aE(q)+".":""
-p.push(new A.p("Commission agreement: no monthly subscription. Each month NamStay Billing sends an invoice for the commission on bookings made through NamStay ("+n+" so far this month)."+m,f,f,f,f,f))}else if(n&&!v){if(J.e(a7.h(0,"plan"),"subscription"))n="Monthly fee: "+(u==null?"to agree":A.aE(u))
+p.push(new A.p("Commission agreement: no monthly subscription. Each month NamCheckin Billing sends an invoice for the commission on bookings made through NamCheckin ("+n+" so far this month)."+m,f,f,f,f,f))}else if(n&&!v){if(J.e(a7.h(0,"plan"),"subscription"))n="Monthly fee: "+(u==null?"to agree":A.aE(u))
 else{n=a7.h(0,e)
-n="Commission on bookings from NamStay: "+A.aE(n==null?0:n)+" so far this month"}p.push(A.j(n+". You pay for the month you used, on the LAST day of the month. Next payment: "+A.as(a7.h(0,"next_due"))+".",f,f,f,f,f,f,f,f))}if(v&&a7.h(0,d)!=null)p.push(A.j("Open until "+A.ci(a7.h(0,d))+". When the NamStay team confirms the money, your account stays open to the end of next month.",f,f,f,f,f,f,f,f))
-if(x&&!t)p.push(D.bOX)
+n="Commission on bookings from NamCheckin: "+A.aE(n==null?0:n)+" so far this month"}p.push(A.j(n+". You pay for the month you used, on the LAST day of the month. Next payment: "+A.as(a7.h(0,"next_due"))+".",f,f,f,f,f,f,f,f))}if(v&&a7.h(0,d)!=null)p.push(A.j("Open until "+A.ci(a7.h(0,d))+". When the NamCheckin team confirms the money, your account stays open to the end of next month.",f,f,f,f,f,f,f,f))
+if(x&&!t)p.push(D.bOD)
 p.push(C.S)
-if(!s)p.push(D.c0o)
+if(!s)p.push(D.c2t)
 r=A.b([A.aW(new A.J(C.aK,A.P(p,C.X,C.t,C.u,0,C.y),f),f,r,f,f),C.S,D.a1B],o)
 if(w||x)r.push(D.cmk)
 r.push(C.ar)
@@ -4721,8 +4721,8 @@ if(a7.h(0,a0)!=null)r.push(A.j(a7.h(0,a0),f,f,f,f,C.a9,f,f,f))
 r.push(C.ar)
 r.push(D.clN)
 p=a7.h(0,"waiting")
-if(J.dz(p==null?0:p,0))r.push(D.bP2)
-r.push(A.cV(C.Gp,D.cbg,new B.bzq(this.a,a8),f))
+if(J.dz(p==null?0:p,0))r.push(D.bOu)
+r.push(A.cV(C.Gq,D.cbg,new B.bzq(this.a,a8),f))
 p=a9.c
 n=J.aJ(p)
 if(n.gc5(p)){o=A.b([new A.c7("Commission invoices"+(q>0?" \xb7 owed "+A.aE(q):""),f,f)],o)
@@ -4743,11 +4743,11 @@ if(J.e(n.h(0,a4),"paid"))k="Paid"
 else{k=n.h(0,"balance")
 j=A.aO(a3)
 k="N$ "+j.N(A.ac(k==null?0:k))}n=J.e(n.h(0,a4),"paid")?C.U:C.a_
-o.push(new A.c2(m,f,f,C.b2,A.aK(!1,f,f,f,!0,f,f,f,!0,f,f,f,f,f,f,f,f,!1,f,f,f,f,f,g,f,l,f,A.j(k,f,f,f,f,new A.H(!0,n,f,f,f,f,f,C.al,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),f,f,f),f),f))}o.push(D.c8y)
+o.push(new A.c2(m,f,f,C.b2,A.aK(!1,f,f,f,!0,f,f,f,!0,f,f,f,f,f,f,f,f,!1,f,f,f,f,f,g,f,l,f,A.j(k,f,f,f,f,new A.H(!0,n,f,f,f,f,f,C.al,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),f,f,f),f),f))}o.push(D.c8v)
 C.i.H(r,o)}r.push(D.bXv)
 p=a9.b
 o=J.aJ(p)
-if(o.gY(p))r.push(C.a_2)
+if(o.gY(p))r.push(C.a_3)
 for(p=o.gO(p);p.p();){o=p.gF()
 if(J.e(o.h(0,a4),a5)){n=o.h(0,a2)
 if(n==null)n=0
@@ -4758,7 +4758,7 @@ if(J.e(o.h(0,a4),a5)){m=A.f(o.h(0,a1))
 l=o.h(0,a6)!=null?" \xb7 ref "+A.f(o.h(0,a6)):""
 l="Confirmed \xb7 "+m+l
 m=l}else if(J.e(o.h(0,a4),"rejected"))m="Not confirmed"+(o.h(0,a0)==null?"":": "+A.f(o.h(0,a0)))
-else m="Waiting for the NamStay team"
+else m="Waiting for the NamCheckin team"
 m=A.j(m,f,f,f,f,f,f,f,f)
 r.push(new A.c2(f,f,f,C.b2,A.aK(!1,f,f,f,!0,f,f,f,!0,f,f,f,f,f,f,f,f,!1,f,f,f,f,f,m,f,n,f,J.e(o.h(0,a4),a5)?A.cE(f,f,f,D.afm,f,f,new B.bzr(a8,o),f,f,f,"Invoice (PDF)",f):f,f),f))}return A.bb(r,f,C.aK,f,C.R,!1)},
 $S:369}
@@ -4781,8 +4781,8 @@ s.C(new B.bzp(s))}case 1:return A.m(v,w)}})
 return A.n($async$$0,w)},
 $S:1}
 B.bzn.prototype={
-$1(d){var x=null,w=y.p,v=A.P(A.b([D.c4G,A.ap(x,C.N,!0,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Reference / transaction number"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,80,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.bzk(d),x,x),A.b1(D.c6L,new B.bzl(d),x)],w),x,v,x,D.c6V)},
+$1(d){var x=null,w=y.p,v=A.P(A.b([D.caM,A.ap(x,C.N,!0,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Reference / transaction number"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,80,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
+return A.cg(A.b([A.b0(C.aX,x,x,new B.bzk(d),x,x),A.b1(D.c6D,new B.bzl(d),x)],w),x,v,x,D.c6J)},
 $S:7}
 B.bzk.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -4822,8 +4822,8 @@ $1(d){return new A.di(new B.bDX(this.a,this.b),null)},
 $S:12}
 B.bDX.prototype={
 $2(d,e){var x,w,v,u=null,t=A.aC(d,u,y.l).w,s=y.p,r=A.b([],s)
-for(x=this.a,w=0;w<3;++w){v=D.aU6[w]
-r.push(A.cL(u,A.j(""+v+" days",u,u,u,u,u,u,u,u),u,new B.bDV(x,e,v),x.a===v,u,u))}return new A.J(new A.ab(20,20,20,t.f.d+20),A.du(A.P(A.b([D.c6I,C.b_,D.c47,C.ai,A.bw(C.ab,r,C.ad,0,6),C.S,A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),this.b,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,500,u,4,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u),A.b1(C.fS,new B.bDW(d),u)],s),C.aa,C.t,C.a4,0,C.y),u,C.A,u,u,u,C.R),u)},
+for(x=this.a,w=0;w<3;++w){v=D.aU8[w]
+r.push(A.cL(u,A.j(""+v+" days",u,u,u,u,u,u,u,u),u,new B.bDV(x,e,v),x.a===v,u,u))}return new A.J(new A.ab(20,20,20,t.f.d+20),A.du(A.P(A.b([D.c6A,C.b_,D.c98,C.ai,A.bx(C.ab,r,C.ad,0,6),C.S,A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),this.b,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,500,u,4,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u),A.b1(C.fS,new B.bDW(d),u)],s),C.aa,C.t,C.a4,0,C.y),u,C.A,u,u,u,C.R),u)},
 $S:23}
 B.bDV.prototype={
 $1(d){return this.b.$1(new B.bDU(this.a,this.c))},
@@ -4845,7 +4845,7 @@ $3(d,e,f){var x,w,v=null,u="status",t=e==null,s=J.e(t?v:e.h(0,u),"requested")
 if(s)x="You asked for "+A.f(e.h(0,"days"))+" more free days"
 else x=J.e(t?v:e.h(0,u),"approved")?"Free trial extended by "+A.f(e.h(0,"days_given"))+" days":"Need more time?"
 x=A.j(x,v,v,v,v,C.a3,v,v,v)
-if(s)t="The NamStay team is looking at it."
+if(s)t="The NamCheckin team is looking at it."
 else if(J.e(t?v:e.h(0,u),"declined"))t="Not possible"+(e.h(0,"note")==null?"":": "+A.f(e.h(0,"note")))+". You can ask again with another reason."
 else t="Ask for a longer free trial and tell us why."
 t=A.j(t,v,v,v,v,v,v,v,v)
@@ -4860,7 +4860,7 @@ $2(d,e){var x,w=null,v=e.b
 if(v==null)return C.be
 x=A.cY(v,y.N,y.z)
 x.l(0,"reference",v.h(0,"reference_hint"))
-return A.aW(new A.J(C.aw,A.P(A.b([D.c9Y,A.aoE(x,d,!0),D.c37],y.p),C.aa,C.t,C.u,0,C.y),w),w,w,C.dz,w)},
+return A.aW(new A.J(C.aw,A.P(A.b([D.c2m,A.aoE(x,d,!0),D.c38],y.p),C.aa,C.t,C.u,0,C.y),w),w,w,C.dz,w)},
 $S:199}
 B.bbn.prototype={
 $1(d){var x=this
@@ -4877,7 +4877,7 @@ B.bbl.prototype={
 $0(){return C.i.dz(this.a,0,new B.bbm())},
 $S:76}
 B.bbm.prototype={
-$2(d,e){var x,w=e.b.a.a,v=A1.u9(A.dm(w,",","."))
+$2(d,e){var x,w=e.b.a.a,v=A2.u9(A.dm(w,",","."))
 if(v==null)v=0
 x=A.ei(e.c.a.a)
 return d+C.n.aC(v*(x==null?0:x))},
@@ -4889,17 +4889,17 @@ $S:12}
 B.bbe.prototype={
 $2(d,e){var x,w,v,u,t,s,r=this,q=null,p="\u2022",o=A.aC(d,q,y.l).w,n=y.p,m=A.b([],n)
 for(x=D.mQ.gct(),x=x.gO(x),w=r.a;x.p();){v=x.gF()
-m.push(A.cL(q,A.j(v.b,q,q,q,q,q,q,q,q),q,new B.bb5(w,e,v),w.a===v.a,q,q))}m=A.b([D.c6_,C.S,A.bw(C.ab,m,C.ad,6,6),C.ai,A.ao(A.b([D.abp,A.dj(C.fI,D.a_5,new B.bb6(r.b,e),q)],n),C.B,C.t,C.u,0,q)],n)
+m.push(A.cL(q,A.j(v.b,q,q,q,q,q,q,q,q),q,new B.bb5(w,e,v),w.a===v.a,q,q))}m=A.b([D.c5O,C.S,A.bx(C.ab,m,C.ad,6,6),C.ai,A.ao(A.b([D.abp,A.dj(C.fI,D.a_6,new B.bb6(r.b,e),q)],n),C.B,C.t,C.u,0,q)],n)
 for(x=r.c,u=0;v=x.length,u<v;++u)m.push(new A.J(C.eI,A.ao(A.b([new A.cH(5,C.aU,A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),x[u].a,q,q,q,q,q,2,new A.iW(q,q,q,A.z("Item"),q,q,q,q,q,q,q,q,q,q,q,q,!0,!0,!1,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,!0,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,q,q,1,q,q,!1,p,q,new B.bb7(e),q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q),q),C.cv,new A.cH(2,C.aU,A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),x[u].b,q,q,q,q,q,2,new A.iW(q,q,q,A.z("Qty"),q,q,q,q,q,q,q,q,q,q,q,q,!0,!0,!1,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,!0,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,C.b7,q,q,q,1,q,q,!1,p,q,new B.bb8(e),q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q),q),C.cv,new A.cH(3,C.aU,A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),x[u].c,q,q,q,q,q,2,new A.iW(q,q,q,A.z("Price each"),q,q,q,q,q,q,q,q,q,q,q,q,!0,!0,!1,q,q,q,q,q,q,!0,q,q,q,q,q,"N$ ",q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,!0,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,C.b7,q,q,q,1,q,q,!1,p,q,new B.bb9(e),q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q),q),A.cE(q,q,q,D.aeO,q,q,new B.bba(e,x,u),q,q,q,q,q)],n),C.B,C.t,C.u,0,q),q))
 if(v!==0)m.push(A.j("Total of the items: "+A.aE(r.d.$0()),q,q,q,q,C.hv,q,q,q))
 if(x.length===0)m.push(A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.e,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("Amount"),!0,!0,!1,q,q,q,q,q,"N$ ",q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,C.b7,q,q,q,1,q,q,!1,p,q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,C.bO,!0,C.I,q,C.O,q,q,q,q))
 m.push(C.aB)
 m.push(A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.f,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("Bought from (shop, company) \u2013 optional"),!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,80,q,1,q,q,!1,p,q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q))
 m.push(A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.r,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("Receipt / invoice number \u2013 optional"),!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,40,q,1,q,q,!1,p,q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q))
-m.push(D.c3A)
+m.push(D.c3w)
 n=A.b([],n)
 for(t=0;t<5;++t){s=D.aMq[t]
-n.push(A.cL(q,A.j(s.b,q,q,q,q,q,q,q,q),q,new B.bbb(w,e,s),w.c===s.a,q,q))}m.push(A.bw(C.ab,n,C.ad,0,6))
+n.push(A.cL(q,A.j(s.b,q,q,q,q,q,q,q,q),q,new B.bbb(w,e,s),w.c===s.a,q,q))}m.push(A.bx(C.ab,n,C.ad,0,6))
 m.push(C.aB)
 m.push(A.ap(q,C.N,!1,q,!0,C.D,q,A.ar(),r.w,q,q,q,q,q,2,A.aq(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.z("Details (optional)"),!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.A,!0,q,!0,q,!1,q,C.P,q,q,q,q,q,q,q,300,q,2,q,q,!1,p,q,q,q,q,q,!1,q,q,!1,q,!0,q,C.J,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.I,q,C.O,q,q,q,q))
 n=w.b
@@ -5038,7 +5038,7 @@ return A.n($async$$0,w)},
 $S:166}
 B.bbO.prototype={
 $3(b2,b3,b4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2=null,a3="income",a4="spent",a5="#,##0",a6="by_category",a7="category",a8="supplier",a9="receipt_no",b0="created_by",b1=b3.a
-if(b1==null)return D.aaZ
+if(b1==null)return D.aaX
 x=b1.h(0,"months")
 if(x==null)x=C.aL
 w=y.P
@@ -5055,12 +5055,12 @@ r=this.a
 x=new A.d8(v,x.i("d8<1>")).xQ(0,new B.bbw(r))
 p=x.$ti.i("ai<A.E>")
 o=A.O(new A.ai(x,new B.bbB(r),p),p.i("A.E"))
-x=A.aW(A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,D.a6_,a2,a2,a2,a2,a2,new B.bbC(r,this.b),!1,a2,a2,a2,a2,a2,D.c5N,a2,D.c8h,a2,C.bz,a2),a2,a2,C.dz,a2)
+x=A.aW(A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,D.a6_,a2,a2,a2,a2,a2,new B.bbC(r,this.b),!1,a2,a2,a2,a2,a2,D.c5A,a2,D.c8d,a2,C.bz,a2),a2,a2,C.dz,a2)
 p=r.a.c
 n=y.p
 p=A.b([x,new B.a6p(p,a2),new B.acT(p,a2),new B.P3(p,a2)],n)
-for(m=0;m<4;++m){l=D.b7x[m]
-x=A.ao(A.b([new A.cH(1,C.aU,A.j(l.b,a2,a2,a2,a2,C.a3,a2,a2,a2),a2),D.caq,D.afa],n),C.B,C.t,C.u,0,a2)
+for(m=0;m<4;++m){l=D.b7z[m]
+x=A.ao(A.b([new A.cH(1,C.aU,A.j(l.b,a2,a2,a2,a2,C.a3,a2,a2,a2),a2),D.cam,D.afa],n),C.B,C.t,C.u,0,a2)
 k=l.a
 j=b1.h(0,k)
 j=j==null?a2:J.v(j,a3)
@@ -5080,11 +5080,11 @@ g.push(A.j("Includes repairs "+("N$ "+k.N(A.ac(x==null?0:x))),a2,a2,a2,a2,C.at,a
 x=A.b([],n)
 for(k=A.ae(q).i("d8<1>"),j=new A.d8(q,k),j=new A.c9(j,j.gv(0),k.i("c9<b_.E>")),k=k.i("b_.E");j.p();){i=j.d
 if(i==null)i=k.a(i)
-x.push(A.cL(a2,A.j(i,a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.bbE(r,i),r.d===i,a2,a2))}if(q.length>1)x.push(A.cL(a2,D.c1y,a2,new B.bbF(r),r.d==null,a2,a2))
-x.push(A.a3U(a2,D.c3M,new B.bbG(r),r.e,a2))
-p.push(A.bw(C.ab,x,C.tN,6,6))
+x.push(A.cL(a2,A.j(i,a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.bbE(r,i),r.d===i,a2,a2))}if(q.length>1)x.push(A.cL(a2,D.c1w,a2,new B.bbF(r),r.d==null,a2,a2))
+x.push(A.a3U(a2,D.c3I,new B.bbG(r),r.e,a2))
+p.push(A.bx(C.ab,x,C.tN,6,6))
 p.push(C.aB)
-if(o.length===0)p.push(D.bOJ)
+if(o.length===0)p.push(D.bOK)
 for(x=o.length,m=0;m<o.length;o.length===x||(0,A.G)(o),++m){f=o[m]
 k=new A.bc(8,8)
 j=A.j(A.aQ("MMM yyyy").N(A.bM(A.f(f.h(0,"month"))+"-01")),a2,a2,a2,a2,C.AL,a2,a2,a2)
@@ -5096,7 +5096,7 @@ g=A.aO(a5)
 i=g.N(A.ac(i==null?0:i))
 g=f.h(0,a4)
 e=A.aO(a5)
-p.push(A.dC(!1,new A.cU(k,k,k,k),!0,new A.J(C.Eb,A.ao(A.b([new A.dh(64,a2,j,a2),new A.cH(1,C.aU,h,a2),new A.dh(96,a2,A.j("N$ "+i+"\n\u2212"+("N$ "+e.N(A.ac(g==null?0:g))),a2,a2,a2,a2,D.cdM,C.fT,a2,a2),a2),D.adY],n),C.B,C.t,C.u,0,a2),a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.bbH(r,f,t),a2,a2,a2,a2,a2,a2,a2))}p.push(D.c6e)
+p.push(A.dC(!1,new A.cU(k,k,k,k),!0,new A.J(C.Ec,A.ao(A.b([new A.dh(64,a2,j,a2),new A.cH(1,C.aU,h,a2),new A.dh(96,a2,A.j("N$ "+i+"\n\u2212"+("N$ "+e.N(A.ac(g==null?0:g))),a2,a2,a2,a2,D.cdM,C.fT,a2,a2),a2),D.adY],n),C.B,C.t,C.u,0,a2),a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.bbH(r,f,t),a2,a2,a2,a2,a2,a2,a2))}p.push(D.c61)
 x=y.g.a(b1.h(0,a6))
 if((x==null?a2:J.ia(x))===!0){x=A.b([D.bXN],n)
 for(w=A.aB(b1.h(0,a6),!0,w),r=w.length,m=0;m<r;++m){d=w[m]
@@ -5107,7 +5107,7 @@ j=A.aO(a5)
 x.push(A.j(n+": "+("N$ "+j.N(A.ac(k==null?0:k))),a2,a2,a2,a2,a2,a2,a2,a2))}C.i.H(p,x)}x=b3.b
 w=J.aJ(x)
 p.push(new A.c7("Money spent ("+w.gv(x)+")",a2,a2))
-if(w.gY(x))p.push(D.c5O)
+if(w.gY(x))p.push(D.c5B)
 for(x=w.gO(x),w=y.z;x.p();){r=x.gF()
 n=D.mQ.h(0,r.h(0,a7))
 n=A.f(n==null?r.h(0,a7):n)
@@ -5269,7 +5269,7 @@ w=A.aI(w==null?0:w)
 v=f.h(0,o)
 v=A.aI(v==null?0:v)
 u=A.aO(n)
-x=A.ao(A.b([new A.cH(1,C.aU,x,q),A.j("N$ "+u.N(w+v),q,q,q,q,D.a_E,q,q,q)],e),C.B,C.t,C.u,0,q)
+x=A.ao(A.b([new A.cH(1,C.aU,x,q),A.j("N$ "+u.N(w+v),q,q,q,q,D.a_F,q,q,q)],e),C.B,C.t,C.u,0,q)
 w=A.as(f.h(0,"check_in"))
 v=A.as(f.h(0,"check_out"))
 u=f.h(0,"paid_nad")
@@ -5287,15 +5287,15 @@ w=A.aO(n)
 r.push(A.j("Unpaid orders "+("N$ "+w.N(A.ac(x==null?0:x))),q,q,q,q,C.jq,q,q,q))}x=A.b([],e)
 if(f.h(0,k)!=null)x.push(A.dj(A_.fH,C.e0,new B.bnT(f),q))
 w=f.h(0,o)
-if(A.aI(w==null?0:w)>0)x.push(A.cV(D.agH,D.c4n,new B.bnU(d,f,a1),A.cb(C.W,q,D.YZ,q,q,q,q)))
+if(A.aI(w==null?0:w)>0)x.push(A.cV(D.agH,D.c4h,new B.bnU(d,f,a1),A.cb(C.W,q,D.Z_,q,q,q,q)))
 w=f.h(0,p)
-if(A.aI(w==null?0:w)>0)x.push(A.cV(A3.G0,D.ZL,new B.bnV(d,f,a1),A.cb(C.U,q,D.YZ,q,q,q,q)))
+if(A.aI(w==null?0:w)>0)x.push(A.cV(A4.G1,D.ZM,new B.bnV(d,f,a1),A.cb(C.U,q,D.Z_,q,q,q,q)))
 w=f.h(0,p)
-if(A.aI(w==null?0:w)>0)x.push(A.dj(D.xi,G.Zw,new B.bnW(d,f),q))
+if(A.aI(w==null?0:w)>0)x.push(A.dj(D.xi,G.Zx,new B.bnW(d,f),q))
 x.push(A.b0(C.An,q,q,new B.bnX(d,f),q,q))
 if(i.a.d){w=f.h(0,p)
 w=A.aI(w==null?0:w)>0&&J.e(f.h(0,"status"),m)&&f.h(0,k)!=null}else w=!1
-if(w)x.push(A.dj(D.ae1,D.c0J,new B.bnY(i,f),A.la(q,q,q,q,q,q,q,q,q,C.a_,q,q,q,q,q,q,q,q,q,q)))
+if(w)x.push(A.dj(D.ae1,D.c0F,new B.bnY(i,f),A.la(q,q,q,q,q,q,q,q,q,C.a_,q,q,q,q,q,q,q,q,q,q)))
 r.push(new A.hf(C.ab,4,0,C.ad,x,q))
 g.push(new A.c2(q,q,q,C.b2,new A.J(C.aw,A.P(r,C.X,C.t,C.u,0,C.y),q),q))}j=a0.b
 i=J.aJ(j)
@@ -5309,7 +5309,7 @@ x=A.j(x+w+" \xb7 "+("N$ "+u.N(A.ac(v==null?0:v))),q,q,q,q,q,q,q,q)
 w=A.f(i.h(0,"phone"))
 v=A.as(i.h(0,"created_at"))
 u=i.h(0,"note")==null?"":" \xb7 "+A.f(i.h(0,"note"))
-f.push(A.aK(!1,C.a1,q,q,!0,q,q,q,!0,q,q,q,q,q,q,q,q,!1,q,q,q,q,q,A.j(w+" \xb7 "+v+u,q,q,q,q,q,q,q,q),q,x,q,new A.hf(C.ab,0,0,C.ad,A.b([A.b0(D.ZL,q,q,new B.bnZ(d,i,a1),q,q),A.b0(C.tk,q,q,new B.bo_(d,i,a1),q,q)],e),q),q))}C.i.H(g,f)}return A.bb(g,q,C.aK,q,C.R,!1)},
+f.push(A.aK(!1,C.a1,q,q,!0,q,q,q,!0,q,q,q,q,q,q,q,q,!1,q,q,q,q,q,A.j(w+" \xb7 "+v+u,q,q,q,q,q,q,q,q),q,x,q,new A.hf(C.ab,0,0,C.ad,A.b([A.b0(D.ZM,q,q,new B.bnZ(d,i,a1),q,q),A.b0(C.tk,q,q,new B.bo_(d,i,a1),q,q)],e),q),q))}C.i.H(g,f)}return A.bb(g,q,C.aK,q,C.R,!1)},
 $S:317}
 B.bnS.prototype={
 $2(d,e){var x=A.aI(e.h(0,"owed")),w=e.h(0,"orders_owed")
@@ -5391,9 +5391,9 @@ if(t==null)t=D.j9
 y.f.a(t)
 x=new B.b2W(e)
 w=y.p
-x=A.ao(A.b([x.$4(D.FH,"Cash drawer",t.h(0,"cash"),C.U),C.bs,x.$4(C.iM,"Bank (EFT)",t.h(0,"bank"),C.h8),C.bs,x.$4(C.m6,"E-wallet",t.h(0,"ewallet"),C.jX)],w),C.B,C.t,C.u,0,u)
+x=A.ao(A.b([x.$4(D.FI,"Cash drawer",t.h(0,"cash"),C.U),C.bs,x.$4(C.iM,"Bank (EFT)",t.h(0,"bank"),C.h8),C.bs,x.$4(C.m6,"E-wallet",t.h(0,"ewallet"),C.jX)],w),C.B,C.t,C.u,0,u)
 v=t.h(0,"repairs")
-return A.aW(new A.J(C.aw,A.P(A.b([D.c1r,C.S,x,C.S,A.j('Money in minus money spent, the same way (cash, EFT, e-wallet), since you started with NamStay. Took cash out of the drawer or put it in the bank? Add it under "Money spent" so the drawer stays right.'+(A.ac(v==null?0:v)>0?" Repairs ("+A.aE(t.h(0,"repairs"))+") are not taken off, because how they were paid is not known.":""),u,u,u,u,D.cfc,u,u,u)],w),C.X,C.t,C.u,0,C.y),u),u,u,C.dz,u)},
+return A.aW(new A.J(C.aw,A.P(A.b([D.c1p,C.S,x,C.S,A.j('Money in minus money spent, the same way (cash, EFT, e-wallet), since you started with NamCheckin. Took cash out of the drawer or put it in the bank? Add it under "Money spent" so the drawer stays right.'+(A.ac(v==null?0:v)>0?" Repairs ("+A.aE(t.h(0,"repairs"))+") are not taken off, because how they were paid is not known.":""),u,u,u,u,D.cfc,u,u,u)],w),C.X,C.t,C.u,0,C.y),u),u,u,C.dz,u)},
 $S:949}
 B.b2W.prototype={
 $4(d,e,f,g){var x,w=null,v=g.us(0.08),u=A.cn(12),t=A.bg(d,g,w,w)
@@ -5437,7 +5437,7 @@ case 3:f=a0
 if(f==null)u=null
 else{f=J.v(f,"name")
 f=f==null?null:J.aF(f)
-u=f}if(u==null)u="NamStay"
+u=f}if(u==null)u="NamCheckin"
 f=g.a.e
 f=A.aQ("yyyy-MM-dd").N(f)
 t=g.a.f
@@ -5501,7 +5501,7 @@ case 13:case 10:case 5:return A.m(null,w)}})
 return A.n($async$$0,w)},
 $S:1}
 B.biS.prototype={
-$1(d){return D.b0h},
+$1(d){return D.b0j},
 $S:335}
 B.biU.prototype={
 $0(){var x=this.a.a
@@ -5537,12 +5537,12 @@ o=new A.bW(q,A.w(q).i("bW<2>")).dz(0,0,new B.biH())
 c0=new A.bW(p,A.w(p).i("bW<2>")).dz(0,0,new B.biI())
 x=C.i.dz(r,0,new B.biJ())
 n=new B.biW(b7)
-v=A.j("Money in "+A.aE(o),a2,a2,a2,a2,D.a_H,a2,a2,a2)
+v=A.j("Money in "+A.aE(o),a2,a2,a2,a2,D.a_I,a2,a2,a2)
 m=n.$1(q)
 l=A.bg(C.fc,a2,a2,a2)
 k=y.p
 b7=A.b([new A.J(C.ea,v,a2),m,new A.J(D.a9P,A.ap(a2,C.N,!1,a2,!0,C.D,a2,A.ar(),b8,a2,a2,a2,a2,a2,2,A.aq(a2,a2,a2,a2,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.z("Search guest, room or booking ref"),a2,a2,a2,a2,a2,!0,a2,a2,a2,!0,!0,!1,a2,l,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),C.A,!0,a2,!0,a2,!1,a2,C.P,a2,a2,a2,a2,a2,a2,a2,a2,a2,1,a2,a2,!1,"\u2022",a2,new B.biK(b7),a2,a2,a2,!1,a2,a2,!1,a2,!0,a2,C.J,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,!0,C.I,a2,C.O,a2,a2,a2,a2),a2)],k)
-if(u.length===0&&t.length===0)b7.push(D.bOr)
+if(u.length===0&&t.length===0)b7.push(D.bOq)
 for(b8=t.length,v=y.s,j=0;j<t.length;t.length===b8||(0,A.G)(t),++j){i=t[j]
 m=i.h(0,a3)!=null?C.of:a2
 l=D.mP.h(0,i.h(0,a4))
@@ -5583,9 +5583,9 @@ h=A.ac(d.h(0,a8))
 g=A.aO(a9)
 h=g.N(Math.abs(h))
 g=J.e(d.h(0,b2),!0)?C.a_:C.U
-b7.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,!0,w,a2,a2,a2,a2,a2,new B.biM(c1,d),!1,a2,a2,a2,a2,a2,m,a2,v,a2,A.j(l+("N$ "+h),a2,a2,a2,a2,new A.H(!0,g,a2,a2,a2,a2,a2,C.dj,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2),a2),a2))}b7=A.bb(b7,a2,D.E9,a2,C.R,!1)
+b7.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,!0,w,a2,a2,a2,a2,a2,new B.biM(c1,d),!1,a2,a2,a2,a2,a2,m,a2,v,a2,A.j(l+("N$ "+h),a2,a2,a2,a2,new A.H(!0,g,a2,a2,a2,a2,a2,C.dj,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2),a2),a2))}b7=A.bb(b7,a2,D.Ea,a2,C.R,!1)
 x=A.b([new A.J(C.ea,A.j("Money out "+A.aE(c0+x),a2,a2,a2,a2,D.cfq,a2,a2,a2),a2),n.$1(p)],k)
-if(s.length===0&&r.length===0)x.push(D.bOO)
+if(s.length===0&&r.length===0)x.push(D.bOR)
 for(b8=s.length,j=0;j<s.length;s.length===b8||(0,A.G)(s),++j){a0=s[j]
 c0=a0.h(0,a7)
 c0=D.yO.h(0,c0==null?"cash":c0)
@@ -5602,14 +5602,14 @@ if(a0.h(0,b5)!=null)v.push("By "+A.f(a0.h(0,b5)))
 v=A.j(C.i.aK(v,"\n"),a2,a2,a2,a2,a2,a2,a2,a2)
 m=a0.h(0,a8)
 l=A.aO(a9)
-x.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,c0,a2,a2,a2,a2,a2,a2,!1,a2,a2,a2,a2,a2,v,a2,w,a2,A.j("\u2212"+("N$ "+l.N(A.ac(m==null?0:m))),a2,a2,a2,a2,D.a_L,a2,a2,a2),a2),a2))}for(b8=r.length,j=0;j<r.length;r.length===b8||(0,A.G)(r),++j){a1=r[j]
+x.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,c0,a2,a2,a2,a2,a2,a2,!1,a2,a2,a2,a2,a2,v,a2,w,a2,A.j("\u2212"+("N$ "+l.N(A.ac(m==null?0:m))),a2,a2,a2,a2,D.a_M,a2,a2,a2),a2),a2))}for(b8=r.length,j=0;j<r.length;r.length===b8||(0,A.G)(r),++j){a1=r[j]
 c0=A.j("Repair: "+A.f(a1.h(0,"title")),a2,a2,a2,a2,C.a3,a2,a2,a2)
 w=a1.h(0,"room")
 w=A.f(w==null?"":w)
 w=A.j(w+(a1.h(0,b6)==null?"":" \xb7 fixed "+A.ci(a1.h(0,b6))),a2,a2,a2,a2,a2,a2,a2,a2)
 v=a1.h(0,a8)
 m=A.aO(a9)
-x.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,D.a5O,a2,a2,a2,a2,a2,a2,!1,a2,a2,a2,a2,a2,w,a2,c0,a2,A.j("\u2212"+("N$ "+m.N(A.ac(v==null?0:v))),a2,a2,a2,a2,D.a_L,a2,a2,a2),a2),a2))}return A.wC(A.b([b7,A.bb(x,a2,D.E9,a2,C.R,!1)],k))},
+x.push(new A.c2(a2,a2,a2,D.lX,A.aK(!1,a2,a2,a2,!0,a2,a2,a2,!0,a2,D.a5O,a2,a2,a2,a2,a2,a2,!1,a2,a2,a2,a2,a2,w,a2,c0,a2,A.j("\u2212"+("N$ "+m.N(A.ac(v==null?0:v))),a2,a2,a2,a2,D.a_M,a2,a2,a2),a2),a2))}return A.wC(A.b([b7,A.bb(x,a2,D.Ea,a2,C.R,!1)],k))},
 $S:951}
 B.biA.prototype={
 $1(d){var x,w=this.a
@@ -5654,7 +5654,7 @@ $2(d,e){return d+A.ac(e.h(0,"amount"))},
 $S:78}
 B.biW.prototype={
 $1(d){var x,w,v,u,t,s,r=null,q=this.a,p=A.b([new A.J(C.fB,A.cL(r,D.cbe,r,new B.biP(q),q.d==null,r,r),r)],y.p)
-for(x=0;x<3;++x){w=D.b5d[x]
+for(x=0;x<3;++x){w=D.b5f[x]
 v=A.bg(D.yO.h(0,w),r,r,16)
 u=H.hm.h(0,w)
 t=d.h(0,w)
@@ -5703,10 +5703,10 @@ $2(d,e){var x,w,v,u,t,s=this,r=null,q=A.aC(d,r,y.l).w,p=A.j(s.b==null?"New quest
 o=A.ap(r,C.N,!1,r,!0,C.D,r,A.ar(),s.c,r,r,r,r,r,2,A.aq(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.z("e.g. ID or passport number"),r,r,r,r,r,r,r,r,o,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.A,!0,r,!0,r,!1,r,C.P,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.J,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.I,r,C.O,r,r,r,r)
 x=y.p
 w=A.b([],x)
-for(v=D.S7.gct(),v=v.gO(v),u=s.a;v.p();){t=v.gF()
-w.push(A.cL(r,A.j(t.b,r,r,r,r,r,r,r,r),r,new B.av0(u,e,t),u.a===t.a,r,r))}p=A.b([p,C.ai,o,C.ai,A.bw(C.ab,w,C.ad,0,6)],x)
+for(v=D.S8.gct(),v=v.gO(v),u=s.a;v.p();){t=v.gF()
+w.push(A.cL(r,A.j(t.b,r,r,r,r,r,r,r,r),r,new B.av0(u,e,t),u.a===t.a,r,r))}p=A.b([p,C.ai,o,C.ai,A.bx(C.ab,w,C.ad,0,6)],x)
 if(u.a==="choice"){o=A.z("Choices, separated by commas")
-C.i.H(p,A.b([C.ai,A.ap(r,C.N,!1,r,!0,C.D,r,A.ar(),s.d,r,r,r,r,r,2,A.aq(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.z("Work, Holiday, Family"),r,r,r,r,r,r,r,r,o,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.A,!0,r,!0,r,!1,r,C.P,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.J,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.I,r,C.O,r,r,r,r)],x))}p.push(A.fP(C.a1,r,new B.av1(u,e),r,r,D.c8k,u.b))
+C.i.H(p,A.b([C.ai,A.ap(r,C.N,!1,r,!0,C.D,r,A.ar(),s.d,r,r,r,r,r,2,A.aq(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.z("Work, Holiday, Family"),r,r,r,r,r,r,r,r,o,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.A,!0,r,!0,r,!1,r,C.P,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.J,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.I,r,C.O,r,r,r,r)],x))}p.push(A.fP(C.a1,r,new B.av1(u,e),r,r,D.c8h,u.b))
 p.push(A.b1(C.ce,new B.av2(d),r))
 return new A.J(new A.ab(20,20,20,q.f.d+20),A.P(p,C.aa,C.t,C.a4,0,C.y),r)},
 $S:23}
@@ -5749,19 +5749,19 @@ B.avi.prototype={
 $0(){return A.a0G(this.a.c,!0)},
 $S:13}
 B.avj.prototype={
-$3(d,e,f){var x,w,v,u,t,s,r=null,q="active",p="kind",o=y.p,n=A.b([D.c0D,A.aW(A.aK(!1,r,r,r,!0,r,r,r,!0,r,D.af1,r,r,r,r,r,new B.avc(d),!1,r,r,r,r,r,D.c1o,r,D.c1g,r,C.bz,r),r,C.aT,r,r),C.ai],o),m=J.aJ(e)
-if(m.gY(e))n.push(A.aW(new A.J(C.aw,A.P(A.b([D.c2y,C.S,A.b1(D.c0N,new B.avd(this.a,d,f),r)],o),C.aa,C.t,C.u,0,C.y),r),r,C.ak,r,r))
+$3(d,e,f){var x,w,v,u,t,s,r=null,q="active",p="kind",o=y.p,n=A.b([D.c0z,A.aW(A.aK(!1,r,r,r,!0,r,r,r,!0,r,D.af1,r,r,r,r,r,new B.avc(d),!1,r,r,r,r,r,D.c1n,r,D.c1f,r,C.bz,r),r,C.aT,r,r),C.ai],o),m=J.aJ(e)
+if(m.gY(e))n.push(A.aW(new A.J(C.aw,A.P(A.b([D.c2w,C.S,A.b1(D.c0L,new B.avd(this.a,d,f),r)],o),C.aa,C.t,C.u,0,C.y),r),r,C.ak,r,r))
 for(m=m.gO(e),x=this.a,w=y.N;m.p();){v=m.gF()
 u=v.h(0,"label")
 t=J.e(v.h(0,q),!0)?C.bh:C.aJ
 u=A.j(u,r,r,r,r,new A.H(!0,t,r,r,r,r,r,C.al,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),r,r,r)
-t=D.S7.h(0,v.h(0,p))
+t=D.S8.h(0,v.h(0,p))
 t=[t==null?v.h(0,p):t]
 if(J.e(v.h(0,"required"),!0))t.push("must answer")
 if(J.e(v.h(0,p),"choice")){s=v.h(0,"options")
 t.push(C.i.aK(A.aB(s==null?C.aL:s,!0,w)," / "))}if(!J.e(v.h(0,q),!0))t.push("switched off")
 n.push(new A.c2(r,r,r,r,A.aK(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,new B.ave(x,d,f,v),!1,r,r,r,r,r,A.j(C.i.aK(t," \xb7 "),r,r,r,r,r,r,r,r),r,u,r,A.ao(A.b([A.c1o(r,r,r,r,!1,C.A,r,r,r,r,r,r,new B.avf(d,v,f),r,r,r,r,r,r,r,r,J.e(v.h(0,q),!0)),A.cE(r,r,r,M.xl,r,r,new B.avg(d,v,f),r,r,r,r,r)],o),C.B,C.t,C.a4,0,r),r),r))}n.push(C.ai)
-n.push(A.ca(C.fI,D.c55,new B.avh(x,d,f,e),r))
+n.push(A.ca(C.fI,D.c4Z,new B.avh(x,d,f,e),r))
 return A.bb(n,r,C.aK,r,C.R,!1)},
 $S:52}
 B.avc.prototype={
@@ -5901,9 +5901,9 @@ p=A.b([],x)
 o=u.h(0,"owing")
 if(J.dz(o==null?0:o,0)){o=u.h(0,"owing")
 n=A.aO("#,##0")
-p.push(new A.br("Owes "+("N$ "+n.N(A.ac(o==null?0:o))),C.a_,C.b4,m))}if(J.e(u.h(0,l),!0))p.push(D.bRR)
+p.push(new A.br("Owes "+("N$ "+n.N(A.ac(o==null?0:o))),C.a_,C.b4,m))}if(J.e(u.h(0,l),!0))p.push(D.bRQ)
 if(u.h(0,j)!=null)p.push(new A.br(""+C.n.u(A.ac(u.h(0,j)))+"% off",C.U,C.ak,m))
-if(J.e(u.h(0,"inside_now"),!0))p.push(C.WA)
+if(J.e(u.h(0,"inside_now"),!0))p.push(C.WB)
 h.push(new A.c2(t,m,m,m,A.aK(!1,m,m,m,!0,m,m,m,!0,m,s,m,m,m,m,m,new B.bde(i,d,u,f),!1,m,m,m,m,m,q,m,r,m,A.P(p,C.f4,C.cH,C.u,0,C.y),m),m))}return A.bb(h,m,C.aK,m,C.R,!1)},
 $S:80}
 B.bdd.prototype={
@@ -5934,7 +5934,7 @@ return new B.F9(x.c,this.b,x.d,null)},
 $S:z+26}
 B.aCB.prototype={
 $1(d){var x=null,w=y.p,v=A.P(A.b([A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Note (only your team sees it)"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,3,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),C.S,A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.b,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Discount for this guest (empty = none)"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,"%",x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,C.b7,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.aCz(d),x,x),A.b1(C.ce,new B.aCA(d),A.cb(x,x,C.dp,x,x,x,x))],w),x,v,x,D.c8I)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.aCz(d),x,x),A.b1(C.ce,new B.aCA(d),A.cb(x,x,C.dp,x,x,x,x))],w),x,v,x,D.c8G)},
 $S:7}
 B.aCz.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -5945,7 +5945,7 @@ $0(){A.K(this.a,!1).U(!0)
 return null},
 $S:0}
 B.aCC.prototype={
-$0(){var x=this.a,w=x.d.h(0,"guest_key"),v=this.b.a.a,u=A1.u9(C.p.ab(this.c.a.a)),t=$.M().b
+$0(){var x=this.a,w=x.d.h(0,"guest_key"),v=this.b.a.a,u=A2.u9(C.p.ab(this.c.a.a)),t=$.M().b
 t===$&&A.a()
 return t.Z("set_guest_note",A.I(["p_place",x.c,"p_key",w,"p_note",v,"p_discount",u],y.N,y.z),y.H)},
 $S:1}
@@ -5967,9 +5967,9 @@ t=y.p
 u=A.b([new A.br(w+" stay(s)",C.U,C.ak,p),new A.br(v+" night(s)",C.U,C.ak,p),new A.br("Paid "+A.aE(u==null?0:u),C.U,C.ak,p)],t)
 w=k.h(0,"owing")
 if(J.dz(w==null?0:w,0))u.push(new A.br("Owes "+A.aE(k.h(0,"owing")),C.a_,C.b4,p))
-if(J.e(k.h(0,"regular"),!0))u.push(D.bS7)
+if(J.e(k.h(0,"regular"),!0))u.push(D.bS6)
 if(J.e(k.h(0,"on_unpaid_list"),!0))u.push(D.bSg)
-j=A.b([j,x,C.S,A.bw(C.ab,u,C.ad,6,6)],t)
+j=A.b([j,x,C.S,A.bx(C.ab,u,C.ad,6,6)],t)
 if(k.h(0,n)!=null)j.push(A.j("First visit "+A.as(k.h(0,n))+" \xb7 last visit "+A.as(k.h(0,"last_visit")),p,p,p,p,C.a9,p,p,p))
 if(k.h(0,"note")!=null)j.push(new A.J(C.dQ,A.j("Note: "+A.f(k.h(0,"note")),p,p,p,p,C.aH,p,p,p),p))
 if(k.h(0,m)!=null)j.push(A.j("Discount for this guest: "+C.n.u(A.ac(k.h(0,m)))+"%",p,p,p,p,C.lh,p,p,p))
@@ -5978,7 +5978,7 @@ x=A.b([],t)
 if(k.h(0,o)!=null)x.push(A.aR(A.ca(C.iQ,C.e0,new B.aCE(k),p),1))
 if(k.h(0,o)!=null&&this.a.e)x.push(C.bs)
 k=this.a
-if(k.e)x.push(A.aR(A.cV(D.FV,D.c7z,new B.aCF(k,d),p),1))
+if(k.e)x.push(A.aR(A.cV(D.FW,D.c7s,new B.aCF(k,d),p),1))
 j.push(A.ao(x,C.B,C.t,C.u,0,p))
 k=J.aJ(e)
 t=A.b([A.aW(new A.J(C.ca,A.P(j,C.X,C.t,C.u,0,C.y),p),p,p,p,p),new A.c7("Stays ("+k.gv(e)+")",p,p)],t)
@@ -6025,8 +6025,8 @@ $S:13}
 B.bsV.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p=null,o="yyyy-MM-dd",n="guest_phone",m="arrived_at",l="checked_in_by",k="checked_out_at",j="checked_out_by",i="checkin_form",h=y.p,g=A.b([],h)
 for(x=D.bmx.gct(),x=x.gO(x),w=this.a;x.p();){v=x.gF()
-g.push(A.cL(p,A.j(v.b,p,p,p,p,p,p,p,p),p,new B.bsP(w,v),w.f===v.a,p,p))}g.push(A.oR(D.afg,G.Zz,new B.bsQ(w,d),p))
-g=A.bw(C.ab,g,C.ad,0,6)
+g.push(A.cL(p,A.j(v.b,p,p,p,p,p,p,p,p),p,new B.bsP(w,v),w.f===v.a,p,p))}g.push(A.oR(D.afg,G.ZA,new B.bsQ(w,d),p))
+g=A.bx(C.ab,g,C.ad,0,6)
 x=w.d
 x===$&&A.a()
 x=A.as(A.aQ(o).N(x))
@@ -6034,7 +6034,7 @@ v=w.e
 v===$&&A.a()
 u=J.aJ(e)
 v=A.j(x+" \u2192 "+A.as(A.aQ(o).N(v))+" \xb7 "+u.gv(e)+" stay(s)",p,p,p,p,C.a3,p,p,p)
-h=A.b([g,C.S,v,C.S,A.cV(C.py,D.c9j,u.gY(e)?p:new B.bsR(w,d,e),p),C.S],h)
+h=A.b([g,C.S,v,C.S,A.cV(C.py,D.c9g,u.gY(e)?p:new B.bsR(w,d,e),p),C.S],h)
 if(u.gY(e))h.push(D.abh)
 for(g=u.gO(e),x=y.f,w=y.N;g.p();){v=g.gF()
 u=A.j(A.f(v.h(0,"guest_name"))+" \xb7 "+A.f(v.h(0,"room")),p,p,p,p,C.a3,p,p,p)
@@ -6238,13 +6238,13 @@ if(J.e(u.h(0,n),!0))q.push(new A.br(A.z("Blocked: not paid"),C.a_,C.b4,p))
 if(J.e(u.h(0,"shared_login"),!0))q.push(new A.br(A.z("Shared device allowed"),C.W,C.jY,p))
 r=A.P(A.b([r,C.b_,new A.hf(C.ab,6,4,C.ad,q,p)],i),C.X,C.t,C.u,0,C.y)
 q=J.e(u.h(0,o),j.h(0,o))?D.afG:C.bz
-x.push(new A.c2(v,p,p,p,A.aK(!1,C.Ee,p,p,!0,p,p,p,!0,p,t,p,p,p,p,p,new B.aMd(d,u),!1,p,p,p,p,p,r,p,s,p,q,p),p))}if(v===0)x.push(new A.J(C.aK,new A.p("No place found",p,p,p,p,p),p))
+x.push(new A.c2(v,p,p,p,A.aK(!1,C.Ef,p,p,!0,p,p,p,!0,p,t,p,p,p,p,p,new B.aMd(d,u),!1,p,p,p,p,p,r,p,s,p,q,p),p))}if(v===0)x.push(new A.J(C.aK,new A.p("No place found",p,p,p,p,p),p))
 x.push(C.S)
 k=this.c
-j=A.b([A.aR(A.ca(D.afX,new A.p("Join a team",p,p,p,p,p),new B.aMe(l,d,k),A.f3(p,p,p,p,p,p,p,p,p,p,p,D.YP,p,p,p,p,p,p,p,p)),1)],i)
+j=A.b([A.aR(A.ca(D.afX,new A.p("Join a team",p,p,p,p,p),new B.aMe(l,d,k),A.f3(p,p,p,p,p,p,p,p,p,p,p,D.YQ,p,p,p,p,p,p,p,p)),1)],i)
 v=$.cW
 v=v==null?p:v.c==="staff"
-if(v===!1)C.i.H(j,A.b([C.bs,A.aR(A.ca(D.aeI,new A.p("Register another place",p,p,p,p,p),new B.aMf(l,d,k),A.f3(p,p,p,p,p,p,p,p,p,p,p,D.YP,p,p,p,p,p,p,p,p)),1)],i))
+if(v===!1)C.i.H(j,A.b([C.bs,A.aR(A.ca(D.aeI,new A.p("Register another place",p,p,p,p,p),new B.aMf(l,d,k),A.f3(p,p,p,p,p,p,p,p,p,p,p,D.YQ,p,p,p,p,p,p,p,p)),1)],i))
 x.push(A.ao(j,C.B,C.t,C.u,0,p))
 return A.bb(x,p,C.vN,p,C.R,!0)},
 $S:955}
@@ -6301,7 +6301,7 @@ return x},
 $S:385}
 B.aYR.prototype={
 $1(d){var x=null
-return A.eG(!0,A.P(A.b([A.aK(!1,x,x,x,!0,x,x,x,!0,x,x,x,x,x,x,x,x,!1,x,x,x,x,x,x,x,A.j(this.a.h(0,"name"),x,x,x,x,C.cK,x,x,x),x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.pB,x,x,x,x,x,new B.aYL(d),!1,x,x,x,x,x,x,x,D.ZF,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.iS,x,x,x,x,x,new B.aYM(d),!1,x,x,x,x,x,x,x,D.ZY,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,D.FZ,x,x,x,x,x,new B.aYN(d),!1,x,x,x,x,x,x,x,D.cb_,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,Y.mb,x,x,x,x,x,new B.aYO(d),!1,x,x,x,x,x,x,x,D.c3B,x,x,x)],y.p),C.B,C.t,C.a4,0,C.y),!0,!1,C.a1,!0,!0)},
+return A.eG(!0,A.P(A.b([A.aK(!1,x,x,x,!0,x,x,x,!0,x,x,x,x,x,x,x,x,!1,x,x,x,x,x,x,x,A.j(this.a.h(0,"name"),x,x,x,x,C.cK,x,x,x),x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.pB,x,x,x,x,x,new B.aYL(d),!1,x,x,x,x,x,x,x,D.ZG,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.iS,x,x,x,x,x,new B.aYM(d),!1,x,x,x,x,x,x,x,D.ZZ,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,D.G_,x,x,x,x,x,new B.aYN(d),!1,x,x,x,x,x,x,x,D.cb_,x,x,x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,Y.mb,x,x,x,x,x,new B.aYO(d),!1,x,x,x,x,x,x,x,D.c3x,x,x,x)],y.p),C.B,C.t,C.a4,0,C.y),!0,!1,C.a1,!0,!0)},
 $S:42}
 B.aYL.prototype={
 $0(){A.K(this.a,!1).U("walkin")
@@ -6394,8 +6394,8 @@ if(b2&&q.h(0,a1)!=null){m=q.h(0,"cleaning_by")
 m=A.f(m==null?"Someone":m)+" started at "+A.ci(q.h(0,a1))}else m="Waiting to be cleaned"
 m=A.ao(A.b([o,C.hq,new A.cH(1,C.aU,A.P(A.b([n,A.j(m,e,e,e,e,C.a9,e,e,e)],w),C.X,C.t,C.u,0,C.y),e)],w),C.B,C.t,C.u,0,e)
 n=A.b([],w)
-if(r)C.i.H(n,A.b([new A.cH(1,C.aU,A.ca(L.G8,D.c5T,new B.aYY(b3,q,b5),A.f3(e,e,e,e,e,e,e,e,e,e,e,C.la,e,e,e,e,e,e,e,e)),e),C.bs],w))
-n.push(new A.cH(1,C.aU,A.cV(C.iR,D.c5P,new B.aYZ(b3,q,b5),A.cb(C.U,e,C.la,e,e,e,e)),e))
+if(r)C.i.H(n,A.b([new A.cH(1,C.aU,A.ca(L.G9,D.c5H,new B.aYY(b3,q,b5),A.f3(e,e,e,e,e,e,e,e,e,e,e,C.la,e,e,e,e,e,e,e,e)),e),C.bs],w))
+n.push(new A.cH(1,C.aU,A.cV(C.iR,D.c5C,new B.aYZ(b3,q,b5),A.cb(C.U,e,C.la,e,e,e,e)),e))
 u.push(new A.c2(e,e,e,C.b2,new A.J(C.aw,A.P(A.b([m,C.ai,A.ao(n,C.B,C.t,C.u,0,e)],w),C.aa,C.t,C.u,0,C.y),e),e))}p=u
 break
 default:b1=J.d1(b4.a,new B.aZ2(b1,this.b))
@@ -6430,7 +6430,7 @@ j=k.h(0,a8)==null?"":" \xb7 booked in by "+A.f(k.h(0,a8))
 j="Arrived at "+m+j
 m=j}n.push(new A.J(D.oO,A.j(m,e,e,e,e,C.hv,e,e,e),e))}if(b1&&k.h(0,a9)!=null)n.push(new A.J(D.oO,A.j("Arrangement: "+A.f(k.h(0,a9)),e,e,e,e,C.da,e,e,e),e))
 n.push(r?new B.GD(k,b5,e):new B.x_(k,b5,e))
-C.i.H(u,n)}p=u}if(p.length===0)return D.aaM
+C.i.H(u,n)}p=u}if(p.length===0)return D.aaL
 return A.bb(p,e,C.aK,e,C.R,!1)},
 $S:958}
 B.aYV.prototype={
@@ -6493,7 +6493,7 @@ return J.h5(v,x==null?"":x)},
 $S:51}
 B.aNs.prototype={
 $1(d){var x=null,w=A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,C.fd,C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,3,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.aNq(d),x,x),A.b1(D.c4I,new B.aNr(d),x)],y.p),x,w,x,H.a_a)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.aNq(d),x,x),A.b1(D.c4z,new B.aNr(d),x)],y.p),x,w,x,H.a_b)},
 $S:7}
 B.aNq.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -6614,7 +6614,7 @@ $0(){return B.y9(this.a.c)},
 $S:13}
 B.b4s.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p=null,o=J.aJ(e)
-if(o.gY(e))return D.aaI
+if(o.gY(e))return D.aaH
 x=o.dj(e,new B.b4n())
 w=A.O(x,x.$ti.i("A.E"))
 x=o.dj(e,B.c5A())
@@ -6676,7 +6676,7 @@ $1(d){return new A.di(new B.bjr(this.a,this.b),null)},
 $S:12}
 B.bjr.prototype={
 $2(d,e){var x=null,w=this.b,v=this.a,u=y.p
-v=A.P(A.b([A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.pB,x,x,x,x,x,new B.bjn(v,d,e),!1,x,x,x,x,x,x,x,D.c7Z,x,A.j(w.$1(v.a),x,x,x,x,C.cK,x,x,x),x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.xe,x,x,x,x,x,new B.bjo(v,d,e),!1,x,x,x,x,x,x,x,D.c89,x,A.j(w.$1(v.b),x,x,x,x,C.cK,x,x,x),x)],u),C.B,C.t,C.a4,0,C.y)
+v=A.P(A.b([A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.pB,x,x,x,x,x,new B.bjn(v,d,e),!1,x,x,x,x,x,x,x,D.c7U,x,A.j(w.$1(v.a),x,x,x,x,C.cK,x,x,x),x),A.aK(!1,x,x,x,!0,x,x,x,!0,x,C.xe,x,x,x,x,x,new B.bjo(v,d,e),!1,x,x,x,x,x,x,x,D.c84,x,A.j(w.$1(v.b),x,x,x,x,C.cK,x,x,x),x)],u),C.B,C.t,C.a4,0,C.y)
 return A.cg(A.b([A.b0(C.aX,x,x,new B.bjp(d),x,x),A.b1(C.ce,new B.bjq(d),A.cb(x,x,C.dp,x,x,x,x))],u),x,v,x,D.cb3)},
 $S:26}
 B.bjn.prototype={
@@ -6732,10 +6732,10 @@ u=o.e
 if(u){t=L.yK.h(0,n)
 t=A.bg(t==null?L.wT:t,C.U,q,q)
 s=A.j(A.f(L.hU.h(0,n))+" package",q,q,q,q,C.a3,q,q,q)
-r=L.S3.h(0,n)
-v.push(A.aW(A.aK(!1,q,q,q,!0,q,q,q,!0,q,t,q,q,q,q,q,q,!1,q,q,q,q,q,A.j(r==null?"":r,q,q,q,q,q,q,q,q),q,s,q,A.b0(C.a_3,q,q,new B.bk2(o,d,n),q,q),q),q,C.ak,C.b2,q))}v.push(C.vI)
+r=L.S4.h(0,n)
+v.push(A.aW(A.aK(!1,q,q,q,!0,q,q,q,!0,q,t,q,q,q,q,q,q,!1,q,q,q,q,q,A.j(r==null?"":r,q,q,q,q,q,q,q,q),q,s,q,A.b0(C.a_4,q,q,new B.bk2(o,d,n),q,q),q),q,C.ak,C.b2,q))}v.push(C.vI)
 v.push(new B.eq(D.wZ,"Guest book","Every guest: visits, nights, paid, owing, regular guests and discounts",new B.bk3(o,d),q))
-v.push(new B.eq(G.Fw,"Register (instead of the paper book)","Who stayed when, booked in and out, form answers; PDF",new B.bk4(o,d),q))
+v.push(new B.eq(G.Fx,"Register (instead of the paper book)","Who stayed when, booked in and out, form answers; PDF",new B.bk4(o,d),q))
 if(u)v.push(new B.eq(D.adp,"Reservation rules","Time to pay, deposit, advance reservations, minimum stay, free cancellation",new B.bkf(o,d),q))
 if(u)v.push(new B.eq(D.wK,"Shared front-desk device","Several employees on one phone or computer: each taps their name and types a PIN",new B.bkq(o,d),q))
 if(u)v.push(new B.eq(C.pr,"Check-in and check-out times","Guests see them; late book-out alerts use the check-out time",new B.bku(o,d),q))
@@ -6745,28 +6745,28 @@ if(x.$1("finance"))u.push(new B.eq(Z.wE,"Money in and out","Income, spending and
 u.push(new B.eq(D.ad1,"Rooms that owe money","Who still owes, how much, and the total",new B.bkx(o,d),q))
 if(x.$1("grow"))u.push(new B.eq(C.m8,"Grow my business","Get more guests: your numbers, the town average and tips",new B.bky(o,d),q))
 if(x.$1("feedback"))u.push(new B.eq(C.pp,"Guest feedback (private)","Stars, what guests liked and disliked, service rate",new B.bkz(o,d),q))
-u.push(new B.eq(C.iM,"Bank details","Where guests pay you by EFT. Saved once; only NamStay Billing can change them",new B.bk5(o,d),q))
-if(x.$1("reports"))u.push(new B.eq(M.FO,"Reports (PDF)","Everything for a day, week, month or year; download as PDF",new B.bk6(o,d),q))
-if(x.$1("history"))u.push(new B.eq(A2.hi,"History","Who did what and when (last 6 months)",new B.bk7(o,d),q))
+u.push(new B.eq(C.iM,"Bank details","Where guests pay you by EFT. Saved once; only NamCheckin Billing can change them",new B.bk5(o,d),q))
+if(x.$1("reports"))u.push(new B.eq(M.FP,"Reports (PDF)","Everything for a day, week, month or year; download as PDF",new B.bk6(o,d),q))
+if(x.$1("history"))u.push(new B.eq(A3.hi,"History","Who did what and when (last 6 months)",new B.bk7(o,d),q))
 if(x.$1(p))u.push(new B.eq(O.ph,"Team management","Shifts, tasks, leave and holidays, how the front desk works",new B.bk8(o,d),q))
 C.i.H(v,u)}u=o.d
 if(u){w=A.b([new B.eq(C.pf,"Edit place","Name, contact, location, what you offer",new B.bk9(o,d),q),new B.eq(C.eN,"Rooms & prices","Add rooms, change prices",new B.bka(o,d),q),new B.eq(C.x1,"Photos","Up to 8 photos",new B.bkb(o,d),q),new B.eq(U.x4,"Money","Money received per day, week and month; what guests still owe",new B.bkc(o,d),q),new B.eq(C.pk,"Guest list","Every guest, paid or owing; send payment reminders",new B.bkd(o,d),q)],w)
 if(x.$1("invoice"))w.push(new B.eq(C.ep,"Invoice settings","Your logo, business name and VAT number on invoices",new B.bke(o,d),q))
 if(x.$1("export"))w.push(new B.eq(D.adz,"Export for accountant","Excel file of payments and bookings (Sage, Pastel, Xero, Odoo)",new B.bkg(o,d),q))
-w.push(new B.eq(C.pw,"Subscription & invoices","Your agreement with NamStay, invoices and what is still owed",new B.bkh(d),q))
+w.push(new B.eq(C.pw,"Subscription & invoices","Your agreement with NamCheckin, invoices and what is still owed",new B.bkh(d),q))
 w.push(new B.eq(C.dA,"Shop & stock","Shop list, store room, what is in or out of stock",new B.bki(o,d),q))
-w.push(new B.eq(C.ko,"Update NamStay","Get the newest version on this phone",new B.bkj(d),q))
-w.push(new B.eq(G.Fe,"Send the update to my team and guests","Your staff and your current and coming guests get an alert: tap to update",new B.bkk(o,d),q))
+w.push(new B.eq(C.ko,"Update NamCheckin","Get the newest version on this phone",new B.bkj(d),q))
+w.push(new B.eq(G.Ff,"Send the update to my team and guests","Your staff and your current and coming guests get an alert: tap to update",new B.bkk(o,d),q))
 w.push(new B.eq(C.fF,"Managers & receptionists","Invite by WhatsApp, choose who is manager and what they can do",new B.bkl(o,d),q))
 w.push(new B.eq(G.wG,"Add another place","Another guesthouse in any town",new B.bkm(o,d),q))
 C.i.H(v,w)}w=!u
 if(w)if(x.$1(p))v.push(new B.eq(C.fF,"My work","My tasks and my leave",new B.bkn(o,d),q))
-v.push(new B.eq(C.hR,"Ask NamStay for help","Write to the NamStay team; they answer here or call you",new B.bko(o,d),q))
+v.push(new B.eq(C.hR,"Ask NamCheckin for help","Write to the NamCheckin team; they answer here or call you",new B.bko(o,d),q))
 v.push(new B.eq(C.dT,"Chats with guests","Like WhatsApp: questions, guests arriving and guests inside",new B.bkp(o,d),q))
 v.push(new B.eq(C.fb,"Guest orders","What guests ordered, with prices",new B.bkr(o,d),q))
 if(x.$1("repairs"))v.push(new B.eq(A9.km,"Repairs","Everything to fix: who fixes it, by when, and what it cost",new B.bks(o,d),q))
 v.push(new B.eq(D.ado,"Complaints & requests","To attend, being fixed (with the time promised) and attended",new B.bkt(o,d),q))
-if(w)v.push(D.bOL)
+if(w)v.push(D.bOM)
 return A.bb(v,q,C.aK,q,C.R,!1)},
 $S:387}
 B.bkB.prototype={
@@ -7202,30 +7202,30 @@ n=!s||J.e(u.h(0,"is_manager"),!0)
 m=y.p
 l=A.b([],m)
 if(!J.e(v.h(0,e),"approved")){k=A.cn(12)
-if(J.e(v.h(0,e),"pending"))j="Waiting for approval by the NamStay team. Travellers can\u2019t see your place yet."
+if(J.e(v.h(0,e),"pending"))j="Waiting for approval by the NamCheckin team. Travellers can\u2019t see your place yet."
 else j=J.e(v.h(0,e),"hidden")?"Your place is hidden from travellers.":"Not finished: complete the steps in More \u2192 Edit place, then send for approval."
 l.push(A.cR(f,A.j(j,f,f,f,f,C.fn,f,f,f),C.a2,f,f,new A.cw(C.aT,f,f,k,f,f,C.aV),f,f,C.f7,C.aw,f,f,f))}if(o)k=J.e(v.h(0,e),"draft")||J.e(v.h(0,e),"hidden")
 else k=!1
 if(k)l.push(new K.Eo(u.h(0,d),new B.bDh(w,a6,a8),!1,f))
-if(x!=null&&J.e(x.h(0,"paused"),!0))l.push(A.aW(A.aK(!1,f,f,f,!0,f,f,f,!0,f,D.agj,f,f,f,f,f,new B.bDi(a6),!1,f,f,f,f,f,D.caI,f,D.c8z,f,f,f),f,C.b4,C.f7,f))
+if(x!=null&&J.e(x.h(0,"paused"),!0))l.push(A.aW(A.aK(!1,f,f,f,!0,f,f,f,!0,f,D.agj,f,f,f,f,f,new B.bDi(a6),!1,f,f,f,f,f,D.caH,f,D.c8w,f,f,f),f,C.b4,C.f7,f))
 k=y.f
 if(k.b(a5.h(0,a0))&&B.xF(a5.h(0,a1),"tile.grow")){j=A.j("Last 30 days: "+A.f(J.v(a5.h(0,a0),"views_30"))+" looked \xb7 "+A.f(J.v(a5.h(0,a0),"bookings_30"))+" booked",f,f,f,f,C.a3,f,f,f)
 i=J.v(a5.h(0,a0),"tips")
 l.push(A.aW(A.aK(!1,f,f,f,!0,f,f,f,!0,f,D.agc,f,f,f,f,f,new B.bDk(w,a6),!1,f,f,f,f,f,A.j(J.aF(A.aB(i==null?C.aL:i,!0,t).length===0?"":C.i.ga_(A.aB(J.v(a5.h(0,a0),"tips"),!0,t))),2,C.bk,f,f,f,f,f,f),f,j,f,C.bz,f),f,f,C.f7,f))}if(n&&k.b(a5.h(0,a2))&&J.e(J.v(a5.h(0,a2),"chosen"),!1)){t=L.hU.h(0,J.v(a5.h(0,a2),"suggested"))
-l.push(A.aW(A.aK(!1,f,f,f,!0,f,f,f,!0,f,D.agQ,f,f,f,f,f,f,!1,f,f,f,f,f,A.j("So you only see what fits your guesthouse. We suggest "+(t==null?"Small":t)+".",f,f,f,f,f,f,f,f),f,D.c7h,f,A.b1(D.c7k,new B.bDl(w,a6,a5,a8),A.cb(f,f,D.Z_,f,f,f,f)),f),f,C.aT,C.f7,f))}l.push(C.zf)
+l.push(A.aW(A.aK(!1,f,f,f,!0,f,f,f,!0,f,D.agQ,f,f,f,f,f,f,!1,f,f,f,f,f,A.j("So you only see what fits your guesthouse. We suggest "+(t==null?"Small":t)+".",f,f,f,f,f,f,f,f),f,D.c76,f,A.b1(D.c7c,new B.bDl(w,a6,a5,a8),A.cb(f,f,D.Z0,f,f,f,f)),f),f,C.aT,C.f7,f))}l.push(C.zf)
 t=r.length
 if(t!==0){t=A.b([new A.c7("Proofs of payment to check ("+t+")",f,f)],m)
 for(k=r.length,h=0;h<r.length;r.length===k||(0,A.G)(r),++h)t.push(new B.GD(r[h],a8,f))
 C.i.H(l,t)}if(s)l.push(new B.akQ(u,new B.bDm(w),f))
 C.i.H(l,B.coE(a6,a5,n,new B.bDv(w,a6),u))
 l.push(C.b_)
-t=A.b([D.c8Y],m)
+t=A.b([D.c8U],m)
 if(n&&a5.h(0,a2)!=null){s=L.yK.h(0,a5.h(0,a1))
 t.push(A.dj(A.bg(s==null?L.wT:s,f,f,16),A.j(A.f(L.hU.h(0,a5.h(0,a1)))+" package",f,f,f,f,f,f,f,f),new B.bDn(w,a6,a5,a8),f))}l.push(A.ao(t,C.B,C.cH,C.u,0,f))
 if(B.xF(a5.h(0,a1),"more.offers"))l.push(new B.a7G(u.h(0,d),f))
-l.push(new A.c7("Guest orders to prepare (shop, restaurant, breakfast)",A.b0(D.c3Z,f,f,new B.bDo(w,a6),f,f),f))
+l.push(new A.c7("Guest orders to prepare (shop, restaurant, breakfast)",A.b0(D.c3W,f,f,new B.bDo(w,a6),f,f),f))
 l.push(B.aQT(!0,u.h(0,d),!0))
-l.push(new A.c7("Complaints & requests to attend",A.b0(D.c7M,f,f,new B.bDp(w,a6),f,f),f))
+l.push(new A.c7("Complaints & requests to attend",A.b0(D.c7F,f,f,new B.bDp(w,a6),f,f),f))
 l.push(B.aQT(!1,u.h(0,d),!1))
 u=q.length
 if(u!==0){u=A.b([new A.c7("Arriving today ("+u+")",f,f)],m)
@@ -7238,13 +7238,13 @@ j=a5.h(0,"on_leave")
 k=A.b([new A.br("On shift "+k,C.U,C.ak,f),new A.br("On leave today "+A.f(j==null?0:j),C.ax,C.aT,f)],m)
 j=a5.h(0,a4)
 if(J.dz(j==null?0:j,0))k.push(new A.br("Leave to approve "+A.f(a5.h(0,a4)),C.a_,C.b4,f))
-s.push(A.bw(C.ab,k,C.ad,6,6))}k=p.length
+s.push(A.bx(C.ab,k,C.ad,6,6))}k=p.length
 if(k===0)s.push(D.bOy)
 for(h=0;h<k;++h){g=p[h]
 j=J.aJ(g)
 i=j.h(g,"name")
 i=A.f(i==null?"":i)
-s.push(A.aK(!1,C.a1,!0,f,!0,f,f,f,!0,f,D.aeU,f,f,f,f,f,f,!1,f,f,f,f,f,f,f,A.j(i+(j.h(g,"job")==null?"":" \xb7 "+A.f(j.h(g,"job"))),f,f,f,f,f,f,f,f),f,A.j("since "+A.ci(j.h(g,"since")),f,f,f,f,f,f,f,f),f))}if(n&&B.xF(a5.h(0,a1),a3))s.push(A.ca(D.ael,D.c58,new B.bDr(w,a6),f))
+s.push(A.aK(!1,C.a1,!0,f,!0,f,f,f,!0,f,D.aeU,f,f,f,f,f,f,!1,f,f,f,f,f,f,f,A.j(i+(j.h(g,"job")==null?"":" \xb7 "+A.f(j.h(g,"job"))),f,f,f,f,f,f,f,f),f,A.j("since "+A.ci(j.h(g,"since")),f,f,f,f,f,f,f,f),f))}if(n&&B.xF(a5.h(0,a1),a3))s.push(A.ca(D.ael,D.c51,new B.bDr(w,a6),f))
 C.i.H(l,A.b([new A.c7(u,t,f),A.aW(new A.J(C.aw,A.P(s,C.aa,C.t,C.u,0,C.y),f),f,f,f,f)],m))}return A.mV(A.bb(l,f,C.aK,f,C.R,!1),new B.bDj(a8))},
 $S:964}
 B.bDv.prototype={
@@ -7474,12 +7474,12 @@ B.bIL.prototype={
 $1(d){return d.c},
 $S:389}
 B.bIT.prototype={
-$1(d){return A.bRJ(d,new A0.aac(A.aC(this.a,null,y.l).w.a.a<500?140:190,8,8,1,104),C.eg,!0)},
+$1(d){return A.bRJ(d,new A1.aac(A.aC(this.a,null,y.l).w.a.a<500?140:190,8,8,1,104),C.eg,!0)},
 $S:968}
 B.bIM.prototype={
 $3(d,e,f){var x=null,w=y.p,v=A.b([],w)
 if(e)C.i.H(v,A.b([C.S,this.a.$1(this.b)],w))
-w=A.bg(e?C.Fs:C.pg,x,x,x)
+w=A.bg(e?C.Ft:C.pg,x,x,x)
 v.push(A.dj(w,A.j(e?"Hide the numbers that are 0":"Show all numbers ("+this.b.length+" more)",x,x,x,x,x,x,x,x),new B.bIl(e),x))
 return A.P(v,C.aa,C.t,C.u,0,C.y)},
 $S:969}
@@ -7695,7 +7695,7 @@ $3(d,e,f){var x,w,v,u,t,s,r,q=e.a,p=J.cy(q),o=p.dj(q,new B.aRR()),n=o.$ti.i("fb<
 p=p.gv(q)
 o=m.length
 x=e.b
-if(o===0)return D.aaY
+if(o===0)return D.aaW
 n=Date.now()
 w=A.aQ("yyyy-MM-dd").N(new A.am(n,0,!1))
 n=A.E(y.N,y.b8)
@@ -7728,12 +7728,12 @@ i=q.d
 k=k.length
 x=y.p
 k=A.b([D.aef,C.ew,A.aR(A.j(k===1?"1 room":""+k+" rooms",p,p,p,p,D.cgx,p,p,p),1)],x)
-if(e!=null)k.push(A.b0(D.c2_,p,p,new B.aRP(),p,p))
+if(e!=null)k.push(A.b0(D.c1W,p,p,new B.aRP(),p,p))
 k=A.b([A.ao(k,C.B,C.t,C.u,0,p)],x)
 w=q.e
 if(w>0){v=w===1?"it":"them"
 k.push(new A.J(C.lW,A.j("+ "+w+" switched off (guests cannot book "+v+")",p,p,p,p,C.at,p,p,p),p))}k.push(C.ai)
-k.push(D.c0L)
+k.push(D.c0H)
 k.push(C.aB)
 w=q.f
 v=A.b([g.$4(o,"Available",C.U,w.$1(o)),g.$4("booked","Booked",C.ax,w.$1("booked")),g.$4(n,"Guest inside",C.W,w.$1(n))],x)
@@ -7741,7 +7741,7 @@ if(w.$1(m)>0)v.push(g.$4(m,"Should have left",C.a_,w.$1(m)))
 u=q.r
 if(u>0)v.push(g.$4("cleaning","To clean",C.a_,u))
 if(w.$1(l)>0)v.push(g.$4(l,"Being fixed",C.oi,w.$1(l)))
-k.push(A.bw(C.ab,v,C.ad,6,6))
+k.push(A.bx(C.ab,v,C.ad,6,6))
 k=A.b([A.aW(new A.J(C.ca,A.P(k,C.X,C.t,C.u,0,C.y),p),p,p,p,p),C.ar],x)
 if(h.length===0)k.push(D.bP_)
 w=A.aC(d,p,y.l).w.a.a<500?200:230
@@ -7749,7 +7749,7 @@ x=A.b([],x)
 for(v=h.length,u=q.a,t=0;t<h.length;h.length===v||(0,A.G)(h),++t){s=h[t]
 r=j.h(0,s.h(0,"id"))
 r.toString
-x.push(u.aRh(d,s,r,i))}k.push(A0.F8(1.15,x,10,10,w,C.eg,!0))
+x.push(u.aRh(d,s,r,i))}k.push(A1.F8(1.15,x,10,10,w,C.eg,!0))
 return A.mV(A.bb(k,p,C.aK,p,C.R,!1),new B.aRQ(i))},
 $S:975}
 B.aRO.prototype={
@@ -7806,11 +7806,11 @@ $S:0}
 B.aRB.prototype={
 $1(d){var x=null,w=this.a,v=y.p,u=A.b([A.j(w.h(0,"name"),x,x,x,x,C.bO,x,x,x),A.j(A.aE(w.h(0,"price_nad"))+" per night",x,x,x,x,C.a9,x,x,x),C.dZ],v),t=this.b,s=t==null
 if(!s)u.push(A.cV(D.agx,A.j("Open booking: "+A.f(t.h(0,"guest_name")),x,x,x,x,x,x,x,x),new B.aRu(d),x))
-if(s&&!J.e(w.h(0,"fixing"),!0))C.i.H(u,A.b([A.cV(C.pB,D.ZF,new B.aRv(d),A.cb(C.W,x,x,x,x,x,x)),C.S,A.cV(C.iS,D.ZY,new B.aRw(d),A.cb(C.ax,x,x,x,x,x,x)),C.S],v))
-if(J.e(w.h(0,"fixing"),!0))u.push(A.cV(Y.mb,D.cax,new B.aRx(d),A.cb(C.U,x,x,x,x,x,x)))
-else u.push(A.ca(Y.mb,D.c8Q,new B.aRy(d),x))
+if(s&&!J.e(w.h(0,"fixing"),!0))C.i.H(u,A.b([A.cV(C.pB,D.ZG,new B.aRv(d),A.cb(C.W,x,x,x,x,x,x)),C.S,A.cV(C.iS,D.ZZ,new B.aRw(d),A.cb(C.ax,x,x,x,x,x,x)),C.S],v))
+if(J.e(w.h(0,"fixing"),!0))u.push(A.cV(Y.mb,D.cav,new B.aRx(d),A.cb(C.U,x,x,x,x,x,x)))
+else u.push(A.ca(Y.mb,D.c8N,new B.aRy(d),x))
 u.push(C.ai)
-if(J.e(w.h(0,"housekeeping"),"cleaning"))u.push(new A.J(C.b2,A.ca(D.FZ,D.c3R,new B.aRz(d),x),x))
+if(J.e(w.h(0,"housekeeping"),"cleaning"))u.push(new A.J(C.b2,A.ca(D.G_,D.c3N,new B.aRz(d),x),x))
 w=this.c
 v=A.bg(w?C.kj:C.fa,x,x,x)
 u.push(A.ca(v,A.j(w?"Room is clean now":"Mark: needs cleaning",x,x,x,x,x,x,x,x),new B.aRA(d,w),x))
@@ -7892,7 +7892,7 @@ l=e.e.h(0,g)==null?"-":A.as(e.e.h(0,g))
 l=A.b([A.j(o+": "+n+" stay(s), "+m+" night(s), last "+l,j,j,j,j,C.a3,j,j,j)],p)
 o=e.e.h(0,h)
 if(J.dz(o==null?0:o,0))l.push(A.j("Still owes you "+A.aE(e.e.h(0,h)),j,j,j,j,C.dq,j,j,j))
-if(J.e(e.e.h(0,i),!0))l.push(D.c2o)
+if(J.e(e.e.h(0,i),!0))l.push(D.c3k)
 if(e.e.h(0,"note")!=null)l.push(A.j("Note: "+A.f(e.e.h(0,"note")),j,j,j,j,j,j,j,j))
 if(x){x=e.f
 l.push(A.auY(C.a1,new B.bPI(e,a1),A.j("Give "+C.n.u(w)+"% discount",j,j,j,j,j,j,j,j),x))}v.push(A.cR(j,A.P(l,C.X,C.t,C.u,0,C.y),C.a2,j,j,new A.cw(r,j,j,q,j,j,C.aV),j,j,C.dQ,C.e9,j,j,j))}v.push(C.ai)
@@ -7903,7 +7903,7 @@ if(e.d.k(0,d))t="Arriving today"
 else{t=e.d
 t="Arriving "+A.as(A.aQ(f).N(t))}v.push(A.ca(C.iS,A.j(t,j,j,j,j,j,j,j,j),new B.bPJ(e,a0,d,a1),x))
 x=e.b
-v.push(A.ao(A.b([D.c27,C.eX,K.aDP(L.Gg,x>1?new B.bPK(e,a1):j),new A.J(C.ea,A.j(""+x,j,j,j,j,C.bO,j,j,j),j),K.aDP(C.fI,new B.bPL(e,a1))],p),C.B,C.t,C.u,0,j))
+v.push(A.ao(A.b([D.c23,C.eX,K.aDP(L.Gh,x>1?new B.bPK(e,a1):j),new A.J(C.ea,A.j(""+x,j,j,j,j,C.bO,j,j,j),j),K.aDP(C.fI,new B.bPL(e,a1))],p),C.B,C.t,C.u,0,j))
 x=e.d.df(A.ed(e.b,0,0,0).a)
 v.push(A.j("Staying until "+A.as(A.aQ(f).N(x))+" \xb7 total "+A.aE(u),j,j,j,j,C.a3,j,j,j))
 v.push(C.ai)
@@ -7913,9 +7913,9 @@ v.push(A.ap(j,C.N,!1,j,!0,C.D,j,A.ar(),x,j,j,j,j,j,2,A.aq(j,j,j,j,j,j,j,j,!0,j,j
 v.push(new A.J(C.dh,new A.ej(new B.bPN(x,u),j),j))
 v.push(C.ai)
 t=y.N
-v.push(A.q1(!1,new B.bPO(e,a1),H.MS,A.dt([e.c],t),!1,t))
+v.push(A.q1(!1,new B.bPO(e,a1),H.MT,A.dt([e.c],t),!1,t))
 if(e.c!=="cash"){t=A.z("Reference (optional)")
-v.push(A.ap(j,C.N,!1,j,!0,C.D,j,A.ar(),k.r,j,j,j,j,j,2,A.aq(j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,A.z("e.g. bank or slip number"),j,j,j,j,j,j,j,j,t,!0,!0,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j),C.A,!0,j,!0,j,!1,j,C.P,j,j,j,j,j,j,j,80,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,C.J,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.I,j,C.O,j,j,j,j))}if(e.d.k(0,d))v.push(A.fP(C.a1,j,new B.bPP(e,a1),j,j,D.ca9,e.a))
+v.push(A.ap(j,C.N,!1,j,!0,C.D,j,A.ar(),k.r,j,j,j,j,j,2,A.aq(j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,A.z("e.g. bank or slip number"),j,j,j,j,j,j,j,j,t,!0,!0,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j),C.A,!0,j,!0,j,!1,j,C.P,j,j,j,j,j,j,j,80,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,C.J,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.I,j,C.O,j,j,j,j))}if(e.d.k(0,d))v.push(A.fP(C.a1,j,new B.bPP(e,a1),j,j,D.ca4,e.a))
 v.push(C.S)
 v.push(A.b1(A.j(e.a?"Save: guest is inside":"Save booking",j,j,j,j,j,j,j,j),new B.bPQ(a0,x),j))
 return new A.J(new A.ab(20,20,20,s.f.d+20),A.du(A.P(v,C.aa,C.t,C.a4,0,C.y),j,C.A,j,j,j,C.R),j)},
@@ -8049,7 +8049,7 @@ return I.bXp(x,this.b,!1,null)},
 $S:1}
 B.bKp.prototype={
 $1(d){var x=null,w=A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("e.g. Broken window"),x,x,x,x,x,x,x,x,x,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.bKn(d),x,x),A.b1(D.cai,new B.bKo(d),A.cb(x,x,C.dp,x,x,x,x))],y.p),x,w,x,D.c93)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.bKn(d),x,x),A.b1(D.cae,new B.bKo(d),A.cb(x,x,C.dp,x,x,x,x))],y.p),x,w,x,D.c9_)},
 $S:7}
 B.bKn.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -8095,7 +8095,7 @@ t===$&&A.a()
 t=t.gcg().e.a
 t=t==null?s:t.r
 t=t==null?s:t.a
-r.push(new A.c2(s,s,s,s,A.aK(!1,s,s,s,!0,s,s,s,!0,s,o,s,s,s,s,s,s,!1,s,s,s,s,s,A.j(u+(w.a===t?" \xb7 "+A.z("working now"):""),s,s,s,s,s,s,s,s),s,v,s,A.cE(s,s,s,G.Gc,s,s,new B.by7(d,w),s,s,s,A.z("Remove from this device"),s),s),s))}q=$.Bu
+r.push(new A.c2(s,s,s,s,A.aK(!1,s,s,s,!0,s,s,s,!0,s,o,s,s,s,s,s,s,!1,s,s,s,s,s,A.j(u+(w.a===t?" \xb7 "+A.z("working now"):""),s,s,s,s,s,s,s,s),s,v,s,A.cE(s,s,s,G.Gd,s,s,new B.by7(d,w),s,s,s,A.z("Remove from this device"),s),s),s))}q=$.Bu
 p=q?"Safer: each person types their own PIN.":"One tap on the name switches. Use only where you trust everyone who can touch this device."
 r.push(A.aW(A.fP(s,s,new B.by8(),s,new A.p(p,s,s,s,s,s),new A.p("Ask for the PIN when switching",C.aH,s,s,s,s),q),s,s,s,s))
 r.push(C.S)
@@ -8201,7 +8201,7 @@ v=A.O(new A.ai(n,new B.b6n(),o),x)
 u=new B.b6w(e.b,d,f)
 o=y.p
 x=A.b([new A.c7("To clean ("+w.length+")",p,p)],o)
-if(w.length===0)x.push(D.bP1)
+if(w.length===0)x.push(D.bP3)
 for(t=w.length,s=0;s<w.length;w.length===t||(0,A.G)(w),++s)x.push(u.$2(w[s],!1))
 t=v.length
 if(t!==0){t=A.b([new A.c7("Being cleaned now ("+t+")",p,p)],o)
@@ -8209,7 +8209,7 @@ for(r=v.length,s=0;s<v.length;v.length===r||(0,A.G)(v),++s)t.push(u.$2(v[s],!0))
 C.i.H(x,t)}x.push(D.bXR)
 o=A.b([],o)
 for(t=C.i.gO(n),r=new A.hF(t,new B.b6o());r.p();){q=t.gF()
-o.push(A.oR(D.aff,A.j(q.h(0,"name"),p,p,p,p,p,p,p,p),new B.b6p(d,q,f),p))}x.push(A.bw(C.ab,o,C.ad,6,6))
+o.push(A.oR(D.aff,A.j(q.h(0,"name"),p,p,p,p,p,p,p,p),new B.b6p(d,q,f),p))}x.push(A.bx(C.ab,o,C.ad,6,6))
 return A.P(x,C.aa,C.t,C.u,0,C.y)},
 $S:980}
 B.b6l.prototype={
@@ -8228,9 +8228,9 @@ if(w.a.n(0,d.h(0,"id")))q.push("Guest inside: knock first")
 else q.push("Room is empty")
 q=A.j(C.i.aK(q," \xb7 "),v,v,v,v,v,v,v,v)
 x=A.b([],y.p)
-if(!e)x.push(A.fc(M.ZN,new B.b6s(w.b,d,w.c),A.f3(v,v,v,v,v,v,v,v,v,v,v,D.YY,v,v,v,v,v,v,v,v)))
-x.push(A.b1(A5.no,new B.b6t(w.b,d,w.c),A.cb(C.U,v,D.YY,v,v,v,v)))
-return A.aW(A.aK(!1,v,v,v,!0,v,v,v,!0,v,s,v,v,v,v,v,v,!1,v,v,v,v,v,q,v,r,v,A.bw(C.ab,x,C.ad,0,6),v),v,t,v,v)},
+if(!e)x.push(A.fc(M.ZO,new B.b6s(w.b,d,w.c),A.f3(v,v,v,v,v,v,v,v,v,v,v,D.YZ,v,v,v,v,v,v,v,v)))
+x.push(A.b1(A5.no,new B.b6t(w.b,d,w.c),A.cb(C.U,v,D.YZ,v,v,v,v)))
+return A.aW(A.aK(!1,v,v,v,!0,v,v,v,!0,v,s,v,v,v,v,v,v,!1,v,v,v,v,v,q,v,r,v,A.bx(C.ab,x,C.ad,0,6),v),v,t,v,v)},
 $S:981}
 B.b6s.prototype={
 $0(){var x=0,w=A.o(y.H),v=this
@@ -8313,7 +8313,7 @@ t=A.O(new A.ai(x,new B.bcX(l),m),w)
 s=new B.bd1(d,f)
 m=y.p
 w=A.b([new A.c7("At the gate now ("+v.length+")",n,n)],m)
-if(v.length===0)w.push(D.bOG)
+if(v.length===0)w.push(D.bOH)
 for(r=v.length,q=0;q<v.length;v.length===r||(0,A.G)(v),++q)w.push(s.$2(v[q],C.b4))
 r=u.length
 if(r!==0){r=A.b([new A.c7("On the way ("+r+")",n,n)],m)
@@ -8354,7 +8354,7 @@ if(d.h(0,w)==null&&d.h(0,"near_at")!=null)t.push("close by since "+A.ci(d.h(0,"n
 u=A.b([u,A.j(C.i.aK(t," \xb7 "),x,x,x,x,x,x,x,x)],y.p)
 if(d.h(0,v)!=null)u.push(A.j("Arrangement: "+A.f(d.h(0,v)),x,x,x,x,C.aH,x,x,x))
 u.push(C.aB)
-u.push(A.cV(D.aeH,D.c5W,new B.bcZ(this.a,d,this.b),A.cb(C.U,x,x,x,x,x,x)))
+u.push(A.cV(D.aeH,D.c5K,new B.bcZ(this.a,d,this.b),A.cb(C.U,x,x,x,x,x,x)))
 return A.aW(new A.J(C.aw,A.P(u,C.aa,C.t,C.u,0,C.y),x),x,e,x,x)},
 $S:982}
 B.bcZ.prototype={
@@ -8388,19 +8388,19 @@ case 1:return A.m(v,w)}})
 return A.n($async$$1,w)},
 $S:983}
 B.bPt.prototype={
-$1(d){var x,w,v,u=null,t="amount_nad",s="#,##0.00",r=E.bA("NamStay",E.dx(u,E.Gj("#0E6A6C"),u,u,u,u,u,u,u,F.b5,u,u,22,u,F.bb,u,!0,u,u,u,u),u,u),q=E.bA("Windhoek, Namibia",u,u,u),p=E.bA("INVOICE / RECEIPT",E.dx(u,u,u,u,u,u,u,u,u,F.b5,u,u,16,u,F.bb,u,!0,u,u,u,u),u,u),o=this.a,n=E.bA("Invoice no. "+A.f(o.h(0,"invoice_no")),u,u,u),m=E.bA("Date "+E.mf(o.h(0,"decided_at")),u,u,u),l=this.c
-l=l==null?"":"  \xb7  "+l
-l=E.bA("Bill to: "+this.b+l,u,u,u)
-x=E.mf(o.h(0,"covers_from"))
-w=E.mf(o.h(0,"covers_to"))
-v=o.h(0,t)
+$1(d){var x,w,v,u=null,t="amount_nad",s="#,##0.00",r=E.bw("NamCheckin",E.dx(u,E.Gj("#0E6A6C"),u,u,u,u,u,u,u,F.b5,u,u,22,u,F.bb,u,!0,u,u,u,u),u,u),q=E.bw("(formerly NamStay)",A0.AP,u,u),p=E.bw("Windhoek, Namibia",u,u,u),o=E.bw("INVOICE / RECEIPT",E.dx(u,u,u,u,u,u,u,u,u,F.b5,u,u,16,u,F.bb,u,!0,u,u,u,u),u,u),n=this.a,m=E.bw("Invoice no. "+A.f(n.h(0,"invoice_no")),u,u,u),l=E.bw("Date "+E.mf(n.h(0,"decided_at")),u,u,u),k=this.c
+k=k==null?"":"  \xb7  "+k
+k=E.bw("Bill to: "+this.b+k,u,u,u)
+x=E.mf(n.h(0,"covers_from"))
+w=E.mf(n.h(0,"covers_to"))
+v=n.h(0,t)
 v=A.ac(v==null?0:v)
-v=A.b([["NamStay monthly subscription \xb7 "+x+" to "+w,"N$ "+A.aO(s).N(v)]],y.Y)
+v=A.b([["NamCheckin monthly subscription \xb7 "+x+" to "+w,"N$ "+A.aO(s).N(v)]],y.Y)
 w=E.dx(u,u,u,u,u,u,u,u,u,F.b5,u,u,u,u,F.bb,u,!0,u,u,u,u)
-w=E.tt(F.a_c,A.I([1,F.eC],y.S,y.U),u,v,1,w,["Description","Amount"])
-o=o.h(0,t)
-o=A.ac(o==null?0:o)
-return V.yK(A.b([r,q,new E.dR(u,24,u),p,new E.dR(u,8,u),n,m,new E.dR(u,12,u),l,new E.dR(u,18,u),w,new E.dR(u,12,u),new E.uk(F.eC,u,u,E.bA("Paid "+("N$ "+A.aO(s).N(o)),E.dx(u,u,u,u,u,u,u,u,u,F.b5,u,u,13,u,F.bb,u,!0,u,u,u,u),u,u)),V.bT9(),E.bA("Thank you for using NamStay.",D.cf6,u,u)],y.n),F.hJ)},
+w=E.tt(F.a_d,A.I([1,F.eC],y.S,y.U),u,v,1,w,["Description","Amount"])
+n=n.h(0,t)
+n=A.ac(n==null?0:n)
+return V.yK(A.b([r,q,p,new E.dR(u,24,u),o,new E.dR(u,8,u),m,l,new E.dR(u,12,u),k,new E.dR(u,18,u),w,new E.dR(u,12,u),new E.uk(F.eC,u,u,E.bw("Paid "+("N$ "+A.aO(s).N(n)),E.dx(u,u,u,u,u,u,u,u,u,F.b5,u,u,13,u,F.bb,u,!0,u,u,u,u),u,u)),V.bT9(),E.bw("Thank you for using NamCheckin.",D.cf6,u,u)],y.n),F.hJ)},
 $S:z+38}
 B.bO_.prototype={
 $1(d){return d==null?"":A.aQ("d MMM HH:mm").N(A.bM(J.aF(d)).eU())},
@@ -8415,7 +8415,7 @@ B.bNZ.prototype={
 $1(d){return A.f(d.a)+": "+A.f(d.b)},
 $S:138}
 B.bNX.prototype={
-$1(a5){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="d MMM yyyy",d="#,##0.00",a0=E.bA(g.a+" \xb7 Guest register",E.dx(f,f,f,f,f,f,f,f,f,F.b5,f,f,18,f,F.bb,f,!0,f,f,f,f),f,f),a1=g.d,a2=J.aJ(a1),a3=E.bA(A.aQ(e).N(g.b)+" to "+A.aQ(e).N(g.c)+" \xb7 "+a2.gv(a1)+" stays",f,f,f),a4=A.b([],y.Y)
+$1(a5){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="d MMM yyyy",d="#,##0.00",a0=E.bw(g.a+" \xb7 Guest register",E.dx(f,f,f,f,f,f,f,f,f,F.b5,f,f,18,f,F.bb,f,!0,f,f,f,f),f,f),a1=g.d,a2=J.aJ(a1),a3=E.bw(A.aQ(e).N(g.b)+" to "+A.aQ(e).N(g.c)+" \xb7 "+a2.gv(a1)+" stays",f,f,f),a4=A.b([],y.Y)
 for(a1=a2.gO(a1),a2=g.f,x=g.e;a1.p();){w=a1.gF()
 v=A.f(w.h(0,"guest_name"))
 u=w.h(0,"country")==null?"":"\n"+A.f(w.h(0,"country"))
@@ -8443,7 +8443,7 @@ i=A.aO(d).N(i)
 h=w.h(0,"total_nad")
 h=A.ac(h==null?0:h)
 a4.push([v+u+t,s,r,q+" \u2192 "+p+"\n"+o+" night(s) \xb7 "+n,m+"\n"+l,k+"\n"+j,"N$ "+i+" of "+("N$ "+A.aO(d).N(h)),a2.$1(w.h(0,"checkin_form"))])}a1=E.dx(f,f,f,f,f,f,f,f,f,F.b5,f,f,9,f,F.bb,f,!0,f,f,f,f)
-return A.b([a0,a3,new E.dR(f,10,f),E.tt(W.BN(Z.hZ),f,H.i6,a4,1,a1,["Guest","Phone","Room","Dates","Booked in","Booked out","Paid","Check-in form"]),new E.dR(f,14,f),E.bA("Made with NamStay on "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1)),H.i6,f,f)],y.n)},
+return A.b([a0,a3,new E.dR(f,10,f),E.tt(W.BN(Z.hZ),f,H.i6,a4,1,a1,["Guest","Phone","Room","Dates","Booked in","Booked out","Paid","Check-in form"]),new E.dR(f,14,f),E.bw("Made with NamCheckin on "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1)),H.i6,f,f)],y.n)},
 $S:z+7}
 B.bMj.prototype={
 $2(d,e){return d+A.ac(e)},
@@ -8455,7 +8455,7 @@ B.bMl.prototype={
 $2(d,e){return d+A.ac(e.h(0,"amount"))},
 $S:78}
 B.bMm.prototype={
-$1(a8){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f="#,##0.00",e="d MMM yyyy HH:mm",d="method",a0="amount",a1=E.bA(h.a,E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,16,g,F.bb,g,!0,g,g,g,g),g,g),a2=E.bA("MONEY IN AND OUT \xb7 "+h.b+" \xb7 "+h.c,E.dx(g,E.Gj("#0E6A6C"),g,g,g,g,g,g,g,F.b5,g,g,12,g,F.bb,g,!0,g,g,g,g),g,g),a3=E.bA("Printed "+I.c3N(new A.am(Date.now(),0,!1).mk()),D.AN,g,g),a4=h.d,a5=A.aO(f).N(a4),a6=h.e,a7=a6.h(0,"cash")
+$1(a8){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f="#,##0.00",e="d MMM yyyy HH:mm",d="method",a0="amount",a1=E.bw(h.a,E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,16,g,F.bb,g,!0,g,g,g,g),g,g),a2=E.bw("MONEY IN AND OUT \xb7 "+h.b+" \xb7 "+h.c,E.dx(g,E.Gj("#0E6A6C"),g,g,g,g,g,g,g,F.b5,g,g,12,g,F.bb,g,!0,g,g,g,g),g,g),a3=E.bw("Printed "+I.c3N(new A.am(Date.now(),0,!1).mk()),D.AN,g,g),a4=h.d,a5=A.aO(f).N(a4),a6=h.e,a7=a6.h(0,"cash")
 if(a7==null)a7=0
 a7=A.aO(f).N(a7)
 x=a6.h(0,"eft")
@@ -8463,10 +8463,10 @@ if(x==null)x=0
 x=A.aO(f).N(x)
 a6=a6.h(0,"ewallet")
 if(a6==null)a6=0
-a6=E.bA("Money in "+("N$ "+a5)+"  (cash "+("N$ "+a7)+" \xb7 EFT "+("N$ "+x)+" \xb7 e-wallet "+("N$ "+A.aO(f).N(a6))+")",g,g,g)
+a6=E.bw("Money in "+("N$ "+a5)+"  (cash "+("N$ "+a7)+" \xb7 EFT "+("N$ "+x)+" \xb7 e-wallet "+("N$ "+A.aO(f).N(a6))+")",g,g,g)
 x=h.f
-x=E.bA("Money out "+("N$ "+A.aO(f).N(x))+"  \xb7  Profit "+("N$ "+A.aO(f).N(a4-x)),E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
-a4=E.bA("Money in",E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
+x=E.bw("Money out "+("N$ "+A.aO(f).N(x))+"  \xb7  Profit "+("N$ "+A.aO(f).N(a4-x)),E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
+a4=E.bw("Money in",E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
 a7=y.Y
 a5=A.b([],a7)
 for(w=h.r,v=w.length,u=0;u<w.length;w.length===v||(0,A.G)(w),++u){t=w[u]
@@ -8492,7 +8492,7 @@ v=y.S
 s=y.U
 r=A.I([7,F.eC],v,s)
 w=E.tt(W.BN(Z.hZ),r,D.AN,a5,1,w,["Date and time","Guest","Room","Ref","For","How","Received by","Amount"])
-a5=E.bA("Money out",E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
+a5=E.bw("Money out",E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,g,g,F.bb,g,!0,g,g,g,g),g,g)
 a7=A.b([],a7)
 for(r=h.w,q=r.length,u=0;u<r.length;r.length===q||(0,A.G)(r),++u){j=r[u]
 p=j.h(0,"day")
@@ -8516,7 +8516,7 @@ m=i.h(0,a0)
 m=A.ac(m==null?0:m)
 a7.push([p,"Repair: "+o,"",n,"N$ "+A.aO(f).N(m)])}r=E.dx(g,g,g,g,g,g,g,g,g,F.b5,g,g,8.5,g,F.bb,g,!0,g,g,g,g)
 s=A.I([4,F.eC],v,s)
-return A.b([a1,a2,a3,new E.dR(g,8,g),a6,x,new E.dR(g,10,g),a4,w,new E.dR(g,10,g),a5,E.tt(W.BN(Z.hZ),s,D.AN,a7,1,r,["Date","What","How","Supplier / note","Amount"]),new E.dR(g,8,g),E.bA("Made with NamStay",H.tu,g,g)],y.n)},
+return A.b([a1,a2,a3,new E.dR(g,8,g),a6,x,new E.dR(g,10,g),a4,w,new E.dR(g,10,g),a5,E.tt(W.BN(Z.hZ),s,D.AN,a7,1,r,["Date","What","How","Supplier / note","Amount"]),new E.dR(g,8,g),E.bw("Made with NamCheckin",H.tu,g,g)],y.n)},
 $S:z+7}
 B.bMi.prototype={
 $1(d){return d!=null},
@@ -8547,7 +8547,7 @@ r=A.as(v.h(0,"check_in"))
 q=A.as(v.h(0,"check_out"))
 p=v.h(0,n)==null?"":" \xb7 "+A.f(v.h(0,n))
 p=A.j(t+" (normal "+("N$ "+s)+") \xb7 "+r+" \u2192 "+q+p,o,o,o,o,C.a9,o,o,o)
-q=A.b([A.b1(O.np,new B.aM4(d,v,f),A.cb(C.U,o,C.jm,o,o,o,o)),A.fc(A2.nn,new B.aM5(d,v,f),A.f3(o,o,o,o,o,o,o,o,o,C.a_,o,C.dp,o,o,o,o,o,o,o,o))],x)
+q=A.b([A.b1(O.np,new B.aM4(d,v,f),A.cb(C.U,o,C.jm,o,o,o,o)),A.fc(A3.nn,new B.aM5(d,v,f),A.f3(o,o,o,o,o,o,o,o,o,C.a_,o,C.dp,o,o,o,o,o,o,o,o))],x)
 if(v.h(0,"guest_phone")!=null)q.push(A.ca(A_.fH,C.e0,new B.aM6(v),A.f3(o,o,o,o,o,o,o,o,o,o,o,C.d4,o,o,o,o,o,o,o,o)))
 w.push(new A.c2(o,o,o,C.b2,new A.J(C.aw,A.P(A.b([u,p,C.S,new A.hf(C.ab,8,8,C.ad,q,o)],x),C.X,C.t,C.u,0,C.y),o),o))}return A.P(w,C.aa,C.t,C.u,0,C.y)},
 $S:214}
@@ -8583,7 +8583,7 @@ $1(d){return new A.di(new B.bKl(this.a,this.b),null)},
 $S:12}
 B.bKl.prototype={
 $2(d,e){var x=null,w=this.a
-return A.eG(!0,A.du(A.P(A.b([D.c4r,D.c6P,C.ai,new K.PC(w.a,this.b,new B.bKj(w,e),x),C.S,A.b1(D.c52,new B.bKk(w,d),x)],y.p),C.aa,C.t,C.u,0,C.y),x,C.A,C.aK,x,x,C.R),!0,!1,C.a1,!0,!0)},
+return A.eG(!0,A.du(A.P(A.b([D.c4m,D.c6T,C.ai,new K.PC(w.a,this.b,new B.bKj(w,e),x),C.S,A.b1(D.c4W,new B.bKk(w,d),x)],y.p),C.aa,C.t,C.u,0,C.y),x,C.A,C.aK,x,x,C.R),!0,!1,C.a1,!0,!0)},
 $S:984}
 B.bKj.prototype={
 $1(d){return this.b.$1(new B.bKi(this.a,d))},
@@ -8622,7 +8622,7 @@ $1(d){var x,w=null,v=this.a.c,u=A.aE(v.h(0,"amount_nad"))
 v=J.e(v.h(0,"method"),"eft")?"bank account":"e-wallet"
 x=y.p
 v=A.P(A.b([A.j("Did "+u+" arrive in your "+v+"? Change the amount if a different amount arrived.",w,w,w,w,w,w,w,w),C.S,A.ap(w,C.N,!1,w,!0,C.D,w,A.ar(),this.b,w,w,w,w,w,2,A.aq(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,A.z("Amount that arrived"),!0,!0,!1,w,w,w,w,w,"N$ ",w,w,w,w,w,w,w,w),C.A,!0,w,!0,w,!1,w,C.P,w,w,w,w,w,C.b7,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.J,w,w,w,w,w,w,w,w,w,w,w,C.bO,!0,C.I,w,C.O,w,w,w,w)],x),C.X,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,w,w,new B.brE(d),w,w),A.b1(O.np,new B.brF(d),A.cb(C.U,w,w,w,w,w,w))],x),w,v,w,D.c4q)},
+return A.cg(A.b([A.b0(C.aX,w,w,new B.brE(d),w,w),A.b1(O.np,new B.brF(d),A.cb(C.U,w,w,w,w,w,w))],x),w,v,w,D.c4l)},
 $S:7}
 B.brE.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -8641,7 +8641,7 @@ $S:12}
 B.brM.prototype={
 $2(d,e){var x,w,v,u=null,t=y.p,s=A.b([],t)
 for(x=this.a,w=0;w<4;++w){v=D.aOG[w]
-s.push(A.oR(u,A.j(v,u,u,u,u,u,u,u,u),new B.brJ(e,x,v),u))}s=A.P(A.b([D.c4d,C.aB,A.bw(C.ab,s,C.ad,6,6),C.S,A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),x,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,200,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u)],t),C.aa,C.t,C.a4,0,C.y)
+s.push(A.oR(u,A.j(v,u,u,u,u,u,u,u,u),new B.brJ(e,x,v),u))}s=A.P(A.b([D.c48,C.aB,A.bx(C.ab,s,C.ad,6,6),C.S,A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),x,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,200,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u)],t),C.aa,C.t,C.a4,0,C.y)
 return A.cg(A.b([A.b0(C.aX,u,u,new B.brK(d),u,u),A.b1(D.Ao,new B.brL(d),A.cb(C.a_,u,u,u,u,u,u))],t),u,s,u,D.Ao)},
 $S:26}
 B.brJ.prototype={
@@ -8706,14 +8706,14 @@ return new A.di(new B.bhJ(x.a,x.b,x.c,x.d,x.e,x.f,x.r),null)},
 $S:12}
 B.bhJ.prototype={
 $2(d,e){var x,w=this,v=null,u=w.c,t=u==null,s=A.j(A.z(t?"Add item":"Edit item"),v,v,v,v,v,v,v,v),r=A.z("Name"),q=w.a,p=y.p
-r=A.b([A.ap(v,C.N,t,v,!0,C.D,v,A.ar(),w.d,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("e.g. Coke 500ml"),v,v,v,v,v,v,v,v,r,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v),C.ai,A.ap(v,C.N,!1,v,!0,C.D,v,A.ar(),w.e,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("Selling price"),!0,!0,!1,v,v,v,v,v,"N$ ",v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,C.b7,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v),C.aB,A.fP(C.a1,v,new B.bhC(q,e),v,D.c44,D.c1l,q.a)],p)
+r=A.b([A.ap(v,C.N,t,v,!0,C.D,v,A.ar(),w.d,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("e.g. Coke 500ml"),v,v,v,v,v,v,v,v,r,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v),C.ai,A.ap(v,C.N,!1,v,!0,C.D,v,A.ar(),w.e,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("Selling price"),!0,!0,!1,v,v,v,v,v,"N$ ",v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,C.b7,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v),C.aB,A.fP(C.a1,v,new B.bhC(q,e),v,D.c4_,D.c1k,q.a)],p)
 if(q.a){x=A.b([],p)
 if(t)x.push(A.ap(v,C.N,!1,v,!0,C.D,v,A.ar(),w.f,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("How many do you have now?"),!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,C.b7,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v))
 x.push(A.ap(v,C.N,!1,v,!0,C.D,v,A.ar(),w.r,v,v,v,v,v,2,A.aq(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.z("Warn me when only this many are left"),!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.A,!0,v,!0,v,!1,v,C.P,v,v,v,v,v,C.b7,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.J,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.I,v,C.O,v,v,v,v))
-C.i.H(r,x)}r.push(A.fP(C.a1,v,new B.bhD(q,e),v,v,D.c0M,q.b))
+C.i.H(r,x)}r.push(A.fP(C.a1,v,new B.bhD(q,e),v,v,D.c0I,q.b))
 r=A.du(A.P(r,C.B,C.t,C.a4,0,C.y),v,C.A,v,v,v,C.R)
 p=A.b([],p)
-if(!t)p.push(A.b0(D.c8s,v,v,new B.bhE(w.b,d,u),v,A.la(v,v,v,v,v,v,v,v,v,C.a_,v,v,v,v,v,v,v,v,v,v)))
+if(!t)p.push(A.b0(D.c8p,v,v,new B.bhE(w.b,d,u),v,A.la(v,v,v,v,v,v,v,v,v,C.a_,v,v,v,v,v,v,v,v,v,v)))
 p.push(A.b0(C.aX,v,v,new B.bhF(d),v,v))
 p.push(A.b1(C.ce,new B.bhG(d),v))
 return A.cg(p,v,r,v,s)},
@@ -8831,9 +8831,9 @@ v=y.p
 w=A.b([r,p,A.ap(s,C.N,!1,s,!0,C.D,s,A.ar(),x,s,s,s,s,s,2,A.aq(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,2,s,A.z("Written as money spent (Supplies), so your profit stays right."),s,s,s,s,s,s,s,s,s,s,s,s,s,w,!0,!0,!1,s,s,s,s,s,"N$ ",s,s,s,s,s,s,s,s),C.A,!0,s,!0,s,!1,s,C.P,s,s,s,s,s,C.b7,s,s,s,1,s,s,!1,"\u2022",s,new B.bhP(e),s,s,s,!1,s,s,!1,s,!0,s,C.J,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.I,s,C.O,s,s,s,s)],v)
 if(C.p.ab(x.a.a).length!==0){r=A.b([],v)
 for(p=H.hm.gct(),p=p.gO(p),x=t.a;p.p();){u=p.gF()
-r.push(A.cL(s,new A.p(u.b,s,s,s,s,s),s,new B.bhQ(x,e,u),x.a===u.a,s,s))}C.i.H(w,A.b([C.S,A.bw(C.ab,r,C.ad,0,6)],v))}w.push(A.ap(s,C.N,!1,s,!0,C.D,s,A.ar(),t.e,s,s,s,s,s,2,A.aq(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.z("Supplier (optional)"),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),C.A,!0,s,!0,s,!1,s,C.P,s,s,s,s,s,s,s,80,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.J,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.I,s,C.O,s,s,s,s))
+r.push(A.cL(s,new A.p(u.b,s,s,s,s,s),s,new B.bhQ(x,e,u),x.a===u.a,s,s))}C.i.H(w,A.b([C.S,A.bx(C.ab,r,C.ad,0,6)],v))}w.push(A.ap(s,C.N,!1,s,!0,C.D,s,A.ar(),t.e,s,s,s,s,s,2,A.aq(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.z("Supplier (optional)"),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),C.A,!0,s,!0,s,!1,s,C.P,s,s,s,s,s,s,s,80,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.J,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.I,s,C.O,s,s,s,s))
 r=A.du(A.P(w,C.aa,C.t,C.a4,0,C.y),s,C.A,s,s,s,C.R)
-return A.cg(A.b([A.b0(C.aX,s,s,new B.bhR(d),s,s),A.b1(D.ZZ,new B.bhS(d),s)],v),s,r,s,q)},
+return A.cg(A.b([A.b0(C.aX,s,s,new B.bhR(d),s,s),A.b1(D.a__,new B.bhS(d),s)],v),s,r,s,q)},
 $S:26}
 B.bhP.prototype={
 $1(d){return this.a.$1(new B.bhO())},
@@ -8866,7 +8866,7 @@ return new A.di(new B.bhw(x.a,x.b,x.c,x.d),null)},
 $S:12}
 B.bhw.prototype={
 $2(d,e){var x=this,w=null,v=A.j(A.z("Count stock")+": "+A.f(x.b.h(0,"name")),w,w,w,w,w,w,w,w),u=x.a,t=u.a,s=y.N,r=y.p
-s=A.du(A.P(A.b([A.w0(C.a1,w,t,new B.bhs(u,e),w,w,D.c1Z,"count",s),A.w0(C.a1,w,t,new B.bht(u,e),w,w,D.c74,"damaged",s),A.ap(w,C.N,!1,w,!0,C.D,w,A.ar(),x.c,w,w,w,w,w,2,A.aq(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,A.z("How many are there now?"),!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.A,!0,w,!0,w,!1,w,C.P,w,w,w,w,w,C.b7,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.J,w,w,w,w,w,w,w,w,w,w,w,C.bO,!0,C.I,w,C.O,w,w,w,w),A.ap(w,C.N,!1,w,!0,C.D,w,A.ar(),x.d,w,w,w,w,w,2,A.aq(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,A.z("Note (optional)"),!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.A,!0,w,!0,w,!1,w,C.P,w,w,w,w,w,w,w,200,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.J,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.I,w,C.O,w,w,w,w)],r),C.B,C.t,C.a4,0,C.y),w,C.A,w,w,w,C.R)
+s=A.du(A.P(A.b([A.w0(C.a1,w,t,new B.bhs(u,e),w,w,D.c1V,"count",s),A.w0(C.a1,w,t,new B.bht(u,e),w,w,D.c6U,"damaged",s),A.ap(w,C.N,!1,w,!0,C.D,w,A.ar(),x.c,w,w,w,w,w,2,A.aq(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,A.z("How many are there now?"),!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.A,!0,w,!0,w,!1,w,C.P,w,w,w,w,w,C.b7,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.J,w,w,w,w,w,w,w,w,w,w,w,C.bO,!0,C.I,w,C.O,w,w,w,w),A.ap(w,C.N,!1,w,!0,C.D,w,A.ar(),x.d,w,w,w,w,w,2,A.aq(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,A.z("Note (optional)"),!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.A,!0,w,!0,w,!1,w,C.P,w,w,w,w,w,w,w,200,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.J,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.I,w,C.O,w,w,w,w)],r),C.B,C.t,C.a4,0,C.y),w,C.A,w,w,w,C.R)
 return A.cg(A.b([A.b0(C.aX,w,w,new B.bhu(d),w,w),A.b1(C.ce,new B.bhv(d),w)],r),w,s,w,v)},
 $S:26}
 B.bhs.prototype={
@@ -8922,24 +8922,24 @@ x=j.e
 if(x==="out")t=w
 else t=x==="low"?v:e
 x=y.p
-s=A.b([D.c6M,C.ai],x)
+s=A.b([D.c6F,C.ai],x)
 if(k.gc5(e)){r=A.b([A.ao(A.b([new B.K1(""+k.gv(e),"Items",C.W,new B.bi5(j),m),new B.K1(""+v.length,"Running low",C.ax,new B.bi6(j),m),new B.K1(""+w.length,"Out of stock",C.a_,new B.bi7(j),m)],x),C.B,C.t,C.u,0,m)],x)
 if(u>0)r.push(new A.J(C.dQ,A.j(A.z("Stock value (what you paid)")+": "+A.aE(u),m,m,m,m,C.aH,m,m,m),m))
 s.push(A.aW(new A.J(C.aw,A.P(r,C.B,C.t,C.u,0,C.y),m),m,m,m,m))}if(k.gc5(e)){r=A.b([],x)
 for(q=D.bmT.gct(),q=q.gO(q);q.p();){p=q.gF()
-r.push(A.cL(m,new A.p(p.b,m,m,m,m,m),m,new B.bi8(j,p),j.e===p.a,m,m))}s.push(A.bw(C.ab,r,C.ad,0,6))}s.push(C.S)
+r.push(A.cL(m,new A.p(p.b,m,m,m,m,m),m,new B.bi8(j,p),j.e===p.a,m,m))}s.push(A.bx(C.ab,r,C.ad,0,6))}s.push(C.S)
 if(k.gY(e))s.push(D.abd)
-if(k.gc5(e)&&J.fn(t))s.push(G.Eq)
+if(k.gc5(e)&&J.fn(t))s.push(G.Er)
 for(k=J.bf(t);k.p();){r=k.gF()
 q=A.j(r.h(0,"name"),m,m,m,m,C.aH,m,m,m)
 p=A.b([],x)
 if(A.jg(r)!=null)p.push(A.bVv(r,!0))
-else p.push(D.c0S)
-if(J.e(r.h(0,"active"),!1))p.push(D.bRZ)
+else p.push(D.c0P)
+if(J.e(r.h(0,"active"),!1))p.push(D.bRY)
 if(r.h(0,l)==null)o=""
 else{o=r.h(0,l)
 n=A.aO("#,##0")
-o="N$ "+n.N(A.ac(o==null?0:o))}s.push(new A.c2(m,m,m,C.b2,new A.J(D.aap,A.P(A.b([A.aK(!1,D.a9F,m,m,!0,m,m,m,!0,m,m,m,m,m,m,m,new B.bi9(j,r),!1,m,m,m,m,m,new A.J(C.en,new A.hf(C.ab,6,4,C.tN,p,m),m),m,q,m,A.j(o,m,m,m,m,C.bM,m,m,m),m),A.ao(A.b([C.bs,new A.cH(1,C.aU,B.bYZ(D.agk,D.ZZ,new B.bia(j,r),m),m),C.cv,new A.cH(1,C.aU,A.ca(D.ae_,D.c72,new B.bib(j,r),m),m),A.cE(m,m,m,M.xk,m,m,new B.bi3(j,r),m,m,m,A.z("Stock history"),m)],x),C.B,C.t,C.u,0,m)],x),C.aa,C.t,C.u,0,C.y),m),m))}return A.bb(s,m,M.Ej,m,C.R,!1)},
+o="N$ "+n.N(A.ac(o==null?0:o))}s.push(new A.c2(m,m,m,C.b2,new A.J(D.aap,A.P(A.b([A.aK(!1,D.a9F,m,m,!0,m,m,m,!0,m,m,m,m,m,m,m,new B.bi9(j,r),!1,m,m,m,m,m,new A.J(C.en,new A.hf(C.ab,6,4,C.tN,p,m),m),m,q,m,A.j(o,m,m,m,m,C.bM,m,m,m),m),A.ao(A.b([C.bs,new A.cH(1,C.aU,B.bYZ(D.agk,D.a__,new B.bia(j,r),m),m),C.cv,new A.cH(1,C.aU,A.ca(D.ae_,D.c6R,new B.bib(j,r),m),m),A.cE(m,m,m,M.xk,m,m,new B.bi3(j,r),m,m,m,A.z("Stock history"),m)],x),C.B,C.t,C.u,0,m)],x),C.aa,C.t,C.u,0,C.y),m),m))}return A.bb(s,m,M.Ek,m,C.R,!1)},
 $S:52}
 B.bi0.prototype={
 $1(d){return A.jg(d)!=null},
@@ -9010,7 +9010,7 @@ $0(){var x=this.a
 return B.asB(x.c,x.d)},
 $S:13}
 B.aWH.prototype={
-$3(d,e,f){var x=A.b([D.c2A,C.S],y.p),w=J.aJ(e)
+$3(d,e,f){var x=A.b([D.c2z,C.S],y.p),w=J.aJ(e)
 if(w.gY(e))x.push(D.abc)
 for(w=w.gO(e);w.p();)x.push(new A.ej(new B.aWF(w.gF()),null))
 return A.bb(x,null,C.aK,null,C.R,!1)},
@@ -9062,16 +9062,16 @@ D.a1B=new R.DA(null,null)
 D.a3Q=new A.kT(A.bVa(),A.a9("kT<aA>"))
 D.afD=new A.a6(C.p9,null,C.ax,null,null)
 D.a5O=new A.ic(D.afD,C.aT,null,null)
-D.a5S=new A.ic(C.Go,C.ak,null,null)
+D.a5S=new A.ic(C.Gp,C.ak,null,null)
 D.agr=new A.a6(C.dA,22,C.M,null,null)
 D.a5Y=new A.ic(D.agr,C.W,20,null)
 D.aeA=new A.a6(O.pb,null,C.W,null,null)
 D.a6_=new A.ic(D.aeA,C.ak,null,null)
 D.a6N=new A.X(1,0.9137254901960784,0.9529411764705882,0.9529411764705882,C.Q)
-D.E9=new A.ab(0,10,0,24)
+D.Ea=new A.ab(0,10,0,24)
 D.a9A=new E.kK(0,2,0,2)
 D.a9F=new A.ab(10,0,10,0)
-D.Ed=new A.ab(10,6,10,6)
+D.Ee=new A.ab(10,6,10,6)
 D.lX=new A.ab(12,0,12,8)
 D.a9O=new A.ab(12,12,12,90)
 D.a9P=new A.ab(12,4,12,8)
@@ -9082,42 +9082,42 @@ D.oO=new A.ab(4,0,0,2)
 D.aap=new A.ab(4,0,4,6)
 D.aat=new A.ab(6,12,6,12)
 D.aay=new A.ab(8,2,8,2)
-D.aaI=new A.cq(C.kl,"No open bookings.",null,null)
-D.aaK=new A.cq(C.dA,"Your subscription starts when you register your first place.",null,null)
-D.aaM=new A.cq(G.Fi,"Nothing here right now.",null,null)
-D.aaP=new A.cq(G.FD,"Nobody here.",null,null)
-D.aaQ=new A.cq(C.ec,"Only the owner can see the money.",null,null)
-D.aaY=new A.cq(C.eN,"No rooms yet. Add rooms in More \u2192 Rooms & prices.",null,null)
-D.aaZ=new A.cq(C.ec,"Only the owner and the manager can see the money.",null,null)
+D.aaH=new A.cq(C.kl,"No open bookings.",null,null)
+D.aaJ=new A.cq(C.dA,"Your subscription starts when you register your first place.",null,null)
+D.aaL=new A.cq(G.Fj,"Nothing here right now.",null,null)
+D.aaN=new A.cq(G.FE,"Nobody here.",null,null)
+D.aaO=new A.cq(C.ec,"Only the owner can see the money.",null,null)
+D.aaW=new A.cq(C.eN,"No rooms yet. Add rooms in More \u2192 Rooms & prices.",null,null)
+D.aaX=new A.cq(C.ec,"Only the owner and the manager can see the money.",null,null)
 D.ab7=new A.cq(U.x4,"No money recorded in this period yet.",null,null)
-D.aba=new A.cq(C.dA,'No sales yet this month. Tap "New sale".',null,null)
+D.ab9=new A.cq(C.dA,'No sales yet this month. Tap "New sale".',null,null)
 D.abc=new A.cq(C.wW,"Nothing yet.",null,null)
 D.abd=new A.cq(C.dA,"No items yet. Add drinks, snacks, meals, toiletries\u2026",null,null)
 D.wZ=new A.a1(58333,"MaterialIcons",!1)
 D.abg=new A.cq(D.wZ,"No guests here yet.",null,null)
 D.abh=new A.cq(D.wZ,"Nobody stayed in these days.",null,null)
-D.c4i=new A.p("Items (optional)",C.a3,null,null,null,null)
-D.abp=new A.cH(1,C.aU,D.c4i,null)
+D.c4c=new A.p("Items (optional)",C.a3,null,null,null,null)
+D.abp=new A.cH(1,C.aU,D.c4c,null)
 D.wK=new A.a1(57803,"MaterialIcons",!1)
-D.Fo=new A.a1(57852,"MaterialIcons",!1)
+D.Fp=new A.a1(57852,"MaterialIcons",!1)
 D.wN=new A.a1(57942,"MaterialIcons",!1)
 D.ad1=new A.a1(58361,"MaterialIcons",!1)
 D.ad5=new A.a1(58416,"MaterialIcons",!1)
-D.FH=new A.a1(58584,"MaterialIcons",!1)
+D.FI=new A.a1(58584,"MaterialIcons",!1)
 D.ado=new A.a1(58669,"MaterialIcons",!1)
 D.adp=new A.a1(58695,"MaterialIcons",!1)
 D.adz=new A.a1(58940,"MaterialIcons",!1)
 D.adE=new A.a1(59005,"MaterialIcons",!0)
-D.FQ=new A.a1(59122,"MaterialIcons",!1)
-D.FR=new A.a1(59123,"MaterialIcons",!1)
+D.FR=new A.a1(59122,"MaterialIcons",!1)
+D.FS=new A.a1(59123,"MaterialIcons",!1)
 D.adR=new A.a1(984349,"MaterialIcons",!1)
 D.adY=new A.a6(C.iO,18,C.aJ,null,null)
 D.adZ=new A.a6(C.wU,null,null,null,null)
 D.ae_=new A.a6(D.wN,18,null,null,null)
 D.adQ=new A.a1(984310,"MaterialIcons",!1)
-D.FV=new A.a6(D.adQ,null,null,null,null)
+D.FW=new A.a6(D.adQ,null,null,null,null)
 D.ae1=new A.a6(C.m7,18,null,null,null)
-D.FZ=new A.a6(C.fa,null,null,null,null)
+D.G_=new A.a6(C.fa,null,null,null,null)
 D.ad0=new A.a1(58330,"MaterialIcons",!1)
 D.aef=new A.a6(D.ad0,30,C.W,null,null)
 D.aeg=new A.a6(C.dA,null,null,null,null)
@@ -9125,7 +9125,7 @@ D.aek=new A.a6(C.iP,null,C.a_,null,null)
 D.ael=new A.a6(O.ph,null,null,null,null)
 D.aer=new A.a6(C.fa,null,C.M,null,null)
 D.aeE=new A.a6(C.hP,null,C.W,null,null)
-D.aeH=new A.a6(D.Fo,null,null,null,null)
+D.aeH=new A.a6(D.Fp,null,null,null,null)
 D.aeI=new A.a6(G.wG,18,null,null,null)
 D.aeO=new A.a6(C.kk,18,null,null,null)
 D.aeS=new A.a6(D.wK,null,C.U,null,null)
@@ -9136,28 +9136,28 @@ D.aff=new A.a6(C.kj,16,C.U,null,null)
 D.afg=new A.a6(O.pb,18,null,null,null)
 D.afk=new A.a6(C.fG,null,C.U,null,null)
 D.afm=new A.a6(C.iP,null,C.W,null,null)
-D.Gb=new A.a6(C.pu,null,null,null,null)
+D.Gc=new A.a6(C.pu,null,null,null,null)
 D.adm=new A.a1(58647,"MaterialIcons",!1)
 D.afo=new A.a6(D.adm,null,null,null,null)
-D.afp=new A.a6(C.Fv,null,null,null,null)
+D.afp=new A.a6(C.Fw,null,null,null,null)
 D.afq=new A.a6(C.kk,20,C.aJ,null,null)
 D.afs=new A.a6(C.fF,null,null,null,null)
 D.aft=new A.a6(C.pt,18,C.M,null,null)
-D.afE=new A.a6(C.FP,20,null,null,null)
+D.afE=new A.a6(C.FQ,20,null,null,null)
 D.afG=new A.a6(C.fG,null,C.W,null,null)
-D.afH=new A.a6(C.Fk,null,null,null,null)
+D.afH=new A.a6(C.Fl,null,null,null,null)
 D.afR=new A.a6(O.m3,16,C.a_,null,null)
 D.acR=new A.a1(58092,"MaterialIcons",!1)
 D.afX=new A.a6(D.acR,18,null,null,null)
 D.acq=new A.a1(57434,"MaterialIcons",!1)
-D.Gh=new A.a6(D.acq,null,null,null,null)
+D.Gi=new A.a6(D.acq,null,null,null,null)
 D.ag3=new A.a6(O.m3,null,C.aJ,null,null)
 D.agc=new A.a6(C.m8,null,C.W,null,null)
 D.xi=new A.a6(C.hQ,18,null,null,null)
 D.ada=new A.a1(58493,"MaterialIcons",!1)
 D.agj=new A.a6(D.ada,null,C.a_,null,null)
-D.F6=new A.a1(57419,"MaterialIcons",!1)
-D.agk=new A.a6(D.F6,18,null,null,null)
+D.F7=new A.a1(57419,"MaterialIcons",!1)
+D.agk=new A.a6(D.F7,18,null,null,null)
 D.agq=new A.a6(C.dT,18,null,null,null)
 D.agx=new A.a6(C.pl,null,null,null,null)
 D.agF=new A.a6(D.wK,null,null,null,null)
@@ -9165,68 +9165,68 @@ D.agH=new A.a6(C.fb,18,null,null,null)
 D.agK=new A.a6(C.iO,null,C.a_,null,null)
 D.agQ=new A.a6(M.x6,null,C.ax,null,null)
 D.aem=new A.a6(C.ec,null,C.ax,null,null)
-D.c23=new A.p("You can save these only once",null,null,null,null,null)
-D.c3q=new A.p("To protect you from fraud, after saving only NamStay Billing can change them, after checking the request.",null,null,null,null,null)
-D.aij=new A.kX(D.aem,D.c23,D.c3q,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+D.c20=new A.p("You can save these only once",null,null,null,null,null)
+D.c2q=new A.p("To protect you from fraud, after saving only NamCheckin Billing can change them, after checking the request.",null,null,null,null,null)
+D.aii=new A.kX(D.aem,D.c20,D.c2q,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 D.ain=x([0,1,2,3,7,14],y.t)
 D.aiq=x([30,90,180,365,730],y.t)
 D.auz=x([100,50,30,20,0],y.t)
 D.bUz=new A.a_("card","Card")
 D.bTv=new A.a_("account","On account")
-D.aMq=x([G.Xv,G.Xw,G.Xt,D.bUz,D.bTv],y.L)
+D.aMq=x([G.Xw,G.Xx,G.Xu,D.bUz,D.bTv],y.L)
 D.aOE=x([24,48,72,120,168,336],y.t)
 D.aOG=x(["Money is not in our account","Amount is wrong","Picture is not clear","Wrong reference"],y.s)
-D.aU6=x([7,14,30],y.t)
-D.b_J=x([1,2,4,6,12,24,48,72],y.t)
+D.aU8=x([7,14,30],y.t)
+D.b_L=x([1,2,4,6,12,24,48,72],y.t)
 D.aif=new A.kX(C.xc,C.Am,null,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 D.bSI=new A.t_("print",D.aif,null,y.c)
-D.aik=new A.kX(C.py,M.ZD,null,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+D.aik=new A.kX(C.py,M.ZE,null,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 D.bSJ=new A.t_("pdf",D.aik,null,y.c)
 D.ady=new A.a1(58938,"MaterialIcons",!1)
 D.agB=new A.a6(D.ady,null,null,null,null)
-D.c0x=new A.p("Download for Excel",null,null,null,null,null)
-D.aii=new A.kX(D.agB,D.c0x,null,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
-D.bSL=new A.t_("excel",D.aii,null,y.c)
-D.b0h=x([D.bSI,D.bSJ,D.bSL],A.a9("F<rZ<h>>"))
-D.b3R=x([null,"18:00","20:00","22:00","23:59"],A.a9("F<h?>"))
-D.b5d=x(["cash","eft","ewallet"],y.s)
-D.b5u=x([3,7,14,30,60],y.t)
+D.c0t=new A.p("Download for Excel",null,null,null,null,null)
+D.aij=new A.kX(D.agB,D.c0t,null,null,null,null,null,null,null,null,!0,null,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+D.bSL=new A.t_("excel",D.aij,null,y.c)
+D.b0j=x([D.bSI,D.bSJ,D.bSL],A.a9("F<rZ<h>>"))
+D.b3U=x([null,"18:00","20:00","22:00","23:59"],A.a9("F<h?>"))
+D.b5f=x(["cash","eft","ewallet"],y.s)
+D.b5w=x([3,7,14,30,60],y.t)
 D.bUB=new A.a_("day","Today")
 D.zs=new A.a_("year","This year")
-D.b7x=x([D.bUB,G.Xr,G.zt,D.zs],y.L)
+D.b7z=x([D.bUB,G.Xs,G.zt,D.zs],y.L)
 D.bTk=new A.a_(0,"All")
-D.bTS=new A.a_(1,"Owing money")
-D.bUV=new A.a_(2,"Inside now")
+D.bTR=new A.a_(1,"Owing money")
+D.bUU=new A.a_(2,"Inside now")
 D.bTu=new A.a_(3,"Coming")
-D.b8t=x([D.bTk,D.bTS,D.bUV,D.bTu],A.a9("F<+(x,h)>"))
-D.ba3=x([1,2,3,5,7],y.t)
-D.c2X=new A.p("Today",null,null,null,null,null)
-D.Cc=new A.e2(0,null,D.c2X,y._)
-D.caE=new A.p("Rooms",null,null,null,null,null)
-D.a3F=new A.e2(1,null,D.caE,y._)
-D.caa=new A.p("Bookings",null,null,null,null,null)
-D.a3K=new A.e2(2,null,D.caa,y._)
-D.c5m=new A.p("More",null,null,null,null,null)
-D.a3L=new A.e2(3,null,D.c5m,y._)
-D.bcc=x([D.Cc,D.a3F,D.a3K,D.a3L],y.o)
+D.b8u=x([D.bTk,D.bTR,D.bUU,D.bTu],A.a9("F<+(x,h)>"))
+D.ba4=x([1,2,3,5,7],y.t)
+D.c2U=new A.p("Today",null,null,null,null,null)
+D.Cd=new A.e2(0,null,D.c2U,y._)
+D.caC=new A.p("Rooms",null,null,null,null,null)
+D.a3F=new A.e2(1,null,D.caC,y._)
+D.ca6=new A.p("Bookings",null,null,null,null,null)
+D.a3K=new A.e2(2,null,D.ca6,y._)
+D.c5d=new A.p("More",null,null,null,null,null)
+D.a3L=new A.e2(3,null,D.c5d,y._)
+D.bcc=x([D.Cd,D.a3F,D.a3K,D.a3L],y.o)
 D.bVy=new A.a_("last","Last month")
 D.beB=x([G.zt,D.bVy,D.zs],y.L)
-D.c3x=new A.p("Week",null,null,null,null,null)
-D.a3D=new A.e2(1,null,D.c3x,y._)
-D.c7a=new A.p("Month",null,null,null,null,null)
-D.a3H=new A.e2(2,null,D.c7a,y._)
-D.c9U=new A.p("Last month",null,null,null,null,null)
-D.a3E=new A.e2(3,null,D.c9U,y._)
-D.bjW=x([D.Cc,D.a3D,D.a3H,D.a3E],y.o)
-D.bVt=new A.a_("month","A month")
-D.bUo=new A.a_("lastyear","Last year")
-D.bjX=x([D.bVt,D.zs,D.bUo],y.L)
+D.c3u=new A.p("Week",null,null,null,null,null)
+D.a3D=new A.e2(1,null,D.c3u,y._)
+D.c7_=new A.p("Month",null,null,null,null,null)
+D.a3H=new A.e2(2,null,D.c7_,y._)
+D.c9P=new A.p("Last month",null,null,null,null,null)
+D.a3E=new A.e2(3,null,D.c9P,y._)
+D.bjW=x([D.Cd,D.a3D,D.a3H,D.a3E],y.o)
+D.bVs=new A.a_("month","A month")
+D.bUn=new A.a_("lastyear","Last year")
+D.bjX=x([D.bVs,D.zs,D.bUn],y.L)
 D.bMt={all:0,regular:1,owing:2,inside:3}
-D.bmi=new A.c(D.bMt,["All","Regular","Owe money","Inside now"],y.m)
-D.bMQ={shop:0,bar:1,restaurant:2,laundry:3,transport:4,tours:5,other:6}
-D.bVu=new A.a_("Shop",C.dA)
+D.bmj=new A.c(D.bMt,["All","Regular","Owe money","Inside now"],y.m)
+D.bMP={shop:0,bar:1,restaurant:2,laundry:3,transport:4,tours:5,other:6}
+D.bVt=new A.a_("Shop",C.dA)
 D.acW=new A.a1(58252,"MaterialIcons",!1)
-D.bV6=new A.a_("Bar",D.acW)
+D.bV5=new A.a_("Bar",D.acW)
 D.bU2=new A.a_("Restaurant / meals",C.pq)
 D.acX=new A.a1(58264,"MaterialIcons",!1)
 D.bU6=new A.a_("Laundry",D.acX)
@@ -9236,82 +9236,82 @@ D.acS=new A.a1(58131,"MaterialIcons",!1)
 D.bVj=new A.a_("Tours / activities",D.acS)
 D.adO=new A.a1(984247,"MaterialIcons",!1)
 D.bUO=new A.a_("Other income",D.adO)
-D.mP=new A.c(D.bMQ,[D.bVu,D.bV6,D.bU2,D.bU6,D.bU8,D.bVj,D.bUO],A.a9("c<h,+(h,a1)>"))
-D.bN9={text:0,number:1,date:2,yesno:3,choice:4}
-D.S7=new A.c(D.bN9,["Text","Number","Date","Yes / No","Choose from a list"],y.m)
+D.mP=new A.c(D.bMP,[D.bVt,D.bV5,D.bU2,D.bU6,D.bU8,D.bVj,D.bUO],A.a9("c<h,+(h,a1)>"))
+D.bNa={text:0,number:1,date:2,yesno:3,choice:4}
+D.S8=new A.c(D.bNa,["Text","Number","Date","Yes / No","Choose from a list"],y.m)
 D.bMG={held:0,paid:1,checked_in:2,checked_out:3,cancelled:4,expired:5}
 D.bmv=new A.c(D.bMG,["Waiting payment","Paid, not arrived","Inside","Stayed","Cancelled","Not paid in time"],y.m)
-D.bN5={today:0,week:1,month:2,year:3}
-D.bmx=new A.c(D.bN5,["Today","This week","This month","This year"],y.m)
-D.SF={furniture:0,building:1,repairs:2,supplies:3,cleaning:4,food:5,salaries:6,electricity_water:7,internet_phone:8,marketing:9,other:10}
-D.mQ=new A.c(D.SF,["Furniture","Building work","Repairs (other)","Supplies (soap, linen\u2026)","Cleaning","Food and drinks","Salaries","Electricity and water","Internet and phone","Advertising","Other"],y.m)
-D.bmB=new A.c(D.SF,["Furniture","Building work","Repairs","Supplies","Cleaning","Food and drinks","Salaries","Electricity and water","Internet and phone","Advertising","Other"],y.m)
-D.bMU={received:0,sold:1,order:2,order_cancelled:3,sale_voided:4,count:5,damaged:6}
-D.bWf=new A.bq("Stock came in",D.F6,C.U)
-D.bVJ=new A.bq("Sold",D.FH,C.W)
+D.bN6={today:0,week:1,month:2,year:3}
+D.bmx=new A.c(D.bN6,["Today","This week","This month","This year"],y.m)
+D.SG={furniture:0,building:1,repairs:2,supplies:3,cleaning:4,food:5,salaries:6,electricity_water:7,internet_phone:8,marketing:9,other:10}
+D.mQ=new A.c(D.SG,["Furniture","Building work","Repairs (other)","Supplies (soap, linen\u2026)","Cleaning","Food and drinks","Salaries","Electricity and water","Internet and phone","Advertising","Other"],y.m)
+D.bmB=new A.c(D.SG,["Furniture","Building work","Repairs","Supplies","Cleaning","Food and drinks","Salaries","Electricity and water","Internet and phone","Advertising","Other"],y.m)
+D.bMV={received:0,sold:1,order:2,order_cancelled:3,sale_voided:4,count:5,damaged:6}
+D.bWf=new A.bq("Stock came in",D.F7,C.U)
+D.bVJ=new A.bq("Sold",D.FI,C.W)
 D.bVQ=new A.bq("Guest order",C.fb,C.W)
 D.bVI=new A.bq("Order cancelled: back in stock",C.m9,C.aJ)
-D.bVZ=new A.bq("Sale voided: back in stock",C.m9,C.aJ)
+D.bW_=new A.bq("Sale voided: back in stock",C.m9,C.aJ)
 D.bVE=new A.bq("Counted",D.wN,C.ax)
 D.acA=new A.a1(57616,"MaterialIcons",!1)
 D.bWg=new A.bq("Damaged, expired or missing",D.acA,C.a_)
-D.bmC=new A.c(D.bMU,[D.bWf,D.bVJ,D.bVQ,D.bVI,D.bVZ,D.bVE,D.bWg],A.a9("c<h,+(h,a1,X)>"))
+D.bmC=new A.c(D.bMV,[D.bWf,D.bVJ,D.bVQ,D.bVI,D.bW_,D.bVE,D.bWg],A.a9("c<h,+(h,a1,X)>"))
 D.acE=new A.a1(57759,"MaterialIcons",!1)
-D.yO=new A.c(H.SI,[C.dU,C.iM,C.m6,D.acE,C.ep],A.a9("c<h,a1>"))
+D.yO=new A.c(H.SJ,[C.dU,C.iM,C.m6,D.acE,C.ep],A.a9("c<h,a1>"))
 D.j9=new A.c(C.d3,[],A.a9("c<@,@>"))
 D.bMs={bank:0,cash:1,ewallet:2,room:3,order:4,sale:5,other_income:6,vat:7,furniture:8,building:9,repairs:10,supplies:11,cleaning:12,food:13,salaries:14,electricity_water:15,internet_phone:16,marketing:17,other:18}
 D.bTD=new A.a_("1000","Bank (EFT / card)")
-D.bV1=new A.a_("1010","Cash on hand")
+D.bV_=new A.a_("1010","Cash on hand")
 D.bV7=new A.a_("1020","E-wallet")
 D.bUe=new A.a_("4000","Accommodation income")
-D.bUW=new A.a_("4010","Guest orders (food and drinks)")
+D.bUV=new A.a_("4010","Guest orders (food and drinks)")
 D.bTI=new A.a_("4100","Shop, bar and restaurant sales")
-D.bTP=new A.a_("4900","Other income")
+D.bTO=new A.a_("4900","Other income")
 D.bUx=new A.a_("2200","VAT output (15%)")
 D.bTi=new A.a_("6100","Furniture")
 D.bUN=new A.a_("6110","Building work")
 D.bUb=new A.a_("6120","Repairs and maintenance")
 D.bUJ=new A.a_("6130","Guest supplies")
 D.bUH=new A.a_("6140","Cleaning")
-D.bUn=new A.a_("6150","Food and drinks bought")
+D.bUm=new A.a_("6150","Food and drinks bought")
 D.bU4=new A.a_("6200","Salaries and wages")
 D.bUh=new A.a_("6300","Electricity and water")
 D.bUi=new A.a_("6310","Internet and phone")
-D.bUY=new A.a_("6400","Advertising")
+D.bUW=new A.a_("6400","Advertising")
 D.bUR=new A.a_("6900","Other expenses")
-D.eT=new A.c(D.bMs,[D.bTD,D.bV1,D.bV7,D.bUe,D.bUW,D.bTI,D.bTP,D.bUx,D.bTi,D.bUN,D.bUb,D.bUJ,D.bUH,D.bUn,D.bU4,D.bUh,D.bUi,D.bUY,D.bUR],A.a9("c<h,+(h,h)>"))
+D.eT=new A.c(D.bMs,[D.bTD,D.bV_,D.bV7,D.bUe,D.bUV,D.bTI,D.bTO,D.bUx,D.bTi,D.bUN,D.bUb,D.bUJ,D.bUH,D.bUm,D.bU4,D.bUh,D.bUi,D.bUW,D.bUR],A.a9("c<h,+(h,h)>"))
 D.bMq={all:0,low:1,out:2}
 D.bmT=new A.c(D.bMq,["All","Running low","Out of stock"],y.m)
-D.c5o=new A.p("No payments here.",C.a9,C.aY,null,null,null)
-D.bOr=new A.J(C.fC,D.c5o,null)
-D.c2H=new A.p("Nobody is on shift. Alerts go to the owner.",C.a9,null,null,null,null)
-D.bOy=new A.J(C.dh,D.c2H,null)
-D.c5b=new A.p("The proof is a file (PDF). Open the booking on a computer.",null,null,null,null,null)
-D.bOC=new A.J(C.J,D.c5b,null)
-D.c6B=new A.p("Nobody at the gate.",C.a9,null,null,null,null)
-D.bOG=new A.J(C.cU,D.c6B,null)
-D.c18=new A.p("No money in or out in these months.",C.a9,null,null,null,null)
-D.bOJ=new A.J(C.aw,D.c18,null)
-D.c6c=new A.p("Only the owner can change the place, prices and team.",C.a9,null,null,null,null)
-D.bOL=new A.J(C.cU,D.c6c,null)
-D.c0q=new A.p("Nothing spent here.",C.a9,C.aY,null,null,null)
-D.bOO=new A.J(C.fC,D.c0q,null)
-D.c8J=new A.p("Pay and upload the proof below. Your account opens straight away for 72 hours while the NamStay team checks it.",C.aH,null,null,null,null)
-D.bOX=new A.J(C.dh,D.c8J,null)
+D.c5f=new A.p("No payments here.",C.a9,C.aY,null,null,null)
+D.bOq=new A.J(C.fC,D.c5f,null)
+D.bSa=new A.br("Proof sent: the NamCheckin team is checking it",C.ax,C.aT,null)
+D.bOu=new A.J(C.dz,D.bSa,null)
+D.c2F=new A.p("Nobody is on shift. Alerts go to the owner.",C.a9,null,null,null,null)
+D.bOy=new A.J(C.dh,D.c2F,null)
+D.c54=new A.p("The proof is a file (PDF). Open the booking on a computer.",null,null,null,null,null)
+D.bOC=new A.J(C.J,D.c54,null)
+D.c8a=new A.p("Pay and upload the proof below. Your account opens straight away for 72 hours while the NamCheckin team checks it.",C.aH,null,null,null,null)
+D.bOD=new A.J(C.dh,D.c8a,null)
+D.c6r=new A.p("Nobody at the gate.",C.a9,null,null,null,null)
+D.bOH=new A.J(C.cU,D.c6r,null)
+D.c15=new A.p("No money in or out in these months.",C.a9,null,null,null,null)
+D.bOK=new A.J(C.aw,D.c15,null)
+D.c6_=new A.p("Only the owner can change the place, prices and team.",C.a9,null,null,null,null)
+D.bOM=new A.J(C.cU,D.c6_,null)
+D.c0o=new A.p("Nothing spent here.",C.a9,C.aY,null,null,null)
+D.bOR=new A.J(C.fC,D.c0o,null)
 D.bOY=new A.J(C.aw,C.dw,null)
-D.c1W=new A.p("No rooms with this status now.",C.a9,C.aY,null,null,null)
-D.bP_=new A.J(C.fC,D.c1W,null)
-D.c9x=new A.p("Nothing to clean right now.",C.a9,null,null,null,null)
-D.bP1=new A.J(C.cU,D.c9x,null)
-D.bSi=new A.br("Proof sent: the NamStay team is checking it",C.ax,C.aT,null)
-D.bP2=new A.J(C.dz,D.bSi,null)
+D.c1S=new A.p("No rooms with this status now.",C.a9,C.aY,null,null,null)
+D.bP_=new A.J(C.fC,D.c1S,null)
+D.c9u=new A.p("Nothing to clean right now.",C.a9,null,null,null,null)
+D.bP3=new A.J(C.cU,D.c9u,null)
 D.bP8=new A.J(C.J,C.dw,null)
-D.c5V=new A.p("Tap a room: walk-in guest, needs cleaning, or close it for repair.",C.a9,C.aY,null,null,null)
-D.bPb=new A.J(C.cU,D.c5V,null)
-D.bRP=new A.br("Fully paid",C.U,C.ak,null)
-D.bRR=new A.br("Regular",C.ax,C.aT,null)
-D.bRZ=new A.br("Hidden from guests",C.aJ,C.e7,null)
-D.bS7=new A.br("Regular guest",C.ax,C.aT,null)
+D.c5J=new A.p("Tap a room: walk-in guest, needs cleaning, or close it for repair.",C.a9,C.aY,null,null,null)
+D.bPb=new A.J(C.cU,D.c5J,null)
+D.bRO=new A.br("Fully paid",C.U,C.ak,null)
+D.bRQ=new A.br("Regular",C.ax,C.aT,null)
+D.bRY=new A.br("Hidden from guests",C.aJ,C.e7,null)
+D.bS6=new A.br("Regular guest",C.ax,C.aT,null)
 D.bSg=new A.br("On the unpaid list",C.a_,C.b4,null)
 D.bXl=new A.c7("Month by month",null,null)
 D.bXt=new A.c7("Unpaid bills you reported",null,null)
@@ -9321,185 +9321,185 @@ D.bXL=new A.c7("Per day",null,null)
 D.bXN=new A.c7("Spent this month by type",null,null)
 D.bXO=new A.c7("Guests: something not working",null,null)
 D.bXR=new A.c7("Clean rooms",null,null)
-D.bMS={"tile.free":0,"tile.held":1,"tile.proofs":2,"tile.paid":3,"tile.occupied":4,"tile.cleaning":5,"tile.being_cleaned":6,"tile.arriving":7,"tile.coming":8,"tile.leaving":9,"tile.requests":10,"tile.orders":11,"tile.chats":12,"tile.owing":13,"tile.money":14,"tile.repairs":15,"tile.fixing":16,"more.repairs":17,"tile.arrived_today":18,"tile.reserved_ahead":19,"tile.booked_out":20,"tile.cancel_requests":21,"more.guestbook":22,"more.checkinform":23,"more.register":24,"more.money":25,"more.owing":26,"more.chats":27,"more.orders":28,"more.complaints":29,"more.bank":30,"more.edit":31,"more.rooms":32,"more.photos":33,"more.moneyreceived":34,"more.guests":35,"more.subscription":36,"more.menu":37,"more.team":38,"more.addplace":39,"more.help":40,"tile.extensions":41,"tile.moves":42,"tile.grow":43,"more.grow":44,"more.feedback":45,"more.reports":46,"more.teammanagement":47,"more.invoice":48,"more.finance":49}
-D.bYF=new A.eJ(D.bMS,50,y.M)
+D.bMT={"tile.free":0,"tile.held":1,"tile.proofs":2,"tile.paid":3,"tile.occupied":4,"tile.cleaning":5,"tile.being_cleaned":6,"tile.arriving":7,"tile.coming":8,"tile.leaving":9,"tile.requests":10,"tile.orders":11,"tile.chats":12,"tile.owing":13,"tile.money":14,"tile.repairs":15,"tile.fixing":16,"more.repairs":17,"tile.arrived_today":18,"tile.reserved_ahead":19,"tile.booked_out":20,"tile.cancel_requests":21,"more.guestbook":22,"more.checkinform":23,"more.register":24,"more.money":25,"more.owing":26,"more.chats":27,"more.orders":28,"more.complaints":29,"more.bank":30,"more.edit":31,"more.rooms":32,"more.photos":33,"more.moneyreceived":34,"more.guests":35,"more.subscription":36,"more.menu":37,"more.team":38,"more.addplace":39,"more.help":40,"tile.extensions":41,"tile.moves":42,"tile.grow":43,"more.grow":44,"more.feedback":45,"more.reports":46,"more.teammanagement":47,"more.invoice":48,"more.finance":49}
+D.bYF=new A.eJ(D.bMT,50,y.M)
 D.bN3={cleaner:0,security:1,kitchen:2,maintenance:3}
 D.bYL=new A.eJ(D.bN3,4,y.M)
-D.bMM={"tile.free":0,"tile.held":1,"tile.proofs":2,"tile.paid":3,"tile.occupied":4,"tile.cleaning":5,"tile.being_cleaned":6,"tile.arriving":7,"tile.coming":8,"tile.leaving":9,"tile.requests":10,"tile.orders":11,"tile.chats":12,"tile.owing":13,"tile.money":14,"tile.repairs":15,"tile.fixing":16,"more.repairs":17,"tile.arrived_today":18,"tile.reserved_ahead":19,"tile.booked_out":20,"tile.cancel_requests":21,"more.guestbook":22,"more.checkinform":23,"more.register":24,"more.money":25,"more.owing":26,"more.chats":27,"more.orders":28,"more.complaints":29,"more.bank":30,"more.edit":31,"more.rooms":32,"more.photos":33,"more.moneyreceived":34,"more.guests":35,"more.subscription":36,"more.menu":37,"more.team":38,"more.addplace":39,"more.help":40}
-D.bYR=new A.eJ(D.bMM,41,y.M)
-D.YP=new A.N(0,44)
+D.bML={"tile.free":0,"tile.held":1,"tile.proofs":2,"tile.paid":3,"tile.occupied":4,"tile.cleaning":5,"tile.being_cleaned":6,"tile.arriving":7,"tile.coming":8,"tile.leaving":9,"tile.requests":10,"tile.orders":11,"tile.chats":12,"tile.owing":13,"tile.money":14,"tile.repairs":15,"tile.fixing":16,"more.repairs":17,"tile.arrived_today":18,"tile.reserved_ahead":19,"tile.booked_out":20,"tile.cancel_requests":21,"more.guestbook":22,"more.checkinform":23,"more.register":24,"more.money":25,"more.owing":26,"more.chats":27,"more.orders":28,"more.complaints":29,"more.bank":30,"more.edit":31,"more.rooms":32,"more.photos":33,"more.moneyreceived":34,"more.guests":35,"more.subscription":36,"more.menu":37,"more.team":38,"more.addplace":39,"more.help":40}
+D.bYR=new A.eJ(D.bML,41,y.M)
+D.YQ=new A.N(0,44)
 D.c_9=new A.N(110,46)
-D.YY=new A.N(70,40)
-D.YZ=new A.N(80,36)
-D.Z_=new A.N(90,40)
+D.YZ=new A.N(70,40)
+D.Z_=new A.N(80,36)
+D.Z0=new A.N(90,40)
 D.c_G=new A.dh(null,60,C.dw,null)
-D.c4L=new A.p("Tap to open the proof",null,null,null,null,null)
-D.a5t=new A.iQ(C.b0,null,null,D.c4L,null)
+D.c4C=new A.p("Tap to open the proof",null,null,null,null,null)
+D.a5t=new A.iQ(C.b0,null,null,D.c4C,null)
 D.c_J=new A.dh(null,60,D.a5t,null)
 D.c_O=new A.dh(null,3,null,null)
 D.Ak=new B.BJ(null)
 D.c0l=new A.p("Another item",null,null,null,null,null)
-D.c0o=new A.p("How it works: the month you open your account is free. The next month you use NamStay and pay on its last day. If it is not paid, the account is blocked on the 1st until a payment is confirmed.",C.at,null,null,null,null)
-D.c0s=new A.p("Save bank details",null,null,null,null,null)
-D.c0z=new A.p("Bookings and guests (Excel)",null,null,null,null,null)
-D.c0D=new A.p("What do you ask guests when they book in? (replaces the paper book)",C.a9,null,null,null,null)
-D.c0F=new A.p("Where the money goes",C.dq,null,null,null,null)
-D.c0J=new A.p("Report unpaid",null,null,null,null,null)
-D.c0L=new A.p("Tap a status to see only those rooms:",C.at,null,null,null,null)
-D.c0M=new A.p("Guests can see and order it",null,null,null,null,null)
-D.c0N=new A.p("Add the usual questions",null,null,null,null,null)
+D.c0q=new A.p("Save bank details",null,null,null,null,null)
+D.c0v=new A.p("Bookings and guests (Excel)",null,null,null,null,null)
+D.c0z=new A.p("What do you ask guests when they book in? (replaces the paper book)",C.a9,null,null,null,null)
+D.c0B=new A.p("Where the money goes",C.dq,null,null,null,null)
+D.c0F=new A.p("Report unpaid",null,null,null,null,null)
+D.c0H=new A.p("Tap a status to see only those rooms:",C.at,null,null,null,null)
+D.c0I=new A.p("Guests can see and order it",null,null,null,null,null)
+D.c0K=new A.p("NamCheckin can be your main money book: every payment, sale, expense and repair is in it, with who entered it and when. Download it for your accountant, Sage, Pastel, Odoo, or an audit.",C.a9,null,null,null,null)
+D.c0L=new A.p("Add the usual questions",null,null,null,null,null)
 D.cfz=new A.H(!0,C.bh,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.c0Q=new A.p("Did the guest pay?",D.cfz,null,null,null,null)
-D.c0S=new A.p("Stock not counted",C.da,null,null,null,null)
-D.c0U=new A.p("(example for a N$ 1,000 stay starting in 2 days)",C.dI,null,null,null,null)
-D.c1g=new A.p("Guest data",C.a3,null,null,null,null)
-D.c1l=new A.p("Count stock in the store room",C.aH,null,null,null,null)
-D.c1o=new A.p("Ask only what you need. Answers are seen by your front desk only, never by cleaners, kitchen or security, and are deleted 24 months after the stay. Guests see this notice when they fill in the form.",null,null,null,null,null)
-D.c1r=new A.p("Where the money is",C.bM,null,null,null,null)
-D.c1y=new A.p("All years",null,null,null,null,null)
-D.c1B=new A.p("Shop, bar, meals, laundry\u2026 also for people who are not staying.",C.a9,null,null,null,null)
-D.c1F=new A.p("Guests always see the full price with VAT, as the law asks.",C.at,null,null,null,null)
-D.c1Z=new A.p("I counted the shelf",null,null,null,null,null)
-D.c2_=new A.p("Show all",null,null,null,null,null)
-D.c27=new A.p("Nights",C.aH,null,null,null,null)
-D.c2a=new A.p("Check-in form",null,null,null,null,null)
-D.c2c=new A.p("Send reminder",null,null,null,null,null)
-D.c2e=new A.p("Money in and out",null,null,null,null,null)
-D.c2n=new A.p("Give these to your accountant to match with your Sage, Pastel or Odoo accounts",null,null,null,null,null)
-D.c2o=new A.p("On the NamStay unpaid list: ask for payment first.",C.dq,null,null,null,null)
-D.c2y=new A.p("No questions yet. Start with the usual ones:",C.aH,null,null,null,null)
-D.c2A=new A.p("Every item that came into or left the store room, who did it and when. Kept for good.",C.a9,null,null,null,null)
-D.c2K=new A.p("Prices EXCLUDE VAT (NamStay adds 15%)",null,null,null,null,null)
-D.c35=new A.p("Shop & stock",null,null,null,null,null)
-D.c37=new A.p("Only pay into this account. NamStay never asks you to pay into a different account by phone or WhatsApp.",C.AH,null,null,null,null)
-D.c38=new A.p("Money spent",null,null,null,null,null)
-D.c3a=new A.p("Where the money comes from",C.lh,null,null,null,null)
-D.ZF=new A.p("Occupied: guest is here now (walk-in)",null,null,null,null,null)
-D.c3j=new A.p("Shop and sales",null,null,null,null,null)
-D.c3r=new A.p("Prices INCLUDE 15% VAT",null,null,null,null,null)
-D.c3A=new A.p("Paid by",C.aH,null,null,null,null)
-D.c3B=new A.p("Close for repair (guests cannot book it)",null,null,null,null,null)
-D.c3E=new A.p("N$ 1,000 typed = guest pays N$ 1,150",null,null,null,null,null)
-D.c3I=new A.p("Paid part",null,null,null,null,null)
-D.c3M=new A.p("Months with no money",null,null,null,null,null)
-D.c3R=new A.p("Start cleaning now",null,null,null,null,null)
-D.c3Z=new A.p("All orders",null,null,null,null,null)
-D.c44=new A.p("Guests see In stock or Out of stock. Every sale and order takes it from the stock.",null,null,null,null,null)
-D.c45=new A.p("Payments received (Excel)",null,null,null,null,null)
-D.c47=new A.p("Tell the NamStay team why, for example: still renovating, opening next month, low season.",C.a9,null,null,null,null)
-D.c4a=new A.p("Bank details",null,null,null,null,null)
-D.c4b=new A.p("Ask NamStay Billing to change or remove",null,null,null,null,null)
-D.c4d=new A.p("Tell the guest why:",null,null,null,null,null)
-D.c4e=new A.p("You cannot edit or delete these details. If they are wrong or the account changed, ask NamStay Billing.",C.aH,null,null,null,null)
-D.c4k=new A.p("These details are printed on the invoices guests download.",C.a9,null,null,null,null)
-D.c4n=new A.p("Order paid",null,null,null,null,null)
-D.c4o=new A.p("Money flow",C.bM,null,null,null,null)
-D.c4q=new A.p("Accept payment",null,null,null,null,null)
-D.c4r=new A.p("Size of your guesthouse",C.dr,null,null,null,null)
-D.c4G=new A.p("Type the reference or transaction number on your proof of payment. It helps NamStay find your money quickly.",null,null,null,null,null)
-D.c4I=new A.p("Tell the guest",null,null,null,null,null)
-D.ZL=new A.p("Paid",null,null,null,null,null)
-D.c52=new A.p("Use this package",null,null,null,null,null)
-D.c53=new A.p("Give more time to pay for advance reservations",C.aH,null,null,null,null)
-D.c55=new A.p("Add a question",null,null,null,null,null)
-D.c58=new A.p("Shifts, tasks, leave and holidays",null,null,null,null,null)
-D.c5p=new A.p("Download a spreadsheet for your accountant. It opens in Excel and can be imported into Sage, Pastel, Xero or Odoo.",C.a9,null,null,null,null)
-D.c5u=new A.p("New sale",null,null,null,null,null)
-D.c5E=new A.p("Register",null,null,null,null,null)
-D.c5L=new A.p("NamStay can be your main money book: every payment, sale, expense and repair is in it, with who entered it and when. Download it for your accountant, Sage, Pastel, Odoo, or an audit.",C.a9,null,null,null,null)
-D.c5N=new A.p("See every payment, sale and expense between any two dates",null,null,null,null,null)
-D.c5O=new A.p('Nothing yet. Tap "Money spent" to add furniture, building work, salaries\u2026',C.a9,null,null,null,null)
-D.c5P=new A.p("Done, room is clean",null,null,null,null,null)
-D.c5T=new A.p("Start cleaning",null,null,null,null,null)
-D.c5W=new A.p("Let in: guest arrived",null,null,null,null,null)
-D.c6_=new A.p("Money spent",C.dr,null,null,null,null)
-D.c60=new A.p("What was sold (optional, helps to see best sellers)",C.aH,null,null,null,null)
-D.c67=new A.p("N$ 1,150 typed = guest pays N$ 1,150 (N$ 1,000 + N$ 150 VAT)",null,null,null,null,null)
-D.c6e=new A.p("Green = money in \xb7 red = money out (expenses and repairs). Tap a month for the details.",C.dI,null,null,null,null)
-D.c6v=new A.p("Reservation rules",null,null,null,null,null)
-D.c6y=new A.p("Subscription & invoices",null,null,null,null,null)
-D.c6I=new A.p("Ask for a longer free trial",C.bO,null,null,null,null)
-D.c6L=new A.p("Send proof",null,null,null,null,null)
-D.c6M=new A.p("Your shop, bar and kitchen list. Guests see it on your page and order from their room. The store room counts what you have: add stock when it comes in; sales and orders take it out.",C.a9,null,null,null,null)
-D.c6P=new A.p("NamStay shows the screens that fit your size.",C.a9,null,null,null,null)
-D.c6R=new A.p("Proofs of payment",null,null,null,null,null)
-D.c6V=new A.p("Payment reference",null,null,null,null,null)
-D.c72=new A.p("Count",null,null,null,null,null)
-D.c74=new A.p("Some are damaged, expired or missing",null,null,null,null,null)
-D.c77=new A.p("Tap from your shop list (takes it from the stock):",C.at,null,null,null,null)
-D.c7b=new A.p("Void",null,null,null,null,null)
-D.c7f=new A.p("Pay and upload proof",null,null,null,null,null)
-D.c7h=new A.p("Choose your package: Small, Medium or Big",C.a3,null,null,null,null)
-D.c7k=new A.p("Choose",null,null,null,null,null)
-D.c7u=new A.p("Guest book",null,null,null,null,null)
-D.c7z=new A.p("Note / discount",null,null,null,null,null)
-D.c7H=new A.p("Save sale",null,null,null,null,null)
-D.c7I=new A.p("It stays in the books, marked as voided, for the auditor.",null,null,null,null,null)
-D.c7L=new A.p("Sale",null,null,null,null,null)
-D.c7M=new A.p("Open board",null,null,null,null,null)
-D.c7Q=new A.p("Export for accountant",null,null,null,null,null)
-D.c7U=new A.p("Send request",null,null,null,null,null)
-D.c7Z=new A.p("Guests can book in from",null,null,null,null,null)
-D.c89=new A.p("Guests must book out by",null,null,null,null,null)
-D.c8b=new A.p("Repairs list (what to fix, by when)",null,null,null,null,null)
-D.c8h=new A.p("Choose dates",C.a3,null,null,null,null)
-D.c8k=new A.p("Guest must answer",null,null,null,null,null)
-D.c8s=new A.p("Delete",null,null,null,null,null)
-D.c8t=new A.p("Request a change or removal",null,null,null,null,null)
-D.c8w=new A.p("Tap to see who owes and send a reminder",null,null,null,null,null)
-D.c8y=new A.p("Pay the amount owed and upload the proof above. It is used for the oldest invoice first.",C.at,null,null,null,null)
-D.c8z=new A.p("Subscription not paid",C.dq,null,null,null,null)
-D.c8D=new A.p("Rooms that owe money",null,null,null,null,null)
-D.c8I=new A.p("Note and discount",null,null,null,null,null)
-D.c8Q=new A.p("Being fixed: close room for repair",null,null,null,null,null)
-D.c8Y=new A.p("Tap a box to see the guests.",C.at,null,null,null,null)
-D.c8Z=new A.p("Invoice settings",null,null,null,null,null)
-D.c92=new A.p("Money received",G.AG,null,null,null,null)
-D.c93=new A.p("What must be fixed?",null,null,null,null,null)
-D.c9d=new A.p("Best sellers (shop, bar, orders)",C.a3,null,null,null,null)
-D.c9e=new A.p("Guest list",null,null,null,null,null)
-D.c9g=new A.p("Paid in full",null,null,null,null,null)
-D.c9j=new A.p("Download as PDF",null,null,null,null,null)
+D.c0O=new A.p("Did the guest pay?",D.cfz,null,null,null,null)
+D.c0P=new A.p("Stock not counted",C.da,null,null,null,null)
+D.c0R=new A.p("(example for a N$ 1,000 stay starting in 2 days)",C.dI,null,null,null,null)
+D.c1f=new A.p("Guest data",C.a3,null,null,null,null)
+D.c1k=new A.p("Count stock in the store room",C.aH,null,null,null,null)
+D.c1n=new A.p("Ask only what you need. Answers are seen by your front desk only, never by cleaners, kitchen or security, and are deleted 24 months after the stay. Guests see this notice when they fill in the form.",null,null,null,null,null)
+D.c1p=new A.p("Where the money is",C.bM,null,null,null,null)
+D.c1w=new A.p("All years",null,null,null,null,null)
+D.c1A=new A.p("Shop, bar, meals, laundry\u2026 also for people who are not staying.",C.a9,null,null,null,null)
+D.c1E=new A.p("Guests always see the full price with VAT, as the law asks.",C.at,null,null,null,null)
+D.c1V=new A.p("I counted the shelf",null,null,null,null,null)
+D.c1W=new A.p("Show all",null,null,null,null,null)
+D.c23=new A.p("Nights",C.aH,null,null,null,null)
+D.c26=new A.p("Check-in form",null,null,null,null,null)
+D.c28=new A.p("Send reminder",null,null,null,null,null)
+D.c2a=new A.p("Money in and out",null,null,null,null,null)
+D.c2j=new A.p("Give these to your accountant to match with your Sage, Pastel or Odoo accounts",null,null,null,null,null)
+D.c2m=new A.p("Pay NamCheckin into this account",C.bM,null,null,null,null)
+D.c2t=new A.p("How it works: the month you open your account is free. The next month you use NamCheckin and pay on its last day. If it is not paid, the account is blocked on the 1st until a payment is confirmed.",C.at,null,null,null,null)
+D.c2w=new A.p("No questions yet. Start with the usual ones:",C.aH,null,null,null,null)
+D.c2z=new A.p("Every item that came into or left the store room, who did it and when. Kept for good.",C.a9,null,null,null,null)
+D.c31=new A.p("Shop & stock",null,null,null,null,null)
+D.c32=new A.p("Money spent",null,null,null,null,null)
+D.c33=new A.p("Where the money comes from",C.lh,null,null,null,null)
+D.c38=new A.p("Only pay into this account. NamCheckin never asks you to pay into a different account by phone or WhatsApp.",C.AH,null,null,null,null)
+D.ZG=new A.p("Occupied: guest is here now (walk-in)",null,null,null,null,null)
+D.c3e=new A.p("Shop and sales",null,null,null,null,null)
+D.c3k=new A.p("On the NamCheckin unpaid list: ask for payment first.",C.dq,null,null,null,null)
+D.c3n=new A.p("Prices INCLUDE 15% VAT",null,null,null,null,null)
+D.c3w=new A.p("Paid by",C.aH,null,null,null,null)
+D.c3x=new A.p("Close for repair (guests cannot book it)",null,null,null,null,null)
+D.c3A=new A.p("N$ 1,000 typed = guest pays N$ 1,150",null,null,null,null,null)
+D.c3E=new A.p("Paid part",null,null,null,null,null)
+D.c3I=new A.p("Months with no money",null,null,null,null,null)
+D.c3N=new A.p("Start cleaning now",null,null,null,null,null)
+D.c3W=new A.p("All orders",null,null,null,null,null)
+D.c4_=new A.p("Guests see In stock or Out of stock. Every sale and order takes it from the stock.",null,null,null,null,null)
+D.c40=new A.p("Payments received (Excel)",null,null,null,null,null)
+D.c46=new A.p("Bank details",null,null,null,null,null)
+D.c48=new A.p("Tell the guest why:",null,null,null,null,null)
+D.c4e=new A.p("These details are printed on the invoices guests download.",C.a9,null,null,null,null)
+D.c4h=new A.p("Order paid",null,null,null,null,null)
+D.c4i=new A.p("Money flow",C.bM,null,null,null,null)
+D.c4l=new A.p("Accept payment",null,null,null,null,null)
+D.c4m=new A.p("Size of your guesthouse",C.dr,null,null,null,null)
+D.c4z=new A.p("Tell the guest",null,null,null,null,null)
+D.ZM=new A.p("Paid",null,null,null,null,null)
+D.c4W=new A.p("Use this package",null,null,null,null,null)
+D.c4X=new A.p("Give more time to pay for advance reservations",C.aH,null,null,null,null)
+D.c4Z=new A.p("Add a question",null,null,null,null,null)
+D.c51=new A.p("Shifts, tasks, leave and holidays",null,null,null,null,null)
+D.c5g=new A.p("Download a spreadsheet for your accountant. It opens in Excel and can be imported into Sage, Pastel, Xero or Odoo.",C.a9,null,null,null,null)
+D.c5l=new A.p("New sale",null,null,null,null,null)
+D.c5s=new A.p("Register",null,null,null,null,null)
+D.c5A=new A.p("See every payment, sale and expense between any two dates",null,null,null,null,null)
+D.c5B=new A.p('Nothing yet. Tap "Money spent" to add furniture, building work, salaries\u2026',C.a9,null,null,null,null)
+D.c5C=new A.p("Done, room is clean",null,null,null,null,null)
+D.c5H=new A.p("Start cleaning",null,null,null,null,null)
+D.c5K=new A.p("Let in: guest arrived",null,null,null,null,null)
+D.c5O=new A.p("Money spent",C.dr,null,null,null,null)
+D.c5P=new A.p("What was sold (optional, helps to see best sellers)",C.aH,null,null,null,null)
+D.c5W=new A.p("N$ 1,150 typed = guest pays N$ 1,150 (N$ 1,000 + N$ 150 VAT)",null,null,null,null,null)
+D.c61=new A.p("Green = money in \xb7 red = money out (expenses and repairs). Tap a month for the details.",C.dI,null,null,null,null)
+D.c6l=new A.p("Reservation rules",null,null,null,null,null)
+D.c6o=new A.p("Subscription & invoices",null,null,null,null,null)
+D.c6A=new A.p("Ask for a longer free trial",C.bO,null,null,null,null)
+D.c6D=new A.p("Send proof",null,null,null,null,null)
+D.c6F=new A.p("Your shop, bar and kitchen list. Guests see it on your page and order from their room. The store room counts what you have: add stock when it comes in; sales and orders take it out.",C.a9,null,null,null,null)
+D.c6H=new A.p("Proofs of payment",null,null,null,null,null)
+D.c6J=new A.p("Payment reference",null,null,null,null,null)
+D.c6N=new A.p("Prices EXCLUDE VAT (NamCheckin adds 15%)",null,null,null,null,null)
+D.c6R=new A.p("Count",null,null,null,null,null)
+D.c6T=new A.p("NamCheckin shows the screens that fit your size.",C.a9,null,null,null,null)
+D.c6U=new A.p("Some are damaged, expired or missing",null,null,null,null,null)
+D.c6X=new A.p("Tap from your shop list (takes it from the stock):",C.at,null,null,null,null)
+D.c70=new A.p("Void",null,null,null,null,null)
+D.c74=new A.p("Pay and upload proof",null,null,null,null,null)
+D.c76=new A.p("Choose your package: Small, Medium or Big",C.a3,null,null,null,null)
+D.c7c=new A.p("Choose",null,null,null,null,null)
+D.c7o=new A.p("Guest book",null,null,null,null,null)
+D.c7s=new A.p("Note / discount",null,null,null,null,null)
+D.c7A=new A.p("Save sale",null,null,null,null,null)
+D.c7B=new A.p("It stays in the books, marked as voided, for the auditor.",null,null,null,null,null)
+D.c7E=new A.p("Sale",null,null,null,null,null)
+D.c7F=new A.p("Open board",null,null,null,null,null)
+D.c7L=new A.p("Export for accountant",null,null,null,null,null)
+D.c7P=new A.p("Send request",null,null,null,null,null)
+D.c7U=new A.p("Guests can book in from",null,null,null,null,null)
+D.c84=new A.p("Guests must book out by",null,null,null,null,null)
+D.c87=new A.p("Repairs list (what to fix, by when)",null,null,null,null,null)
+D.c8d=new A.p("Choose dates",C.a3,null,null,null,null)
+D.c8h=new A.p("Guest must answer",null,null,null,null,null)
+D.c8p=new A.p("Delete",null,null,null,null,null)
+D.c8q=new A.p("Request a change or removal",null,null,null,null,null)
+D.c8t=new A.p("Tap to see who owes and send a reminder",null,null,null,null,null)
+D.c8v=new A.p("Pay the amount owed and upload the proof above. It is used for the oldest invoice first.",C.at,null,null,null,null)
+D.c8w=new A.p("Subscription not paid",C.dq,null,null,null,null)
+D.c8B=new A.p("Rooms that owe money",null,null,null,null,null)
+D.c8G=new A.p("Note and discount",null,null,null,null,null)
+D.c8N=new A.p("Being fixed: close room for repair",null,null,null,null,null)
+D.c8U=new A.p("Tap a box to see the guests.",C.at,null,null,null,null)
+D.c8V=new A.p("Invoice settings",null,null,null,null,null)
+D.c8Z=new A.p("Money received",G.AG,null,null,null,null)
+D.c9_=new A.p("What must be fixed?",null,null,null,null,null)
+D.c98=new A.p("Tell the NamCheckin team why, for example: still renovating, opening next month, low season.",C.a9,null,null,null,null)
+D.c9a=new A.p("Best sellers (shop, bar, orders)",C.a3,null,null,null,null)
+D.c9b=new A.p("Guest list",null,null,null,null,null)
+D.c9d=new A.p("Paid in full",null,null,null,null,null)
+D.c9g=new A.p("Download as PDF",null,null,null,null,null)
 D.Ao=new A.p("Not accepted",null,null,null,null,null)
-D.c9o=new A.p("All details",null,null,null,null,null)
-D.ZY=new A.p("Booked / arriving later (phone or walk-in booking)",null,null,null,null,null)
-D.ZZ=new A.p("Add stock",null,null,null,null,null)
-D.c9E=new A.p("Books for the accountant",null,null,null,null,null)
-D.c9F=new A.p("Open the PDF proof",null,null,null,null,null)
-D.c9X=new A.p("New sale",C.bO,null,null,null,null)
-D.c9Y=new A.p("Pay NamStay into this account",C.bM,null,null,null,null)
-D.ca7=new A.p("How do you type your room prices?",C.a3,null,null,null,null)
-D.ca9=new A.p("Guest is here now (book in)",null,null,null,null,null)
-D.cah=new A.p("Void this sale?",null,null,null,null,null)
-D.cai=new A.p("Close room",null,null,null,null,null)
-D.cal=new A.p("Remind to pay",null,null,null,null,null)
-D.cam=new A.p("I have a team invite code",null,null,null,null,null)
-D.a_5=new A.p("Add item",null,null,null,null,null)
-D.a_6=new A.p("My place",null,null,null,null,null)
+D.c9k=new A.p("All details",null,null,null,null,null)
+D.ZZ=new A.p("Booked / arriving later (phone or walk-in booking)",null,null,null,null,null)
+D.a__=new A.p("Add stock",null,null,null,null,null)
+D.c9A=new A.p("Books for the accountant",null,null,null,null,null)
+D.c9B=new A.p("Open the PDF proof",null,null,null,null,null)
+D.c9S=new A.p("New sale",C.bO,null,null,null,null)
+D.ca2=new A.p("How do you type your room prices?",C.a3,null,null,null,null)
+D.ca4=new A.p("Guest is here now (book in)",null,null,null,null,null)
+D.cad=new A.p("Void this sale?",null,null,null,null,null)
+D.cae=new A.p("Close room",null,null,null,null,null)
+D.cag=new A.p("Remind to pay",null,null,null,null,null)
+D.cah=new A.p("I have a team invite code",null,null,null,null,null)
+D.a_6=new A.p("Add item",null,null,null,null,null)
+D.a_7=new A.p("My place",null,null,null,null,null)
 D.ccY=new A.H(!0,C.W,null,null,null,null,12.5,C.br,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.caq=new A.p("See details",D.ccY,null,null,null,null)
-D.cax=new A.p("Being fixed: open repairs (mark fixed)",null,null,null,null,null)
-D.cay=new A.p("Guests with a booking see these details to pay you directly by EFT, with their booking reference.",C.a9,null,null,null,null)
-D.caC=new A.p("Nothing spent yet.",C.a9,null,null,null,null)
-D.caI=new A.p("Tap to pay and upload the proof.",null,null,null,null,null)
+D.cam=new A.p("See details",D.ccY,null,null,null,null)
+D.cav=new A.p("Being fixed: open repairs (mark fixed)",null,null,null,null,null)
+D.caw=new A.p("Guests with a booking see these details to pay you directly by EFT, with their booking reference.",C.a9,null,null,null,null)
+D.caA=new A.p("Nothing spent yet.",C.a9,null,null,null,null)
+D.caD=new A.p("Ask NamCheckin Billing to change or remove",null,null,null,null,null)
+D.caH=new A.p("Tap to pay and upload the proof.",null,null,null,null,null)
+D.caM=new A.p("Type the reference or transaction number on your proof of payment. It helps NamCheckin find your money quickly.",null,null,null,null,null)
 D.caS=new A.p("On the arrival day (Namibian time). After that an unpaid room is released, unless the guest is at the gate.",C.at,null,null,null,null)
-D.caX=new A.p("Account codes used",C.a3,null,null,null,null)
+D.caW=new A.p("Account codes used",C.a3,null,null,null,null)
+D.caY=new A.p("You cannot edit or delete these details. If they are wrong or the account changed, ask NamCheckin Billing.",C.aH,null,null,null,null)
 D.cb_=new A.p("Needs cleaning",null,null,null,null,null)
 D.cb1=new A.p("Check again",null,null,null,null,null)
 D.cb3=new A.p("Check-in and check-out times",null,null,null,null,null)
 D.cbc=new A.p("If the guest pays on arrival, keep the room until",C.a3,null,null,null,null)
 D.cbe=new A.p("All",null,null,null,null,null)
 D.cbg=new A.p("Upload proof of payment",null,null,null,null,null)
-D.c5y=new A.p("Money in",null,null,null,null,null)
-D.cbu=new A.qa(null,D.c5y,null)
-D.c7e=new A.p("Money out",null,null,null,null,null)
-D.cbp=new A.qa(null,D.c7e,null)
+D.c5p=new A.p("Money in",null,null,null,null,null)
+D.cbu=new A.qa(null,D.c5p,null)
+D.c73=new A.p("Money out",null,null,null,null,null)
+D.cbp=new A.qa(null,D.c73,null)
 D.b9D=x([D.cbu,D.cbp],y.p)
 D.cbl=new A.BL(D.b9D,!1,null,null,null,null,null,null,null)
-D.c9V=new A.p("To check",null,null,null,null,null)
-D.cbt=new A.qa(null,D.c9V,null)
-D.c22=new A.p("All (record)",null,null,null,null,null)
-D.cbq=new A.qa(null,D.c22,null)
+D.c9Q=new A.p("To check",null,null,null,null,null)
+D.cbt=new A.qa(null,D.c9Q,null)
+D.c2_=new A.p("All (record)",null,null,null,null,null)
+D.cbq=new A.qa(null,D.c2_,null)
 D.bft=x([D.cbt,D.cbq],y.p)
 D.cbm=new A.BL(D.bft,!1,null,null,null,null,null,null,null)
 D.ccA=new A.H(!0,C.bh,null,null,null,null,14,C.br,null,null,null,null,1.15,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -9509,14 +9509,14 @@ D.ce8=new A.H(!0,null,null,null,null,null,null,C.dj,null,null,null,null,null,nul
 D.cec=new A.H(!0,C.ax,null,null,null,null,null,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cem=new A.H(!0,null,null,null,null,null,11.5,C.br,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ceI=new A.H(!0,null,null,"monospace",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_E=new A.H(!0,C.a_,null,null,null,null,16,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.a_F=new A.H(!0,C.a_,null,null,null,null,16,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.bPk=new E.o6(1,0.3803921568627451,0.3803921568627451,0.3803921568627451)
 D.cf6=new E.m4(!0,D.bPk,null,null,null,null,F.b5,10,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cfc=new A.H(!0,C.aJ,null,null,null,null,11.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cfq=new A.H(!0,C.a_,null,null,null,null,22,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_H=new A.H(!0,C.U,null,null,null,null,22,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.a_I=new A.H(!0,C.U,null,null,null,null,22,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.AN=new E.m4(!0,null,null,null,null,null,F.b5,8.5,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_L=new A.H(!0,C.a_,null,null,null,null,null,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.a_M=new A.H(!0,C.a_,null,null,null,null,null,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cg4=new A.H(!0,C.bh,null,null,null,null,18,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cgq=new A.H(!0,C.U,null,null,null,null,18,C.dj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cgx=new A.H(!0,null,null,null,null,null,24,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -9530,4 +9530,4 @@ return A.E(x,x)}()})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"cA3","bQs",()=>A.kr(0,y.S))
 x($,"cz6","bWx",()=>A.kr(!1,y.y))
 x($,"cy7","bQg",()=>A.kr(null,y.u))})()};
-(a=>{a["MHUJnHLOMzxFThSb35oNF5gPV+o="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WdTQcQEDKAjaomrrVA4sbwbGPz0="]=a.current})($__dart_deferred_initializers__);

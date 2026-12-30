@@ -42,14 +42,14 @@ return A.d(A.K(t,!1).ak(u),$async$Jn)
 case 2:if(v.c!=null)v.C(new B.bbQ(v))
 return A.m(null,w)}})
 return A.n($async$Jn,w)},
-t(d){var x=this,w=null,v=A.bO(w,w,w,w,w,w,w,w,w,C.c2F,w,w),u=A.b([],y.e),t=x.a.d
-if(t!=null)u.push(A.aW(A.aK(!1,w,w,w,!0,w,w,w,!0,w,D.Gt,w,w,w,w,w,w,!1,w,w,w,w,w,A.j(t,w,w,w,w,w,w,w,w),w,C.caP,w,w,w),w,D.ak,w,w))
-u.push(C.bP7)
+t(d){var x=this,w=null,v=A.bO(w,w,w,w,w,w,w,w,w,C.c2D,w,w),u=A.b([],y.e),t=x.a.d
+if(t!=null)u.push(A.aW(A.aK(!1,w,w,w,!0,w,w,w,!0,w,D.Gu,w,w,w,w,w,w,!1,w,w,w,w,w,A.j(t,w,w,w,w,w,w,w,w),w,C.c7J,w,w,w),w,D.ak,w,w))
+u.push(C.bP6)
 t=x.e
 u.push(new E.Eo(x.a.c,x.gaAZ(),!0,t))
 t=x.d
-if(t!=null)u.push(A.fP(D.a1,w,new B.bbT(x,d),w,A.j("Only complete guesthouses are shown to travellers. These reminders help you get your first bookings sooner.",w,w,w,w,w,w,w,w),C.c9W,!t))
-return A.bz(v,w,A.bb(u,w,D.aK,w,D.R,!1),w,w)}}
+if(t!=null)u.push(A.fP(D.a1,w,new B.bbT(x,d),w,A.j("Only complete guesthouses are shown to travellers. These reminders help you get your first bookings sooner.",w,w,w,w,w,w,w,w),C.c9R,!t))
+return A.bA(v,w,A.bb(u,w,D.aK,w,D.R,!1),w,w)}}
 var z=a.updateTypes(["aa<~>(x)","fZ(y)"])
 B.bbV.prototype={
 $1(d){var x=this.a
@@ -101,9 +101,9 @@ x(B.V5,A.Y)
 w(A.h7,[B.bbV,B.bbW,B.bbP,B.bbT])
 w(A.jl,[B.bbU,B.bbQ,B.bbR,B.bbS])})()
 A.kz(b.typeUniverse,JSON.parse('{"v2":{"W":[],"i":[]},"V5":{"Y":["v2"]}}'))
-var y={e:A.a9("F<i>"),p:A.a9("bJ"),b:A.a9("@"),f:A.a9("~")};(function constants(){C.c99=new A.p("Why finish? Travellers only see complete guesthouses. Photos, prices and a phone number give them the confidence to book. It takes about 10 minutes, and you can skip a step and come back later.",D.nt,null,null,null,null)
-C.bP7=new A.J(D.he,C.c99,null)
-C.c2F=new A.p("Finish your guesthouse",null,null,null,null,null)
-C.c9W=new A.p("Remind me every 24 hours until it is finished",null,null,null,null,null)
-C.caP=new A.p("Message from the NamStay team",D.a3,null,null,null,null)})()};
-(a=>{a["uly9sOik4cUX8eoZzA6qj3c9IH8="]=a.current})($__dart_deferred_initializers__);
+var y={e:A.a9("F<i>"),p:A.a9("bJ"),b:A.a9("@"),f:A.a9("~")};(function constants(){C.c95=new A.p("Why finish? Travellers only see complete guesthouses. Photos, prices and a phone number give them the confidence to book. It takes about 10 minutes, and you can skip a step and come back later.",D.nt,null,null,null,null)
+C.bP6=new A.J(D.he,C.c95,null)
+C.c2D=new A.p("Finish your guesthouse",null,null,null,null,null)
+C.c7J=new A.p("Message from the NamCheckin team",D.a3,null,null,null,null)
+C.c9R=new A.p("Remind me every 24 hours until it is finished",null,null,null,null,null)})()};
+(a=>{a["U9mYaDzRnUlwZ1DjraiAMsgv9m8="]=a.current})($__dart_deferred_initializers__);

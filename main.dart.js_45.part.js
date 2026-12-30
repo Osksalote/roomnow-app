@@ -150,7 +150,7 @@ if(w)s.a=new C.mu(v,!1,t)
 else s.a=new C.v0(v,t)}s=A.aL(new C.aCq(s),!1,t,x.z)
 A.K(d,!1).ak(s)},
 t(d){var w=null
-return A.bz(A.bO(A.b([D.ahn],x.p),w,w,w,w,w,w,w,w,D.c73,w,w),w,new A.bj(new C.aCu(this),new C.aCv(this),B.bK,w,x.W),w,w)}}
+return A.bA(A.bO(A.b([D.ahj],x.p),w,w,w,w,w,w,w,w,D.c6S,w,w),w,new A.bj(new C.aCu(this),new C.aCv(this),B.bK,w,x.W),w,w)}}
 C.tT.prototype={
 t(d){var w=null,v=A.b([I.v3(A.j(this.c,w,w,w,w,D.ceQ,w,w,w),B.h4),A.j(this.d,2,w,w,w,B.da,w,w,w)],x.p),u=this.e
 if(u.length!==0)v.push(A.j(u,1,w,w,w,B.dI,w,w,w))
@@ -159,7 +159,7 @@ C.v0.prototype={
 E4(d,e){var w=null,v=A.cJ(A.j(d,w,w,w,w,w,w,w,w),w,130),u=e==null,t=u?w:B.n.aC(A.ac(e))
 return new A.J(K.oJ,A.ao(A.b([v,new A.tq(t,18,w,w),B.bs,A.j(u?"-":A.f(e),w,w,w,w,B.a3,w,w,w)],x.p),B.B,B.t,B.u,0,w),w)},
 t(d){var w=null
-return A.bz(A.bO(A.b([D.ahj],x.p),w,w,w,w,w,w,w,w,D.c0A,w,w),w,new A.bj(new C.aAb(this),new C.aAc(this),A.b([new A.cc("notifications","user_id",A.dJ())],x.k),w,x.W),w,w)}}
+return A.bA(A.bO(A.b([D.ahg],x.p),w,w,w,w,w,w,w,w,D.c0w,w,w),w,new A.bj(new C.aAb(this),new C.aAc(this),A.b([new A.cc("notifications","user_id",A.dJ())],x.k),w,x.W),w,w)}}
 C.mu.prototype={
 t(d){return new A.bj(new C.aw1(this),new C.aw2(this),A.b([new A.cc("guest_requests","place_id",this.c)],x.k),null,x.w)}}
 var z=a.updateTypes(["l2()","aa<@>()"])
@@ -180,9 +180,9 @@ v=A.aB(w,!0,x.N)
 u=a4.h(0,"occupancy_30")
 if(u==null)u=0
 t=a4.h(0,"town_occupancy_30")
-w=J.e(a4.h(0,d),!0)?B.D5:B.ak
+w=J.e(a4.h(0,d),!0)?B.D6:B.ak
 s=J.e(a4.h(0,d),!0)?B.ma:D.acK
-s=A.bg(s,J.e(a4.h(0,d),!0)?B.Di:B.W,e,32)
+s=A.bg(s,J.e(a4.h(0,d),!0)?B.Dj:B.W,e,32)
 r=A.j(J.e(a4.h(0,d),!0)?"You are on the Recommended list":"Not on the Recommended list yet",e,e,e,e,B.a3,e,e,e)
 w=A.aW(A.aK(!1,e,e,e,!0,e,e,e,!0,e,s,e,e,e,e,e,e,!1,e,e,e,e,e,A.j(J.e(a4.h(0,d),!0)?"Keep rooms clean and answer guests fast to stay there.":"You need "+A.f(a4.h(0,"need_for_recommended"))+" more good rating(s) (4 or 5 stars).",e,e,e,e,e,e,e,e),e,r,e,e,e),e,w,e,e)
 s=a4.h(0,"views_30")
@@ -205,9 +205,9 @@ h=x.p
 h=A.b([w,D.bXD,H.F8(1.35,A.b([new C.tT(s,"travellers looked at your place",r+a0,e),new C.tT(q,"bookings",p+a0,e),new C.tT(o+"%","rooms full",n,e),new C.tT(m,"your average price",l,e),new C.tT(k,"private guest rating",j+" rating(s)",e),new C.tT(i,"service rate","only you see this",e)],h),8,8,170,B.eg,!0),D.bXj],h)
 for(w=this.a,g=0;g<v.length;g=f){f=g+1
 h.push(new A.c2(e,e,e,B.b2,A.aK(!1,e,e,e,!0,e,e,e,!0,e,A.fU(B.W,A.j(""+f,e,e,e,e,D.ceK,e,e,e),14),e,e,e,e,e,new C.aCr(w,a3,v,g),!1,e,e,e,e,e,e,e,A.j(v[g],e,e,e,e,e,e,e,e),e,B.bz,e),e))}h.push(B.S)
-h.push(A.ca(B.xf,D.c5B,new C.aCs(w,a3),e))
+h.push(A.ca(B.xf,D.c6v,new C.aCs(w,a3),e))
 h.push(B.S)
-h.push(D.c4R)
+h.push(D.c4w)
 return A.mV(A.bb(h,e,B.aK,e,B.R,!1),new C.aCt(a5))},
 $S:156}
 C.aCt.prototype={
@@ -253,7 +253,7 @@ n=x.p
 o=A.aW(new A.J(B.ca,A.P(A.b([w,B.S,t,s,r,q,u,B.k3,A.j("Complaints (last 90 days): "+p+o,k,k,k,k,k,k,k,k)],n),B.X,B.t,B.u,0,B.y),k),k,k,k,k)
 p=v.length
 o=A.b([D.bX4,B.ai,o,new A.c7("What guests said ("+p+")",k,k)],n)
-if(p===0)o.push(D.c91)
+if(p===0)o.push(D.c8Y)
 for(w=x.s,m=0;m<p;++m){l=v[m]
 u=l.h(0,j)
 u=J.Ds(u==null?5:u,2)?B.b4:k
@@ -311,7 +311,7 @@ if(w)h.push(new A.br("Today "+A.aE(new A.ai(a4,new C.aw0(r),a3).dz(0,0,new C.avS
 if(s>0)h.push(new A.br("Late "+s,B.a_,B.b4,f))
 h.push(new A.br("Done today "+q,B.U,B.ak,f))
 if(m!=null)h.push(new A.br("Average fix "+A.bMh(m),B.aJ,B.e7,f))
-a3=A.bw(B.ab,h,B.ad,4,6)
+a3=A.bx(B.ab,h,B.ad,4,6)
 o=w?"New":a0
 o=A.m1(o+" ("+v.length+")")
 i=w?"Preparing":a1
@@ -319,12 +319,12 @@ i=A.m1(i+" ("+u.length+")")
 h=w?"Delivered":"Attended"
 p=A.bO(k,f,f,new A.AY(A.P(A.b([new A.J(B.eo,a3,f),A.HE(f,f,!1,f,f,f,f,A.b([o,i,A.m1(h+" ("+t.length+")")],j))],j),B.B,B.t,B.u,0,B.y),D.c_E,f),f,f,f,f,f,p,f,f)
 h=A.b([],j)
-if(!w)h.push(A.aW(new A.J(B.aw,A.P(A.b([D.c2N,A.dj(D.mb,D.c0H,new C.avT(a2,a5),f)],j),B.X,B.t,B.u,0,B.y),f),f,B.ak,D.a9N,f))
+if(!w)h.push(A.aW(new A.J(B.aw,A.P(A.b([D.c2L,A.dj(D.mb,D.c0D,new C.avT(a2,a5),f)],j),B.X,B.t,B.u,0,B.y),f),f,B.ak,D.a9N,f))
 if(v.length===0)h.push(new A.cq(B.kp,w?"No new orders.":"Nothing to attend. Well done!",f,f))
 for(a2=v.length,g=0;g<v.length;v.length===a2||(0,A.G)(v),++g)h.push(new A.J(B.eo,new F.Bb(v[g],a7,f),f))
 a2=A.bb(h,f,B.a1,f,B.R,!1)
 a3=l.$2(u,w?"No orders being prepared.":"Nothing being fixed right now.")
-return A.uP(A.bz(p,f,A.wC(A.b([a2,a3,l.$2(t,w?"No orders delivered in the last 30 days.":"Nothing attended in the last 30 days.")],j)),f,f),0,3)},
+return A.uP(A.bA(p,f,A.wC(A.b([a2,a3,l.$2(t,w?"No orders delivered in the last 30 days.":"Nothing attended in the last 30 days.")],j)),f,f),0,3)},
 $S:992}
 C.avP.prototype={
 $1(d){return this.a.d?J.e(d.h(0,"kind"),"order"):!J.e(d.h(0,"kind"),"order")},
@@ -402,22 +402,22 @@ D.adA=new A.a1(58969,"MaterialIcons",!1)
 D.ag6=new A.a6(D.adA,16,B.a_,null,null)
 D.adB=new A.a1(58972,"MaterialIcons",!1)
 D.agL=new A.a6(D.adB,16,B.U,null,null)
-D.ahj=new A.hx("Guest feedback","What guests said after their stay. Only you see it, not other guests.",null)
-D.ahn=new A.hx("Grow my business","How many people looked at your place and booked, compared with the town. Tips to get more guests.",null)
-D.c11=new A.p("Only you, your manager and the guest see this. Not the public, not other guesthouses.",B.a_x,null,null,null,null)
-D.abB=new A.cH(1,B.aU,D.c11,null)
-D.bk1=w([B.G7,B.cv,D.abB],x.p)
+D.ahg=new A.hx("Guest feedback","What guests said after their stay. Only you see it, not other guests.",null)
+D.ahj=new A.hx("Grow my business","How many people looked at your place and booked, compared with the town. Tips to get more guests.",null)
+D.c0Y=new A.p("Only you, your manager and the guest see this. Not the public, not other guesthouses.",B.a_y,null,null,null,null)
+D.abC=new A.cH(1,B.aU,D.c0Y,null)
+D.bk1=w([B.G8,B.cv,D.abC],x.p)
 D.bX4=new A.of(B.bq,B.t,B.u,B.B,null,B.y,null,0,D.bk1,null)
 D.bXj=new A.c7("What to do now",null,null)
 D.bXD=new A.c7("Last 30 days",null,null)
 D.c_E=new A.N(1/0,96)
-D.c0A=new A.p("Guest feedback (private)",null,null,null,null,null)
-D.c0H=new A.p("Open the Repairs list",null,null,null,null,null)
-D.c2N=new A.p("What guests report during their stay: things not working and damage. Orders are on their own list. Answer fast and tell the guest how long it will take. Repairs also go on the Repairs list, where you choose who fixes them and record the cost.",B.hu,null,null,null,null)
-D.c4R=new A.p("Fair for everyone: NamStay changes the order of guesthouses every day, and places with fewer recent bookings are shown first. Good private ratings put you on the Recommended list. Your numbers are private: only you and your manager see them.",B.at,null,null,null,null)
-D.c5B=new A.p("Share my NamStay link",null,null,null,null,null)
-D.c73=new A.p("Grow my business",null,null,null,null,null)
-D.c91=new A.p("No feedback yet. Guests are asked for it when they check out.",B.a9,null,null,null,null)
+D.c0w=new A.p("Guest feedback (private)",null,null,null,null,null)
+D.c0D=new A.p("Open the Repairs list",null,null,null,null,null)
+D.c2L=new A.p("What guests report during their stay: things not working and damage. Orders are on their own list. Answer fast and tell the guest how long it will take. Repairs also go on the Repairs list, where you choose who fixes them and record the cost.",B.hu,null,null,null,null)
+D.c4w=new A.p("Fair for everyone: NamCheckin changes the order of guesthouses every day, and places with fewer recent bookings are shown first. Good private ratings put you on the Recommended list. Your numbers are private: only you and your manager see them.",B.at,null,null,null,null)
+D.c6v=new A.p("Share my NamCheckin link",null,null,null,null,null)
+D.c6S=new A.p("Grow my business",null,null,null,null,null)
+D.c8Y=new A.p("No feedback yet. Guests are asked for it when they check out.",B.a9,null,null,null,null)
 D.ceK=new A.H(!0,B.M,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ceQ=new A.H(!0,B.W,null,null,null,null,24,B.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["YKuKjO76rcgsecK1sZMHPOGUFXk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["erk63RW7rzve6i4lhIyZG9VZsCs="]=a.current})($__dart_deferred_initializers__);

@@ -28,10 +28,10 @@ _.b=e
 _.c=f
 _.d=g},
 cgZ(d){return J.aF(d)},
-cli(){var x,w=A.cY(D.bmQ,y.C,y.o)
-switch(A.bC().a){case 2:x=D.RY
+cli(){var x,w=A.cY(D.bmR,y.C,y.o)
+switch(A.bC().a){case 2:x=D.RZ
 break
-case 4:x=D.RY
+case 4:x=D.RZ
 break
 case 0:x=D.rp
 break
@@ -98,8 +98,8 @@ this.b=e
 this.a=f},
 bPu(d){if(d==null)return"-"
 if(J.e(d.h(0,"plan"),"subscription"))return"Monthly subscription "+(d.h(0,"fee")==null?"":A.aE(d.h(0,"fee")))
-if(d.h(0,"fixed")!=null)return"Commission: "+A.aE(d.h(0,"fixed"))+" per paid stay booked through NamStay"
-return"Commission: "+A.f(d.h(0,"pct"))+"% of the money received for each stay booked through NamStay. No stay or no money: no commission"},
+if(d.h(0,"fixed")!=null)return"Commission: "+A.aE(d.h(0,"fixed"))+" per paid stay booked through NamCheckin"
+return"Commission: "+A.f(d.h(0,"pct"))+"% of the money received for each stay booked through NamCheckin. No stay or no money: no commission"},
 bMZ(d,e,f){return B.cru(d,e,f)},
 cru(d,e,f){var x=0,w=A.o(y.y),v,u,t,s,r,q,p,o
 var $async$bMZ=A.k(function(g,h){if(g===1)return A.l(h,w)
@@ -423,7 +423,7 @@ n=new A.cr(new Float64Array(16))
 n.c3(l)
 n.dB(0,s,0,1)
 l=A.lu(new A.N(x.a,o))
-v=v?C.BK:C.cL
+v=v?C.BL:C.cL
 return A.C3(m,new A.cO(C.hC,m,m,new A.dB(l,new A.cO(v,m,m,A.HR(new B.LC(this.as,new A.r4(!0,new A.ej(new B.bsr(this),m),m),m),m,C.P,m,m),m),m),m),m,n,!0)},
 aj(){var x,w=this
 w.aA()
@@ -557,17 +557,17 @@ return new A.di(new B.bN8(x.a,x.b,x.c,x.d,x.e),null)},
 $S:12}
 B.bN8.prototype={
 $2(d,e){var x,w,v=this,u=null,t=A.aC(d,u,y.w).w,s=v.a,r=s.a,q=r==="commission"?C.ak:u,p=y.N
-q=A.aW(A.w0(u,u,r,new B.bN3(s,e),u,D.c31,D.c5H,"commission",p),u,q,u,u)
+q=A.aW(A.w0(u,u,r,new B.bN3(s,e),u,D.c9W,D.c5v,"commission",p),u,q,u,u)
 x=r==="subscription"?C.ak:u
 w=y.p
-x=A.b([D.c69,C.S,q,A.aW(A.w0(u,u,r,new B.bN4(s,e),u,D.c6J,D.c68,"subscription",p),u,x,u,u),C.S],w)
+x=A.b([D.c2y,C.S,q,A.aW(A.w0(u,u,r,new B.bN4(s,e),u,D.c6B,D.c5X,"subscription",p),u,x,u,u),C.S],w)
 if(s.a==="commission"){r=s.b
-r=A.bw(C.ab,A.b([A.cL(u,D.c8O,u,new B.bN5(s,e),r,u,u),A.cL(u,D.c0y,u,new B.bN6(s,e),!r,u,u)],w),C.ad,0,6)
+r=A.bx(C.ab,A.b([A.cL(u,D.c8L,u,new B.bN5(s,e),r,u,u),A.cL(u,D.c0u,u,new B.bN6(s,e),!r,u,u)],w),C.ad,0,6)
 C.i.H(x,A.b([r,s.b?A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),v.b,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Commission"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,"%",u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,C.b7,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u):A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),v.c,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Per booking"),!0,!0,!1,u,u,u,u,u,"N$ ",u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,C.b7,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u)],w))}else x.push(A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),v.d,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Per month"),!0,!0,!1,u,u,u,u,u,"N$ ",u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,C.b7,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u))
 x.push(A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),v.e,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Message (optional)"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,200,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u))
-x.push(D.c5q)
+x.push(D.c5h)
 x.push(C.S)
-x.push(A.b1(D.c8q,new B.bN7(d),u))
+x.push(A.b1(D.c8n,new B.bN7(d),u))
 return new A.J(new A.ab(20,20,20,t.f.d+20),A.du(A.P(x,C.aa,C.t,C.a4,0,C.y),u,C.A,u,u,u,C.R),u)},
 $S:23}
 B.bN3.prototype={
@@ -629,15 +629,15 @@ u=e.h(0,"bookings")
 if(u==null)u=C.aL
 s=A.aB(u,!0,y.P)
 u=y.p
-r=A.b([D.c0m,C.b_,A.j(e.h(0,g)==null?"Not agreed yet":B.bPu(e),h,h,h,h,C.nt,h,h,h)],u)
+r=A.b([D.c13,C.b_,A.j(e.h(0,g)==null?"Not agreed yet":B.bPu(e),h,h,h,h,C.nt,h,h,h)],u)
 if(e.h(0,g)!=null)r.push(A.j("Agreed "+A.as(e.h(0,g)),h,h,h,h,C.at,h,h,h))
-if(v){if(J.e(x.h(0,"by"),"namstay"))v="NamStay"
+if(v){if(J.e(x.h(0,"by"),"namstay"))v="NamCheckin"
 else{v=x.h(0,"by_name")
 if(v==null)v="The owner"}v=A.b([C.k3,A.j(A.f(v)+" proposes:",h,h,h,h,C.aH,h,h,h),A.j(B.bPu(x),h,h,h,h,C.hv,h,h,h)],u)
 if(x.h(0,"note")!=null)v.push(A.j(x.h(0,"note"),h,h,h,h,C.a9,h,h,h))
 v.push(C.aB)
 if(t){q=i.a
-v.push(A.bw(C.ab,A.b([A.b1(E.np,new B.b1n(q,d),A.cb(C.U,h,h,h,h,h,h)),A.fc(D.c2f,new B.b1o(q,d),h)],u),C.ad,0,8))}else v.push(A.j(i.b?"Waiting for the owner to accept.":"Waiting for NamStay to accept.",h,h,h,h,D.a_t,h,h,h))
+v.push(A.bx(C.ab,A.b([A.b1(E.np,new B.b1n(q,d),A.cb(C.U,h,h,h,h,h,h)),A.fc(D.c2b,new B.b1o(q,d),h)],u),C.ad,0,8))}else v.push(A.j(i.b?"Waiting for the owner to accept.":"Waiting for NamCheckin to accept.",h,h,h,h,D.a_u,h,h,h))
 C.i.H(r,v)}r.push(C.aB)
 v=i.a
 r.push(A.ca(D.af7,A.j(w?"Propose an agreement":"Propose something else",h,h,h,h,h,h,h,h),new B.b1p(v,d,x,e),h))
@@ -650,7 +650,7 @@ v=e.h(0,"due")
 v=A.j("To pay: "+A.aE(v==null?0:v),h,h,h,h,D.cdo,h,h,h)
 q=s.length
 p=e.h(0,"walkins")
-w=A.b([w,v,A.j(""+q+" booking(s) through NamStay \xb7 "+A.f(p==null?0:p)+" walk-in(s) (no commission)",h,h,h,h,C.a9,h,h,h)],u)
+w=A.b([w,v,A.j(""+q+" booking(s) through NamCheckin \xb7 "+A.f(p==null?0:p)+" walk-in(s) (no commission)",h,h,h,h,C.a9,h,h,h)],u)
 for(o=0;o<q;++o){n=s[o]
 v=A.j(A.f(n.h(0,"guest"))+" \xb7 "+A.f(n.h(0,"place")),h,h,h,h,h,h,h,h)
 p=A.f(n.h(0,"ref"))
@@ -720,7 +720,7 @@ $0(){var x=this.a;--x.e
 x.d=new A.bL()},
 $S:0}
 B.b31.prototype={
-$1(d){return new A.ai(D.b6R,new B.b2Y(d),y.U)},
+$1(d){return new A.ai(D.b6T,new B.b2Y(d),y.U)},
 $S:899}
 B.b2Y.prototype={
 $1(d){return C.p.n(d.toLowerCase(),this.a.a.toLowerCase())},
@@ -776,62 +776,62 @@ w(B.b2X,A.a2)})()
 A.kz(b.typeUniverse,JSON.parse('{"Iw":{"a5":[],"i":[]},"Ix":{"W":[],"i":[]},"LB":{"a5":[],"i":[]},"TG":{"Y":["Ix<1>"]},"GK":{"W":[],"i":[]},"uw":{"cf":[]},"uu":{"cf":[]},"us":{"cf":[]},"ut":{"cf":[]},"uv":{"cf":[]},"ux":{"cf":[]},"LC":{"ke":["cN<x>"],"bQ":[],"bu":[],"i":[],"ke.T":"cN<x>"},"JI":{"Y":["GK<1>"]},"ku":{"dY":["1"],"cA":["1"],"cA.T":"1"},"DA":{"W":[],"i":[]},"aci":{"Y":["DA"]}}'))
 var y=(function rtii(){var x=A.a9
 return{O:x("LC"),F:x("LB<h>"),W:x("dY<iS>"),g:x("dY<cf>"),Z:x("iS"),r:x("cI<wy,cf>"),m:x("pj<Y<W>>"),o:x("cf"),p:x("F<i>"),t:x("F<x>"),k:x("F<~(cA<cf>)>"),K:x("bj<u<h,@>?>"),P:x("u<h,@>"),w:x("iE"),j:x("c6<~(cA<cf>)>"),C:x("wy"),N:x("h"),n:x("j8"),e:x("cN<x>"),U:x("ai<h>"),a:x("Im"),i:x("ku<us>"),R:x("ku<ut>"),X:x("ku<uu>"),S:x("ku<uv>"),J:x("ku<uw>"),E:x("ku<ux>"),y:x("L"),z:x("@"),h:x("u<h,@>?"),Y:x("u<@,@>?"),H:x("~")}})();(function constants(){var x=a.makeConstList
-D.Fi=new A.a1(57690,"MaterialIcons",!1)
-D.FD=new A.a1(58504,"MaterialIcons",!1)
-D.Eq=new A.cq(C.fG,"Nothing here.",null,null)
+D.Fj=new A.a1(57690,"MaterialIcons",!1)
+D.FE=new A.a1(58504,"MaterialIcons",!1)
+D.Er=new A.cq(C.fG,"Nothing here.",null,null)
 D.wG=new A.a1(57420,"MaterialIcons",!1)
-D.Fe=new A.a1(57656,"MaterialIcons",!1)
+D.Ff=new A.a1(57656,"MaterialIcons",!1)
 D.wJ=new A.a1(57699,"MaterialIcons",!1)
 D.wR=new A.a1(58149,"MaterialIcons",!1)
-D.Fw=new A.a1(58245,"MaterialIcons",!0)
-D.FW=new A.a6(F.FF,18,null,null,null)
-D.G5=new A.a6(D.Fw,18,null,null,null)
-D.FT=new A.a1(984766,"MaterialIcons",!1)
-D.af7=new A.a6(D.FT,null,null,null,null)
-D.Gc=new A.a6(E.FE,null,C.a_,null,null)
-D.Gk=new A.a6(E.pb,16,null,null,null)
-D.Xv=new A.a_("cash","Cash")
-D.Xw=new A.a_("eft","EFT")
-D.Xt=new A.a_("ewallet","E-wallet")
-D.Xr=new A.a_("week","This week")
+D.Fx=new A.a1(58245,"MaterialIcons",!0)
+D.FX=new A.a6(F.FG,18,null,null,null)
+D.G6=new A.a6(D.Fx,18,null,null,null)
+D.FU=new A.a1(984766,"MaterialIcons",!1)
+D.af7=new A.a6(D.FU,null,null,null,null)
+D.Gd=new A.a6(E.FF,null,C.a_,null,null)
+D.Gl=new A.a6(E.pb,16,null,null,null)
+D.Xw=new A.a_("cash","Cash")
+D.Xx=new A.a_("eft","EFT")
+D.Xu=new A.a_("ewallet","E-wallet")
+D.Xs=new A.a_("week","This week")
 D.zt=new A.a_("month","This month")
-D.b6R=x(["Cheque / current","Savings","Business","Transmission"],A.a9("F<h>"))
-D.Cj=new B.us()
-D.Ck=new B.ut()
-D.RY=new A.cI([C.zY,D.Cj,C.zZ,D.Ck],y.r)
-D.rp=new A.cI([C.bZF,D.Cj,C.bZG,D.Ck],y.r)
+D.b6T=x(["Cheque / current","Savings","Business","Transmission"],A.a9("F<h>"))
+D.Ck=new B.us()
+D.Cl=new B.ut()
+D.RZ=new A.cI([C.zY,D.Ck,C.zZ,D.Cl],y.r)
+D.rp=new A.cI([C.bZF,D.Ck,C.bZG,D.Cl],y.r)
 D.a3W=new B.uw()
 D.a3U=new B.uu()
 D.a3X=new B.ux()
 D.a3V=new B.uv()
-D.bmQ=new A.cI([C.jk,D.a3W,C.jl,D.a3U,C.l8,D.a3X,C.l9,D.a3V],y.r)
+D.bmR=new A.cI([C.jk,D.a3W,C.jl,D.a3U,C.l8,D.a3X,C.l9,D.a3V],y.r)
 D.bOh=new B.aKF(1,"down")
 D.c_I=new A.dh(1/0,0,null,null)
-D.c0m=new A.p("Agreement with NamStay",C.bM,null,null,null,null)
-D.c0y=new A.p("Fixed amount per booking",null,null,null,null,null)
-D.Zs=new A.p("Nothing yet.",C.a9,null,null,null,null)
-D.Zw=new A.p("Remind",null,null,null,null,null)
-D.Zz=new A.p("Choose dates",null,null,null,null,null)
-D.a_t=new A.H(!0,C.ax,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.c2f=new A.p("Decline",null,null,null,null,null)
-D.c31=new A.p("Pay only when NamStay brings a guest: a part of each booking made through the app. No guests from NamStay = nothing to pay. Walk-in guests are free.",null,null,null,null,null)
-D.c5q=new A.p("The other side must accept before it applies.",C.at,null,null,null,null)
-D.c5H=new A.p("Commission (recommended)",C.a3,null,null,null,null)
-D.c68=new A.p("Monthly subscription",C.a3,null,null,null,null)
-D.c69=new A.p("Agreement with NamStay",C.dr,null,null,null,null)
-D.c6J=new A.p("The same agreed amount every month, however many guests come.",null,null,null,null,null)
-D.c8q=new A.p("Send proposal",null,null,null,null,null)
-D.ZX=new A.p("See proof",null,null,null,null,null)
-D.c8O=new A.p("Percentage of the booking",null,null,null,null,null)
+D.c0u=new A.p("Fixed amount per booking",null,null,null,null,null)
+D.Zt=new A.p("Nothing yet.",C.a9,null,null,null,null)
+D.c13=new A.p("Agreement with NamCheckin",C.bM,null,null,null,null)
+D.Zx=new A.p("Remind",null,null,null,null,null)
+D.ZA=new A.p("Choose dates",null,null,null,null,null)
+D.a_u=new A.H(!0,C.ax,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.c2b=new A.p("Decline",null,null,null,null,null)
 D.AG=new A.H(!0,C.bx,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_7=new A.p("Not received",null,null,null,null,null)
+D.c2y=new A.p("Agreement with NamCheckin",C.dr,null,null,null,null)
+D.c5h=new A.p("The other side must accept before it applies.",C.at,null,null,null,null)
+D.c5v=new A.p("Commission (recommended)",C.a3,null,null,null,null)
+D.c5X=new A.p("Monthly subscription",C.a3,null,null,null,null)
+D.c6B=new A.p("The same agreed amount every month, however many guests come.",null,null,null,null,null)
+D.c8n=new A.p("Send proposal",null,null,null,null,null)
+D.ZY=new A.p("See proof",null,null,null,null,null)
+D.c8L=new A.p("Percentage of the booking",null,null,null,null,null)
+D.c9W=new A.p("Pay only when NamCheckin brings a guest: a part of each booking made through the app. No guests from NamCheckin = nothing to pay. Walk-in guests are free.",null,null,null,null,null)
+D.a_8=new A.p("Not received",null,null,null,null,null)
 D.cdo=new A.H(!0,C.W,null,null,null,null,22,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_z=new A.H(!0,C.M,null,null,null,null,32,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.a_B=new A.H(!0,null,null,null,null,null,12.5,C.br,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.a_A=new A.H(!0,C.M,null,null,null,null,32,C.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.a_C=new A.H(!0,null,null,null,null,null,12.5,C.br,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ciq=A.bD("ut")
 D.cir=A.bD("uu")
 D.ciJ=A.bD("ux")
 D.cjn=A.bD("us")
 D.cjp=A.bD("uw")
 D.cju=A.bD("uv")})()};
-(a=>{a["lrZJFNPjbJjTa34YPv39sSQ0TsA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["jZiJg6/v0WLeHcbsSFwYcKWmChY="]=a.current})($__dart_deferred_initializers__);

@@ -618,7 +618,7 @@ case"year":return new A.a_(A.aw(A.aj(s)-x,1,1,0,0,0,0),A.aw(A.aj(s)-this.e,12,31
 default:u=s.df(0-A.ed(x,0,0,0).a)
 return new A.a_(u,u)}},
 t(d){var x=this,w=null,v=x.gaMV()
-return A.bz(A.bO(D.b3p,w,w,w,w,w,w,w,w,D.caN,w,w),w,new A.bj(new B.buL(x,v),new B.buM(x,v),C.bK,new A.dk(x.d+x.e,y.O),y.W),w,w)}}
+return A.bA(A.bO(D.b3t,w,w,w,w,w,w,w,w,D.caO,w,w),w,new A.bj(new B.buL(x,v),new B.buM(x,v),C.bK,new A.dk(x.d+x.e,y.O),y.W),w,w)}}
 B.pO.prototype={
 S(){return new B.WH(A.b([],y.X))}}
 B.WH.prototype={
@@ -664,16 +664,16 @@ break A}if("guest_requests"===d||"ratings"===d||"booking_messages"===d){x=C.pl
 break A}if("shifts"===d||"staff_tasks"===d||"leave_requests"===d||"place_staff"===d){x=C.fF
 break A}x=H.hi
 break A}return x},
-t(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m="detail",l=A.bO(D.b1n,n,n,n,n,n,n,n,n,D.c3p,n,n),k=A.bg(C.fc,n,n,n)
+t(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m="detail",l=A.bO(D.b1p,n,n,n,n,n,n,n,n,D.c3l,n,n),k=A.bg(C.fc,n,n,n)
 k=A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),n,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Search: guest, booking ref, employee, room"),n,n,n,n,n,n,n,n,n,!0,!0,!1,n,k,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,new B.bp3(o),n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n)
 x=y.p
 w=A.b([],x)
 for(v=D.bmq.gct(),v=v.gO(v);v.p();){u=v.gF()
-w.push(A.cL(n,A.j(u.b,n,n,n,n,n,n,n,n),n,new B.bp4(o,u),o.d==u.a,n,n))}k=A.b([k,C.S,A.bw(C.ab,w,C.ad,6,6),C.S],x)
+w.push(A.cL(n,A.j(u.b,n,n,n,n,n,n,n,n),n,new B.bp4(o,u),o.d==u.a,n,n))}k=A.b([k,C.S,A.bx(C.ab,w,C.ad,6,6),C.S],x)
 x=o.x
 if(x!=null)k.push(new A.cq(C.eO,A.fe(x),n,n))
 x=o.f
-if(x.length===0&&!o.r&&o.x==null)k.push(F.Ep)
+if(x.length===0&&!o.r&&o.x==null)k.push(F.Eq)
 for(w=x.length,t=0;t<x.length;x.length===w||(0,A.G)(x),++t){s=x[t]
 v=s.h(0,"kind")
 v=o.aO5(v==null?"":v)
@@ -690,8 +690,8 @@ r=A.j(C.i.aK(p,"\n"),n,n,n,n,n,n,n,n)
 q=s.h(0,m)
 p=s.h(0,"changes")==null||!J.e(s.h(0,"action"),"update")?n:new B.bp5(d,s)
 k.push(new A.c2(n,n,n,C.eI,A.aK(!1,n,n,n,!0,n,n,n,!0,q!=null,v,n,n,n,n,n,p,!1,n,n,n,n,n,r,n,u,n,n,n),n))}if(o.r)k.push(C.rE)
-if(o.w&&x.length!==0&&!o.r)k.push(A.b0(F.a_4,n,n,o.gaO6(),n,n))
-return A.bz(l,n,A.bb(k,n,C.aw,n,C.R,!1),n,n)}}
+if(o.w&&x.length!==0&&!o.r)k.push(A.b0(F.a_5,n,n,o.gaO6(),n,n))
+return A.bA(l,n,A.bb(k,n,C.aw,n,C.R,!1),n,n)}}
 B.HJ.prototype={
 vK(d,e){return this.aPE(d,e)},
 aPE(d,e){var x=0,w=A.o(y.H),v,u=this,t,s
@@ -712,11 +712,11 @@ case 6:if(g)u.e.$0()
 case 1:return A.m(v,w)}})
 return A.n($async$vK,w)},
 t(d){var x,w,v,u,t,s=this,r="status",q=null,p="assigned_by",o="response_min",n="total_min",m="entered_by",l="done_note",k=s.c,j=J.e(k.h(0,r),"open")||J.e(k.h(0,r),"working"),i=J.e(k.h(0,"late"),!0),h=j&&i?C.b4:q,g=A.aR(A.j(k.h(0,"title"),q,q,q,q,C.ez,q,q,q),1)
-switch(k.h(0,r)){case"open":x=D.bS6
+switch(k.h(0,r)){case"open":x=D.bS5
 break
-case"working":x=D.bRU
+case"working":x=D.bRT
 break
-case"done":x=C.Wx
+case"done":x=C.Wy
 break
 default:x=C.kX
 break}w=y.p
@@ -741,10 +741,10 @@ g=C.i.aK(g," \xb7 ")
 x.push(A.j(g,q,q,q,q,A.cF(q,q,i?C.a_:C.W,q,q,q,q,q,q,q,q,12,q,q,C.br,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
 if(k.h(0,l)!=null)x.push(A.j("Note: "+A.f(k.h(0,l)),q,q,q,q,C.AM,q,q,q))
 if(j){g=A.b([],w)
-if(J.e(k.h(0,r),"open"))g.push(A.fc(D.ZN,new B.aXR(s,d),q))
+if(J.e(k.h(0,r),"open"))g.push(A.fc(D.ZO,new B.aXR(s,d),q))
 g.push(A.b1(L.no,new B.aXS(s,d),A.cb(C.U,q,q,q,q,q,q)))
-if(v)g.push(A.b0(D.c5Q,q,q,new B.aXT(s,d),q,A.la(q,q,q,q,q,q,q,q,q,C.a_,q,q,q,q,q,q,q,q,q,q)))
-x.push(A.bw(C.ab,g,C.ad,0,8))}return A.aW(new A.J(C.aw,A.P(x,C.aa,C.t,C.u,0,C.y),q),q,h,C.b2,q)}}
+if(v)g.push(A.b0(D.c5D,q,q,new B.aXT(s,d),q,A.la(q,q,q,q,q,q,q,q,q,C.a_,q,q,q,q,q,q,q,q,q,q)))
+x.push(A.bx(C.ab,g,C.ad,0,8))}return A.aW(new A.J(C.aw,A.P(x,C.aa,C.t,C.u,0,C.y),q),q,h,C.b2,q)}}
 B.qe.prototype={
 S(){return new B.YA(A.aj(new A.am(Date.now(),0,!1)),new A.bL())}}
 B.YA.prototype={
@@ -931,7 +931,7 @@ B.qf.prototype={
 S(){return new B.alL(new A.bL())}}
 B.alL.prototype={
 abT(){return this.C(new B.bBE(this))},
-a7U(d){return"Hello "+A.f(d.h(0,"name"))+", you are invited to work at "+this.a.d+" on NamStay.\n1. Open the NamStay app: https://osksalote.github.io/roomnow-app/\n2. Create an account with THIS phone number ("+A.f(d.h(0,"phone"))+')\n3. Go to Me \u2192 "Join a guesthouse team" and type the code: '+A.f(d.h(0,"invite_code"))+"\nAlready using NamStay? Just open the app: the invite is waiting for you under Me."},
+a7U(d){return"Hello "+A.f(d.h(0,"name"))+", you are invited to work at "+this.a.d+" on NamCheckin.\n1. Open the NamCheckin app: https://osksalote.github.io/roomnow-app/\n2. Create an account with THIS phone number ("+A.f(d.h(0,"phone"))+')\n3. Go to Me \u2192 "Join a guesthouse team" and type the code: '+A.f(d.h(0,"invite_code"))+"\nAlready using NamCheckin? Just open the app: the invite is waiting for you under Me."},
 vL(d){return this.aA3(d)},
 aQZ(){return this.vL(null)},
 aA3(d){var x=0,w=A.o(y.H),v,u=this,t,s,r,q,p,o,n,m,l
@@ -954,7 +954,7 @@ l=m?null:d.h(0,"job_title")
 if(l==null)l=""
 q=new A.ad(new A.bh(l,C.aD,C.aq),t)
 l=m?null:d.h(0,"rights")
-if(l==null)l=D.Sl.gcQ()
+if(l==null)l=D.Sm.gcQ()
 p=A.iZ(l,y.N)
 l=u.c
 l.toString
@@ -985,8 +985,8 @@ n=n.c
 if(n!=null&&u.c!=null)A.ns(o,u.a7U(n))
 case 1:return A.m(v,w)}})
 return A.n($async$vL,w)},
-t(d){var x=this,w=null,v=A.bO(w,w,w,w,w,w,w,w,w,D.c0V,w,w),u=A.Ny(w,w,C.mc,D.c5c,new B.bBJ(x)),t=x.d
-return A.bz(v,w,new A.bj(new B.bBK(x),new B.bBL(x,d),A.b([new A.cc("place_staff","place_id",x.a.c)],y.k),t,y.m),w,u)}}
+t(d){var x=this,w=null,v=A.bO(w,w,w,w,w,w,w,w,w,D.c0S,w,w),u=A.Ny(w,w,C.mc,D.c55,new B.bBJ(x)),t=x.d
+return A.bA(v,w,new A.bj(new B.bBK(x),new B.bBL(x,d),A.b([new A.cc("place_staff","place_id",x.a.c)],y.k),t,y.m),w,u)}}
 var z=a.updateTypes(["aa<~>()","aa<~>({reset:L})","pY(y)","pO(y)","qf(y)","dn(h)","dn(C<C<h>>)","C<dn>(ix)"])
 B.buL.prototype={
 $0(){var x=this.b
@@ -1026,7 +1026,7 @@ i=A.ac(b5==null?0:b5)
 h=new B.buO()
 g=new B.buN()
 b5=A.b([],y.i)
-for(f=D.S8.gct(),f=f.gO(f),e=y.n;f.p();){d=f.gF()
+for(f=D.S9.gct(),f=f.gO(f),e=y.n;f.p();){d=f.gF()
 b5.push(new A.e2(d.a,a8,A.j(d.b,a8,a8,a8,a8,a8,a8,a8,a8),e))}f=this.a
 b5=A.q1(!1,new B.buH(f),b5,A.dt([f.d],w),!0,w)
 e=A.cE(a8,a8,a8,F.iT,a8,a8,new B.buI(f),a8,a8,a8,a8,a8)
@@ -1036,7 +1036,7 @@ a1=d.b
 a0=A.aR(A.j(a0.k(0,a1)?A.as(A.aQ(a9).N(a0)):A.as(A.aQ(a9).N(a0))+" \u2013 "+A.as(A.aQ(a9).N(a1)),a8,a8,a8,a8,C.bM,C.aY,a8,a8),1)
 a1=y.p
 a0=A.ao(A.b([e,a0,A.cE(a8,a8,a8,C.bz,a8,a8,f.e===0?a8:new B.buJ(f),a8,a8,a8,a8,a8)],a1),C.B,C.t,C.u,0,a8)
-f=A.cV(C.py,D.ZD,b3?a8:new B.buK(f,b6,b4,d),a8)
+f=A.cV(C.py,D.ZE,b3?a8:new B.buK(f,b6,b4,d),a8)
 e=u.h(0,"new")
 b3=h.$2("New bookings",A.f(e==null?0:e))
 e=u.h(0,"from_app")
@@ -1072,7 +1072,7 @@ a3.push(h.$3$color("Profit",x,b3>=0?C.U:C.a_))
 x=t.h(0,"owing_now")
 a3.push(h.$2("Guests still owe (today)",A.aE(x==null?0:x)))
 b3=t.h(0,b0)
-if(A.ac(b3==null?0:b3)>0)a3.push(h.$2("Commission to NamStay",A.aE(t.h(0,b0))))
+if(A.ac(b3==null?0:b3)>0)a3.push(h.$2("Commission to NamCheckin",A.aE(t.h(0,b0))))
 b3=g.$3("Money",K.wE,a3)
 x=s.h(0,b1)
 x=A.f(x==null?0:x)
@@ -1092,7 +1092,7 @@ e=q.h(0,"cost")
 w=g.$3("Repairs",M.km,A.b([w,v,h.$2("Cost",A.aE(e==null?0:e))],a1))
 v=A.b([],a1)
 e=o.length
-if(e===0)v.push(D.c3b)
+if(e===0)v.push(D.c34)
 for(a6=0;a6<e;++a6){a7=o[a6]
 v.push(h.$2(A.f(a7.h(0,"name")),A.f(a7.h(0,"hours"))+" h \xb7 "+A.f(a7.h(0,"tasks_done"))+" tasks \xb7 "+A.f(a7.h(0,"leave_days"))+" leave"))}return A.bb(A.b([b5,a0,f,C.ar,a4,b3,x,w,g.$3("Team",C.fF,v)],a1),a8,C.aK,a8,C.R,!1)},
 $S:995}
@@ -1138,7 +1138,7 @@ B.buD.prototype={
 $0(){var x=0,w=A.o(y.H),v=this,u,t,s,r
 var $async$$0=A.k(function(d,e){if(d===1)return A.l(e,w)
 for(;;)switch(x){case 0:s=v.a
-r=D.S8.h(0,s.d)
+r=D.S9.h(0,s.d)
 r.toString
 x=2
 return A.d(B.bVg(v.b,r),$async$$0)
@@ -1180,7 +1180,7 @@ for(x=y.f,w=A.cX(x.a(this.a.h(0,"changes")),y.N,y.z),w=new A.dP(w,A.w(w).i("dP<1
 u=v.a
 t=x.a(v.b)
 r.push(u+": "+A.f(t.h(0,"from"))+" \u2192 "+A.f(t.h(0,"to")))}r=A.du(A.j(C.i.aK(r,"\n"),s,s,s,s,s,s,s,s),s,C.A,s,s,s,C.R)
-return A.cg(A.b([A.b0(C.lf,s,s,new B.bp1(d),s,s)],y.p),s,r,s,D.c4A)},
+return A.cg(A.b([A.b0(C.lf,s,s,new B.bp1(d),s,s)],y.p),s,r,s,D.c4t)},
 $S:7}
 B.bp1.prototype={
 $0(){A.K(this.a,!1).U(null)
@@ -1188,7 +1188,7 @@ return null},
 $S:0}
 B.aXP.prototype={
 $1(d){var x=null,w=A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("What did you do? (optional)"),x,x,x,x,x,x,x,x,x,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,2,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.aXN(d),x,x),A.b1(L.no,new B.aXO(d),x)],y.p),x,w,x,D.c3F)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.aXN(d),x,x),A.b1(L.no,new B.aXO(d),x)],y.p),x,w,x,D.c3B)},
 $S:7}
 B.aXN.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -1225,12 +1225,12 @@ for(x=o.c,w=x.length,v=o.a,u=0;u<x.length;x.length===w||(0,A.G)(x),++u){t=x[u]
 s=A.j(t.h(0,"name"),n,n,n,n,n,n,n,n)
 r=v.a
 q=t.h(0,"id")
-j.push(A.cL(n,s,n,new B.bAC(v,e,t),r==null?q==null:r===q,n,n))}j=A.bw(C.ab,j,C.ad,6,6)
+j.push(A.cL(n,s,n,new B.bAC(v,e,t),r==null?q==null:r===q,n,n))}j=A.bx(C.ab,j,C.ad,6,6)
 x=v.b
 w=A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Type of leave"),!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n)
 s=A.b([],y.I)
 for(r=D.hV.gct(),r=r.gO(r),q=y.r;r.p();){p=r.gF()
-s.push(new A.eK(p.a,A.j(p.b,n,n,n,n,n,n,n,n),C.cG,n,q))}return new A.J(new A.ab(20,20,20,m.f.d+20),A.du(A.P(A.b([l,C.S,j,C.S,A.uU(w,x,!1,s,n,new B.bAD(v,e),n,y.N),A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.d,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Days per year"),!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,C.b7,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n),A.fP(C.a1,n,new B.bAE(v,e),n,D.c5X,D.c5K,v.c),A.b1(C.ce,new B.bAF(d),n)],k),C.aa,C.t,C.a4,0,C.y),n,C.A,n,n,n,C.R),n)},
+s.push(new A.eK(p.a,A.j(p.b,n,n,n,n,n,n,n,n),C.cG,n,q))}return new A.J(new A.ab(20,20,20,m.f.d+20),A.du(A.P(A.b([l,C.S,j,C.S,A.uU(w,x,!1,s,n,new B.bAD(v,e),n,y.N),A.ap(n,C.N,!1,n,!0,C.D,n,A.ar(),o.d,n,n,n,n,n,2,A.aq(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.z("Days per year"),!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.A,!0,n,!0,n,!1,n,C.P,n,n,n,n,n,C.b7,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.J,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.I,n,C.O,n,n,n,n),A.fP(C.a1,n,new B.bAE(v,e),n,D.c5L,D.c5y,v.c),A.b1(C.ce,new B.bAF(d),n)],k),C.aa,C.t,C.a4,0,C.y),n,C.A,n,n,n,C.R),n)},
 $S:23}
 B.bAC.prototype={
 $1(d){return this.b.$1(new B.bAB(this.a,this.c))},
@@ -1275,7 +1275,7 @@ for(x=this.b,w=x.length,v=this.a,u=0;u<x.length;x.length===w||(0,A.G)(x),++u){t=
 s=A.j(t.h(0,"name"),o,o,o,o,o,o,o,o)
 r=v.a
 q=t.h(0,"id")
-k.push(A.cL(o,s,o,new B.bAr(v,e,t),r==null?q==null:r===q,o,o))}k=A.bw(C.ab,k,C.ad,6,6)
+k.push(A.cL(o,s,o,new B.bAr(v,e,t),r==null?q==null:r===q,o,o))}k=A.bx(C.ab,k,C.ad,6,6)
 x=v.b
 w=A.aq(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.z("Type of leave"),!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o)
 s=A.b([],y.I)
@@ -1287,7 +1287,7 @@ else{w=w.a
 w=A.as(A.aQ(n).N(w))
 s=v.c.b
 s=w+" \u2013 "+A.as(A.aQ(n).N(s))
-w=s}return new A.J(new A.ab(20,20,20,m.f.d+20),A.du(A.P(A.b([D.c4E,C.S,k,x,C.S,A.ca(D.xj,A.j(w,o,o,o,o,o,o,o,o),new B.bAt(v,d,e),o),A.ap(o,C.N,!1,o,!0,C.D,o,A.ar(),this.c,o,o,o,o,o,2,A.aq(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.z("Reason (optional)"),!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),C.A,!0,o,!0,o,!1,o,C.P,o,o,o,o,o,o,o,500,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.J,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.I,o,C.O,o,o,o,o),A.b1(D.c8A,new B.bAu(d),o)],l),C.aa,C.t,C.a4,0,C.y),o,C.A,o,o,o,C.R),o)},
+w=s}return new A.J(new A.ab(20,20,20,m.f.d+20),A.du(A.P(A.b([D.c4x,C.S,k,x,C.S,A.ca(D.xj,A.j(w,o,o,o,o,o,o,o,o),new B.bAt(v,d,e),o),A.ap(o,C.N,!1,o,!0,C.D,o,A.ar(),this.c,o,o,o,o,o,2,A.aq(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.z("Reason (optional)"),!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),C.A,!0,o,!0,o,!1,o,C.P,o,o,o,o,o,o,o,500,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.J,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.I,o,C.O,o,o,o,o),A.b1(D.c8x,new B.bAu(d),o)],l),C.aa,C.t,C.a4,0,C.y),o,C.A,o,o,o,C.R),o)},
 $S:23}
 B.bAr.prototype={
 $1(d){return this.b.$1(new B.bAq(this.a,this.c))},
@@ -1330,7 +1330,7 @@ $1(d){return new A.di(new B.bAc(this.a,this.b,this.c),null)},
 $S:12}
 B.bAc.prototype={
 $2(d,e){var x=null,w=A.j(A.as(A.aQ("yyyy-MM-dd").N(this.b)),x,x,x,x,x,x,x,x),v=this.a,u=y.p
-v=A.P(A.b([A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.c,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Name, e.g. Independence Day, Easter weekend"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),A.fP(C.a1,x,new B.bA9(v,e),x,D.c4c,D.c12,v.a)],u),C.B,C.t,C.a4,0,C.y)
+v=A.P(A.b([A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.c,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Name, e.g. Independence Day, Easter weekend"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),A.fP(C.a1,x,new B.bA9(v,e),x,D.c47,D.c0Z,v.a)],u),C.B,C.t,C.a4,0,C.y)
 return A.cg(A.b([A.b0(C.aX,x,x,new B.bAa(d),x,x),A.b1(C.ce,new B.bAb(d),x)],u),x,v,x,w)},
 $S:26}
 B.bA9.prototype={
@@ -1374,8 +1374,8 @@ s.push(A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.b,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!
 s.push(A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.c,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Message (optional)"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x))
 s=A.P(s,C.B,C.t,C.a4,0,C.y)
 t=A.b([A.b0(H.nn,x,x,new B.bAf(d),x,x)],t)
-if(v.h(0,w)!=null&&J.e(v.h(0,"status"),"asked"))t.push(A.b0(D.c6A,x,x,new B.bAg(d),x,x))
-t.push(A.b1(C.a_0,new B.bAh(d),x))
+if(v.h(0,w)!=null&&J.e(v.h(0,"status"),"asked"))t.push(A.b0(D.c6q,x,x,new B.bAg(d),x,x))
+t.push(A.b1(C.a_1,new B.bAh(d),x))
 return A.cg(t,x,s,x,u)},
 $S:7}
 B.bAf.prototype={
@@ -1431,7 +1431,7 @@ return A.n($async$$0,w)},
 $S:998}
 B.bBs.prototype={
 $3(e3,e4,e5){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=null,b8="id",b9="tasks",c0="on_shift",c1="name",c2="since",c3="doing_now",c4="tasks_late",c5="last_actions",c6="ended_at",c7="started_at",c8="entered_by",c9="type",d0="from_day",d1="days",d2="leave_sale",d3="asked_nad",d4="offered_nad",d5="status",d6="accepted",d7="locked",d8="remaining",d9="decided_by",e0="hold_hours",e1=e4.a,e2=e1[0]
-if(e2==null)return A.bz(A.bO(b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7),b7,W.vT,b7,b7)
+if(e2==null)return A.bA(A.bO(b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7),b7,W.vT,b7,b7)
 x=e2.h(0,"team")
 if(x==null)x=C.aL
 w=y.P
@@ -1471,7 +1471,7 @@ a0=0
 for(;a0<d;++a0){a1=w[a0]
 f.l(0,a1.h(0,b8),a1)}w=this.a
 d=y.p
-a2=A.bO(A.b([A.cE(b7,b7,b7,D.af9,b7,b7,new B.bBn(w,e3,q),b7,b7,b7,"Reports (PDF)",b7),A.cE(b7,b7,b7,D.xk,b7,b7,new B.bBo(w,e3),b7,b7,b7,"History",b7),D.ahp],d),b7,b7,A.HE(b7,b7,!0,b7,b7,b7,C.tl,A.b([A.m1("Team now ("+t.length+" on shift)"),A.m1("Tasks ("+m.length+")"),A.m1("Leave ("+k.length+")"),D.cbr],d)),b7,b7,b7,b7,b7,D.c4z,b7,b7)
+a2=A.bO(A.b([A.cE(b7,b7,b7,D.af9,b7,b7,new B.bBn(w,e3,q),b7,b7,b7,"Reports (PDF)",b7),A.cE(b7,b7,b7,D.xk,b7,b7,new B.bBo(w,e3),b7,b7,b7,"History",b7),D.ahm],d),b7,b7,A.HE(b7,b7,!0,b7,b7,b7,C.tl,A.b([A.m1("Team now ("+t.length+" on shift)"),A.m1("Tasks ("+m.length+")"),A.m1("Leave ("+k.length+")"),D.cbr],d)),b7,b7,b7,b7,b7,D.c4s,b7,b7)
 a3=t.length
 a4=v.length
 if(e)a5=b7
@@ -1485,14 +1485,14 @@ else{a7=g.h(0,b9)
 a7=a7==null?b7:J.v(a7,"late")}a7=A.f(a7==null?0:a7)
 if(e)e=b7
 else{e=g.h(0,b9)
-e=e==null?b7:J.v(e,"done_today")}x=A.b([R.F8(1.5,A.b([new B.tJ(""+a3+" / "+a4,"On shift now",C.U,b7),new B.tJ(a5,"Tasks to do",C.ax,b7),new B.tJ(a6,"Being done",C.W,b7),new B.tJ(a7,"Late tasks",C.a_,b7),new B.tJ(A.f(e==null?0:e),"Done today",C.U,b7),new B.tJ(""+new A.ai(v,new B.bB_(),x).gv(0),"On leave today",C.bh,b7)],d),8,8,160,C.eg,!0),C.aB,A.j(D.S0.h(0,r).a,b7,b7,b7,b7,C.at,b7,b7,b7),new A.c7("Team ("+v.length+")",b7,b7)],d)
-if(v.length===0)x.push(A.aW(new A.J(C.J,A.P(A.b([D.afK,C.S,D.cb2,D.c6T,C.ai,A.cV(C.mc,D.c2Y,new B.bB0(w,e3,q,e5),b7)],d),C.B,C.t,C.u,0,C.y),b7),b7,b7,b7,b7))
+e=e==null?b7:J.v(e,"done_today")}x=A.b([R.F8(1.5,A.b([new B.tJ(""+a3+" / "+a4,"On shift now",C.U,b7),new B.tJ(a5,"Tasks to do",C.ax,b7),new B.tJ(a6,"Being done",C.W,b7),new B.tJ(a7,"Late tasks",C.a_,b7),new B.tJ(A.f(e==null?0:e),"Done today",C.U,b7),new B.tJ(""+new A.ai(v,new B.bB_(),x).gv(0),"On leave today",C.bh,b7)],d),8,8,160,C.eg,!0),C.aB,A.j(D.S1.h(0,r).a,b7,b7,b7,b7,C.at,b7,b7,b7),new A.c7("Team ("+v.length+")",b7,b7)],d)
+if(v.length===0)x.push(A.aW(new A.J(C.J,A.P(A.b([D.afK,C.S,D.cb2,D.c4H,C.ai,A.cV(C.mc,D.c2V,new B.bB0(w,e3,q,e5),b7)],d),C.B,C.t,C.u,0,C.y),b7),b7,b7,b7,b7))
 for(e=v.length,a0=0;a0<v.length;v.length===e||(0,A.G)(v),++a0){a8=v[a0]
 a3=J.e(a8.h(0,c0),!0)?C.ak:b7
 a4=A.b([new A.cH(1,C.aU,A.j(a8.h(0,c1),b7,b7,b7,b7,C.a3,b7,b7,b7),b7)],d)
-if(J.e(a8.h(0,"on_leave"),!0))a4.push(D.bRX)
+if(J.e(a8.h(0,"on_leave"),!0))a4.push(D.bRW)
 if(J.e(a8.h(0,c0),!0))a4.push(D.bSu)
-else a4.push(D.bSl)
+else a4.push(D.bSk)
 a4=A.ao(a4,C.B,C.t,C.u,0,b7)
 a5=a8.h(0,"job_title")
 if(a5==null)a5=J.e(a8.h(0,"is_manager"),!0)?"Manager":"Receptionist"
@@ -1517,10 +1517,10 @@ if(A.aB(a5==null?C.aL:a5,!0,o).length!==0){a5=A.T(e3).aVW(C.au)
 a6=A.b([],d)
 for(a7=A.aB(f.h(0,a8.h(0,b8)).h(0,c5),!0,o),a9=a7.length,b1=0;b1<a9;++b1){b2=a7[b1]
 b3=J.aJ(b2)
-a6.push(new A.cO(C.bV,b7,b7,A.j(A.ci(b3.h(b2,"at"))+" \xb7 "+A.f(b3.h(b2,"summary")),b7,b7,b7,b7,C.da,b7,b7,b7),b7))}a4.push(new A.tx(a5,A.azG(a6,b7,!0,b7,b7,b7,b7,C.a1,D.c9u),b7))}a5=A.b([],d)
-if(!J.e(a8.h(0,c0),!0))a5.push(A.dj(D.agd,D.c5h,new B.bB1(e3,a8,e5),b7))
-else a5.push(A.dj(D.aev,D.c7d,new B.bB2(e3,a8,e5),b7))
-a5.push(A.dj(X.Gq,V.a_9,new B.bB3(w,e3,e5),b7))
+a6.push(new A.cO(C.bV,b7,b7,A.j(A.ci(b3.h(b2,"at"))+" \xb7 "+A.f(b3.h(b2,"summary")),b7,b7,b7,b7,C.da,b7,b7,b7),b7))}a4.push(new A.tx(a5,A.azG(a6,b7,!0,b7,b7,b7,b7,C.a1,D.c9r),b7))}a5=A.b([],d)
+if(!J.e(a8.h(0,c0),!0))a5.push(A.dj(D.agd,D.c59,new B.bB1(e3,a8,e5),b7))
+else a5.push(A.dj(D.aev,D.c72,new B.bB2(e3,a8,e5),b7))
+a5.push(A.dj(X.Gr,V.a_a,new B.bB3(w,e3,e5),b7))
 if(a8.h(0,"phone")!=null)a5.push(A.dj(U.fH,C.e0,new B.bB4(a8),b7))
 a4.push(new A.hf(C.ab,4,0,C.ad,a5,b7))
 x.push(new A.c2(a3,b7,b7,C.eI,new A.J(C.e9,A.P(a4,C.X,C.t,C.u,0,C.y),b7),b7))}o=u.length
@@ -1540,8 +1540,8 @@ a3=a3==null?new A.am(Date.now(),0,!1):A.bM(a3)
 a4=A.bM(a4)
 a8=C.o.aL(a3.b-a4.b+1000*(a3.a-a4.a),6e7)
 x.push(A.aK(!1,C.a1,!0,b7,!0,b7,b7,b7,!0,b7,f,b7,b7,b7,b7,b7,b7,!1,b7,b7,b7,b7,b7,a5,b7,e,b7,A.j(""+C.o.aL(a8,60)+" h "+C.o.aP(a8,60)+" min",b7,b7,b7,b7,b7,b7,b7,b7),b7))}x=A.bb(x,b7,C.aK,b7,C.R,!1)
-o=A.bb(A.b([A.cV(D.afe,D.c1z,new B.bB5(w,e3,e5),b7),C.aB,D.c59,A.rA(new B.bB6(m,e5,h,l))],d),b7,C.aK,b7,C.R,!1)
-f=A.b([A.ao(A.b([A.cE(b7,b7,b7,F.iT,b7,b7,new B.bB7(w),b7,b7,b7,b7,b7),A.j(""+w.d,b7,b7,b7,b7,C.cK,b7,b7,b7),A.cE(b7,b7,b7,C.bz,b7,b7,new B.bB9(w),b7,b7,b7,b7,b7),C.eX],d),C.B,C.t,C.u,0,b7),A.bw(C.ab,A.b([A.cV(D.G6,D.c5_,new B.bBa(w,v),b7),A.ca(C.Ge,D.c75,new B.bBb(w,v),b7),A.ca(D.ag7,D.cb9,w.gauw(),b7)],d),C.ad,8,8)],d)
+o=A.bb(A.b([A.cV(D.afe,D.c1y,new B.bB5(w,e3,e5),b7),C.aB,D.c52,A.rA(new B.bB6(m,e5,h,l))],d),b7,C.aK,b7,C.R,!1)
+f=A.b([A.ao(A.b([A.cE(b7,b7,b7,F.iT,b7,b7,new B.bB7(w),b7,b7,b7,b7,b7),A.j(""+w.d,b7,b7,b7,b7,C.cK,b7,b7,b7),A.cE(b7,b7,b7,C.bz,b7,b7,new B.bB9(w),b7,b7,b7,b7,b7),C.eX],d),C.B,C.t,C.u,0,b7),A.bx(C.ab,A.b([A.cV(D.G7,D.c4T,new B.bBa(w,v),b7),A.ca(C.Gf,D.c6V,new B.bBb(w,v),b7),A.ca(D.ag7,D.cb9,w.gauw(),b7)],d),C.ad,8,8)],d)
 e=k.length
 if(e!==0){e=A.b([new A.c7("Asked, waiting for you ("+e+")",b7,b7)],d)
 for(a3=k.length,a0=0;a0<k.length;k.length===a3||(0,A.G)(k),++a0){b5=k[a0]
@@ -1549,7 +1549,7 @@ a4=A.f(b5.h(0,c1))
 a5=D.hV.h(0,b5.h(0,c9))
 a4=A.b([A.j(a4+" \xb7 "+A.f(a5==null?b5.h(0,c9):a5),b7,b7,b7,b7,C.a3,b7,b7,b7),A.j(A.as(b5.h(0,d0))+" \u2013 "+A.as(b5.h(0,"to_day"))+" \xb7 "+A.f(b5.h(0,d1))+" day(s)",b7,b7,b7,b7,b7,b7,b7,b7)],d)
 if(b5.h(0,"reason")!=null)a4.push(A.j("Reason: "+A.f(b5.h(0,"reason")),b7,b7,b7,b7,C.a9,b7,b7,b7))
-a4.push(new A.hf(C.ab,8,0,C.ad,A.b([A.b1(D.c6U,new B.bBc(w,b5),A.cb(C.U,b7,b7,b7,b7,b7,b7)),A.fc(D.c7W,new B.bBd(w,b5),A.f3(b7,b7,b7,b7,b7,b7,b7,b7,b7,C.a_,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7))],d),b7))
+a4.push(new A.hf(C.ab,8,0,C.ad,A.b([A.b1(D.c6I,new B.bBc(w,b5),A.cb(C.U,b7,b7,b7,b7,b7,b7)),A.fc(D.c7R,new B.bBd(w,b5),A.f3(b7,b7,b7,b7,b7,b7,b7,b7,b7,C.a_,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7))],d),b7))
 e.push(new A.c2(C.aT,b7,b7,C.b2,new A.J(C.aw,A.P(a4,C.X,C.t,C.u,0,C.y),b7),b7))}C.i.H(f,e)}if(J.e(q.h(0,d2),!0)&&s.gc5(p)){e=A.b([new A.c7("Leave days to sell ("+n.length+" open)",b7,b7)],d)
 for(s=s.gO(p);s.p();){a3=s.gF()
 a4=A.j(A.f(a3.h(0,c1))+" \xb7 "+A.f(a3.h(0,d1))+" day(s) \xb7 "+A.f(a3.h(0,"year")),b7,b7,b7,b7,C.aH,b7,b7,b7)
@@ -1565,7 +1565,7 @@ else{a6=J.e(a3.h(0,d5),d6)?"Sold":"Not sold"
 a7=J.e(a3.h(0,d5),d6)?C.U:C.aJ
 a6=new A.br(a6,a7,J.e(a3.h(0,d5),d6)?C.ak:C.e7,b7)
 a3=a6}e.push(A.aK(!1,C.a1,b7,b7,!0,b7,b7,b7,!0,b7,b7,b7,b7,b7,b7,b7,b7,!1,b7,b7,b7,b7,b7,a5,b7,a4,b7,a3,b7))}C.i.H(f,e)}f.push(new A.c7("Leave days "+w.d,b7,b7))
-if(J.fn(e1[3]))f.push(D.c0I)
+if(J.fn(e1[3]))f.push(D.c0E)
 for(s=J.bf(e1[3]);s.p();){e=s.gF()
 a3=J.e(e.h(0,d7),!0)?C.ec:F.pj
 a3=A.bg(a3,J.e(e.h(0,d7),!0)?C.W:C.aJ,b7,20)
@@ -1579,7 +1579,7 @@ e=e.h(0,d8)
 e=J.Ds(e==null?1:e,0)?C.a_:C.U
 f.push(A.aK(!1,C.a1,!0,b7,!0,b7,b7,b7,!0,b7,a3,b7,b7,b7,b7,b7,b7,!1,b7,b7,b7,b7,b7,a5,b7,a4,b7,A.j(a6,b7,b7,b7,b7,new A.H(!0,e,b7,b7,b7,b7,b7,C.al,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7,b7),b7,b7,b7),b7))}f.push(new A.c7("Holidays and locked days ("+J.cl(e1[4])+")",b7,b7))
 for(e1=J.bf(e1[4]);e1.p();){s=e1.gF()
-e=J.e(s.h(0,d7),!0)?F.m3:D.Fh
+e=J.e(s.h(0,d7),!0)?F.m3:D.Fi
 e=A.bg(e,J.e(s.h(0,d7),!0)?C.a_:C.W,b7,b7)
 a3=A.j(A.as(s.h(0,"day"))+" \xb7 "+A.f(s.h(0,c1)),b7,b7,b7,b7,b7,b7,b7,b7)
 f.push(A.aK(!1,C.a1,!0,b7,!0,b7,b7,b7,!0,b7,e,b7,b7,b7,b7,b7,b7,!1,b7,b7,b7,b7,b7,A.j(J.e(s.h(0,d7),!0)?"Locked: no leave this day":"Holiday (not counted as a leave day)",b7,b7,b7,b7,b7,b7,b7,b7),b7,a3,b7,A.cE(b7,b7,b7,D.xl,b7,b7,new B.bBf(e3,s,e5),b7,b7,b7,b7,b7),b7))}f.push(new A.c7("Leave history ("+j.length+")",b7,b7))
@@ -1592,32 +1592,32 @@ a3=A.as(b5.h(0,"to_day"))
 a4=b5.h(0,d9)==null?"":" \xb7 "+A.f(b5.h(0,d9))
 a5=b5.h(0,c8)==null?"":" \xb7 entered by "+A.f(b5.h(0,c8))
 a5=A.j(e+" \u2013 "+a3+a4+a5,b7,b7,b7,b7,b7,b7,b7,b7)
-switch(b5.h(0,d5)){case"approved":e=D.WB
+switch(b5.h(0,d5)){case"approved":e=D.WC
 break
-case"declined":e=D.WC
+case"declined":e=D.WD
 break
 default:e=C.kX
 break}f.push(A.aK(!1,C.a1,!0,b7,!0,b7,b7,b7,!0,b7,b7,b7,b7,b7,b7,b7,b7,!1,b7,b7,b7,b7,b7,a5,b7,s,b7,e,b7))}e1=A.bb(f,b7,C.aK,b7,C.R,!1)
-s=A.b([D.c41,C.S],d)
-for(f=D.S0.gct(),f=f.gO(f);f.p();){e=f.gF()
+s=A.b([D.c3Y,C.S],d)
+for(f=D.S1.gct(),f=f.gO(f);f.p();){e=f.gF()
 a3=r===e.a
 a4=a3?C.ak:b7
-a5=A.bg(a3?K.FJ:C.po,C.W,b7,b7)
+a5=A.bg(a3?K.FK:C.po,C.W,b7,b7)
 a6=e.b
 a7=A.j(a6.a,b7,b7,b7,b7,C.a3,b7,b7,b7)
 s.push(new A.c2(a4,b7,b7,C.b2,A.aK(!1,b7,b7,b7,!0,b7,b7,b7,!0,b7,a5,b7,b7,b7,b7,b7,new B.bBg(w,e3,e,e5),!1,b7,b7,b7,b7,b7,A.j(a6.b,b7,b7,b7,b7,b7,b7,b7,b7),b7,a7,b7,b7,b7),b7))}s.push(D.bXx)
 f=q.h(0,e0)
 s.push(A.j("Unpaid bookings are released after "+A.f(f==null?6:f)+" hour(s). The guest is told when the time is over.",b7,b7,b7,b7,b7,b7,b7,b7))
 f=A.b([],d)
-for(a0=0;a0<7;++a0){b6=D.b3K[a0]
+for(a0=0;a0<7;++a0){b6=D.b3N[a0]
 e=A.j(""+b6+" h",b7,b7,b7,b7,b7,b7,b7,b7)
 a3=q.h(0,e0)
-f.push(A.cL(b7,e,b7,new B.bBh(w,e3,b6,e5),J.e(a3==null?6:a3,b6),b7,b7))}s.push(A.bw(C.ab,f,C.ad,0,6))
+f.push(A.cL(b7,e,b7,new B.bBh(w,e3,b6,e5),J.e(a3==null?6:a3,b6),b7,b7))}s.push(A.bx(C.ab,f,C.ad,0,6))
 s.push(D.bXp)
-s.push(A.fP(C.a1,b7,new B.bBi(w,e3,e5),b7,D.c9K,D.cb8,J.e(q.h(0,d2),!0)))
+s.push(A.fP(C.a1,b7,new B.bBi(w,e3,e5),b7,D.c9E,D.cb8,J.e(q.h(0,d2),!0)))
 s.push(C.S)
-s.push(D.c14)
-return A.uP(A.bz(a2,b7,A.wC(A.b([x,o,e1,A.bb(s,b7,C.aK,b7,C.R,!1)],d)),b7,b7),0,4)},
+s.push(D.c4j)
+return A.uP(A.bA(a2,b7,A.wC(A.b([x,o,e1,A.bb(s,b7,C.aK,b7,C.R,!1)],d)),b7,b7),0,4)},
 $S:999}
 B.bAW.prototype={
 $1(d){return J.e(d.h(0,"on_shift"),!0)},
@@ -1848,7 +1848,7 @@ else{p=p.a
 p=A.as(A.aQ(t).N(p))
 o=r.b.b
 o=p+" \u2013 "+A.as(A.aQ(t).N(o))
-p=o}return new A.J(new A.ab(20,20,20,s.f.d+20),A.du(A.P(A.b([D.caW,C.S,q,C.S,A.ca(D.xj,A.j(p,u,u,u,u,u,u,u,u),new B.blc(r,d,e),u),A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),this.b,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,500,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u),A.b1(D.c34,new B.bld(d),u)],y.p),C.aa,C.t,C.a4,0,C.y),u,C.A,u,u,u,C.R),u)},
+p=o}return new A.J(new A.ab(20,20,20,s.f.d+20),A.du(A.P(A.b([D.caV,C.S,q,C.S,A.ca(D.xj,A.j(p,u,u,u,u,u,u,u,u),new B.blc(r,d,e),u),A.ap(u,C.N,!1,u,!0,C.D,u,A.ar(),this.b,u,u,u,u,u,2,A.aq(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.z("Reason"),!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.A,!0,u,!0,u,!1,u,C.P,u,u,u,u,u,u,u,500,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.J,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.I,u,C.O,u,u,u,u),A.b1(D.c30,new B.bld(d),u)],y.p),C.aa,C.t,C.a4,0,C.y),u,C.A,u,u,u,C.R),u)},
 $S:23}
 B.blb.prototype={
 $1(d){return this.b.$1(new B.bla(this.a,d))},
@@ -1885,7 +1885,7 @@ $0(){return this.a.d=new A.bL()},
 $S:0}
 B.blk.prototype={
 $1(d){var x=null,w=y.p,v=A.P(A.b([A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.a,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("How many days?"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,C.b7,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.b,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Amount you ask (optional)"),!0,!0,!1,x,x,x,x,x,"N$ ",x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,C.b7,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x),A.ap(x,C.N,!1,x,!0,C.D,x,A.ar(),this.c,x,x,x,x,x,2,A.aq(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,A.z("Message (optional)"),!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),C.A,!0,x,!0,x,!1,x,C.P,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,x,x,x,x,!1,x,x,!1,x,!0,x,C.J,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.I,x,C.O,x,x,x,x)],w),C.B,C.t,C.a4,0,C.y)
-return A.cg(A.b([A.b0(C.aX,x,x,new B.bli(d),x,x),A.b1(C.fS,new B.blj(d),x)],w),x,v,x,D.ZJ)},
+return A.cg(A.b([A.b0(C.aX,x,x,new B.bli(d),x,x),A.b1(C.fS,new B.blj(d),x)],w),x,v,x,D.ZK)},
 $S:7}
 B.bli.prototype={
 $0(){A.K(this.a,!1).U(!1)
@@ -1956,19 +1956,19 @@ $3(d,a0,a1){var x,w,v,u,t,s,r,q,p,o,n,m=null,l="days",k="offered_nad",j="status"
 f=J.d1(g[1],new B.blr())
 x=A.O(f,f.$ti.i("A.E"))
 f=y.p
-w=A.bO(A.b([D.ahl],f),m,m,A.HE(m,m,!1,m,m,m,m,A.b([A.m1("My tasks ("+e.length+")"),D.cbs],f)),m,m,m,m,m,D.caG,m,m)
-if(g[0]==null)g=D.abb
+w=A.bO(A.b([D.ahi],f),m,m,A.HE(m,m,!1,m,m,m,m,A.b([A.m1("My tasks ("+e.length+")"),D.cbs],f)),m,m,m,m,m,D.caF,m,m)
+if(g[0]==null)g=D.aba
 else{v=A.b([],f)
-if(e.length===0)v.push(D.c3X)
+if(e.length===0)v.push(D.c3T)
 for(u=e.length,t=0;t<e.length;e.length===u||(0,A.G)(e),++t)v.push(new B.HJ(e[t],!1,a1,m))
 u=x.length
 if(u!==0)v.push(new A.c7("Done ("+u+")",m,m))
 for(u=x.length,t=0;t<x.length;x.length===u||(0,A.G)(x),++t)v.push(new B.HJ(x[t],!1,a1,m))
 v=A.bb(v,m,C.aK,m,C.R,!1)
 u=this.a
-s=A.b([A.cV(D.afw,D.c2r,u.gav8(),m)],f)
+s=A.b([A.cV(D.afw,D.c2l,u.gav8(),m)],f)
 r=g[4].a
-if(J.e(r==null?m:r.h(0,"leave_sale"),!0)){u=A.b([C.S,A.ca(D.afu,D.ZJ,u.gaPu(),m)],f)
+if(J.e(r==null?m:r.h(0,"leave_sale"),!0)){u=A.b([C.S,A.ca(D.afu,D.ZK,u.gaPu(),m)],f)
 for(r=J.bf(g[4].b);r.p();){q=r.gF()
 p=A.f(q.h(0,l))
 if(q.h(0,k)==null)o=""
@@ -1976,8 +1976,8 @@ else{o=q.h(0,k)
 n=A.aO("#,##0")
 o=" \xb7 offer "+("N$ "+n.N(A.ac(o==null?0:o)))}o=A.j("Sell "+p+" day(s)"+o,m,m,m,m,m,m,m,m)
 p=A.j(J.e(q.h(0,j),"offered")?"Your manager made an offer":q.h(0,j),m,m,m,m,m,m,m,m)
-u.push(A.aK(!1,C.a1,!0,m,!0,m,m,m,!0,m,m,m,m,m,m,m,m,!1,m,m,m,m,m,p,m,o,m,J.e(q.h(0,j),"offered")?new A.hf(C.ab,0,0,C.ad,A.b([A.b0(F.np,m,m,new B.bls(d,q,a1),m,m),A.b0(C.ZK,m,m,new B.blt(d,q,a1),m,m)],f),m):m,m))}C.i.H(s,u)}s.push(new A.c7("My leave days "+A.aj(new A.am(Date.now(),0,!1)),m,m))
-if(J.fn(g[3]))s.push(D.c7w)
+u.push(A.aK(!1,C.a1,!0,m,!0,m,m,m,!0,m,m,m,m,m,m,m,m,!1,m,m,m,m,m,p,m,o,m,J.e(q.h(0,j),"offered")?new A.hf(C.ab,0,0,C.ad,A.b([A.b0(F.np,m,m,new B.bls(d,q,a1),m,m),A.b0(C.ZL,m,m,new B.blt(d,q,a1),m,m)],f),m):m,m))}C.i.H(s,u)}s.push(new A.c7("My leave days "+A.aj(new A.am(Date.now(),0,!1)),m,m))
+if(J.fn(g[3]))s.push(D.c7q)
 for(u=J.bf(g[3]);u.p();){r=u.gF()
 q=D.hV.h(0,r.h(0,i))
 q=A.j(q==null?r.h(0,i):q,m,m,m,m,C.aH,m,m,m)
@@ -1992,12 +1992,12 @@ p=A.as(u.h(0,"to_day"))
 o=u.h(0,"note")==null?"":" \xb7 "+A.f(u.h(0,"note"))
 o=A.j(q+" \u2013 "+p+o,m,m,m,m,m,m,m,m)
 if(J.e(u.h(0,j),"requested"))u=A.b0(C.tj,m,m,new B.blu(d,u,a1),m,m)
-else switch(u.h(0,j)){case"approved":u=D.WB
+else switch(u.h(0,j)){case"approved":u=D.WC
 break
-case"declined":u=D.WC
+case"declined":u=D.WD
 break
 default:u=C.kX
-break}s.push(A.aK(!1,C.a1,!0,m,!0,m,m,m,!0,m,m,m,m,m,m,m,m,!1,m,m,m,m,m,o,m,r,m,u,m))}g=A.wC(A.b([v,A.bb(s,m,C.aK,m,C.R,!1)],f))}return A.uP(A.bz(w,m,g,m,m),0,2)},
+break}s.push(A.aK(!1,C.a1,!0,m,!0,m,m,m,!0,m,m,m,m,m,m,m,m,!1,m,m,m,m,m,o,m,r,m,u,m))}g=A.wC(A.b([v,A.bb(s,m,C.aK,m,C.R,!1)],f))}return A.uP(A.bA(w,m,g,m,m),0,2)},
 $S:1002}
 B.blq.prototype={
 $1(d){return J.e(d.h(0,"status"),"open")||J.e(d.h(0,"status"),"working")},
@@ -2051,7 +2051,7 @@ $S:12}
 B.bBA.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p=this,o=null,n=A.aC(d,o,y.w).w,m=p.b,l=m==null,k=y.p
 m=A.b([A.j(l?"Add an employee":"Role and access \xb7 "+A.f(m.h(0,"name")),o,o,o,o,C.bO,o,o,o),C.b_],k)
-if(l)m.push(D.c2m)
+if(l)m.push(D.c79)
 m.push(C.ar)
 m.push(A.ap(o,C.N,!1,o,!0,C.D,o,A.ar(),p.c,o,o,o,o,o,2,A.aq(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.z("Name"),!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),C.A,!0,o,!0,l,!1,o,C.P,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.J,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.I,o,C.O,o,o,o,o))
 m.push(C.ai)
@@ -2060,15 +2060,15 @@ m.push(A.ap(o,C.N,!1,o,!0,C.D,o,A.ar(),p.d,o,o,o,o,o,2,A.aq(o,o,o,o,o,o,o,o,!0,o
 m.push(C.ai)
 x=A.z("Job title (optional)")
 m.push(A.ap(o,C.N,!1,o,!0,C.D,o,A.ar(),p.e,o,o,o,o,o,2,A.aq(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.z("e.g. Head cleaner, Night guard, Cook"),o,o,o,o,o,o,o,o,x,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),C.A,!0,o,!0,o,!1,o,C.P,o,o,o,o,o,o,o,60,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.J,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.I,o,C.O,o,o,o,o))
-m.push(D.c5l)
-for(x=D.Ss.gct(),x=x.gO(x),w=p.a,v=y.N;x.p();){u=x.gF()
+m.push(D.c5c)
+for(x=D.St.gct(),x=x.gO(x),w=p.a,v=y.N;x.p();){u=x.gF()
 t=u.a
 s=w.b
 u=u.b
 r=A.bg(u.b,C.W,o,o)
 q=A.j(u.a,o,o,o,o,C.aH,o,o,o)
-m.push(A.w0(C.a1,o,s,new B.bBw(w,e),r,A.j(u.c,o,o,o,o,C.da,o,o,o),q,t,v))}if(w.b==="other"){k=A.b([A.fP(C.a1,o,new B.bBx(w,e),o,o,D.c1C,w.a)],k)
-if(!w.a)for(x=D.Sl.gct(),x=x.gO(x),w=p.f;x.p();){v=x.gF()
+m.push(A.w0(C.a1,o,s,new B.bBw(w,e),r,A.j(u.c,o,o,o,o,C.da,o,o,o),q,t,v))}if(w.b==="other"){k=A.b([A.fP(C.a1,o,new B.bBx(w,e),o,o,D.c1B,w.a)],k)
+if(!w.a)for(x=D.Sm.gct(),x=x.gO(x),w=p.f;x.p();){v=x.gF()
 u=w.n(0,v.a)
 k.push(A.auY(C.a1,new B.bBy(e,w,v),A.j(v.b,o,o,o,o,o,o,o,o),u))}C.i.H(m,k)}m.push(C.ar)
 m.push(A.b1(A.j(l?"Add and send invite":"Save",o,o,o,o,o,o,o,o),new B.bBz(d),o))
@@ -2145,27 +2145,27 @@ $0(){return B.asA(this.a.a.c)},
 $S:13}
 B.bBL.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p,o=null,n="status",m="job_title",l=J.aJ(e)
-if(l.gY(e))return D.aaJ
+if(l.gY(e))return D.aaI
 x=y.p
 w=A.b([],x)
 for(l=l.gO(e),v=this.a,u=this.b;l.p();){t=l.gF()
 s=A.j(t.h(0,"name"),o,o,o,o,C.bM,o,o,o)
-r=J.e(t.h(0,n),"active")?D.bS2:D.bS5
+r=J.e(t.h(0,n),"active")?D.bS1:D.bS4
 r=A.ao(A.b([new A.cH(1,C.aU,s,o),r],x),C.B,C.t,C.u,0,o)
 s=t.h(0,m)==null?"":A.f(t.h(0,m))+" \xb7 "
 q=A.f(t.h(0,"phone"))
-p=D.Ss.h(0,t.h(0,"role"))
+p=D.St.h(0,t.h(0,"role"))
 p=p==null?o:p.a
 if(p==null)p=J.e(t.h(0,"is_manager"),!0)?"Manager":"Receptionist"
 p=A.b([r,A.j(s+q+" \xb7 "+p,o,o,o,o,C.a9,o,o,o)],x)
 if(J.e(t.h(0,n),"invited"))p.push(A.j("Code: "+A.f(t.h(0,"invite_code")),o,o,o,o,C.a3,o,o,o))
 p.push(C.S)
 s=A.b([],x)
-if(J.e(t.h(0,n),"invited"))s.push(A.dj(C.eq,D.c1A,new B.bBG(v,t),o))
-s.push(A.dj(D.G6,D.c32,new B.bBH(v,t),o))
+if(J.e(t.h(0,n),"invited"))s.push(A.dj(C.eq,D.c1z,new B.bBG(v,t),o))
+s.push(A.dj(D.G7,D.c2Z,new B.bBH(v,t),o))
 s.push(A.dj(D.ag8,C.tk,new B.bBI(u,t,f),A.la(o,o,o,o,o,o,o,o,o,C.a_,o,o,o,o,o,o,o,o,o,o)))
 p.push(new A.hf(C.ab,8,0,C.ad,s,o))
-w.push(new A.J(C.b2,new A.c2(o,o,o,o,new A.J(C.aw,A.P(p,C.X,C.t,C.u,0,C.y),o),o),o))}return A.bb(w,o,D.Ej,o,C.R,!1)},
+w.push(new A.J(C.b2,new A.c2(o,o,o,o,new A.J(C.aw,A.P(p,C.X,C.t,C.u,0,C.y),o),o),o))}return A.bb(w,o,D.Ek,o,C.R,!1)},
 $S:80}
 B.bBG.prototype={
 $0(){var x=this.b
@@ -2194,7 +2194,7 @@ $0(){return B.bXs(this.a.h(0,"id"),A.I(["status","removed"],y.N,y.z))},
 $S:1}
 B.bMI.prototype={
 $1(d){var x=null
-return new E.Ar(D.a9z,E.bA(d,E.dx(x,this.a,x,x,x,x,x,x,x,G.b5,x,x,13,x,G.bb,x,!0,x,x,x,x),x,x))},
+return new E.Ar(D.a9z,E.bw(d,E.dx(x,this.a,x,x,x,x,x,x,x,G.b5,x,x,13,x,G.bb,x,!0,x,x,x,x),x,x))},
 $S:z+5}
 B.bML.prototype={
 $1(d){var x=A.I([1,G.eC],y.S,y.U)
@@ -2211,8 +2211,8 @@ $1(d){var x=A.f(d.a),w=A.ac(d.b)
 return x+": "+("N$ "+A.aO("#,##0.00").N(w))},
 $S:138}
 B.bMH.prototype={
-$1(a4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="#,##0.00",d="commission",a0="count",a1="avg_minutes",a2=g.a,a3=E.bA(A.f(a2.h(0,"place")),E.dx(f,f,f,f,f,f,f,f,f,G.b5,f,f,20,f,G.bb,f,!0,f,f,f,f),f,f)
-a2=E.bA(g.b+" report \xb7 "+E.mf(a2.h(0,"from"))+" to "+E.mf(a2.h(0,"to"))+" \xb7 "+g.c+" rooms",f,f,f)
+$1(a4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="#,##0.00",d="commission",a0="count",a1="avg_minutes",a2=g.a,a3=E.bw(A.f(a2.h(0,"place")),E.dx(f,f,f,f,f,f,f,f,f,G.b5,f,f,20,f,G.bb,f,!0,f,f,f,f),f,f)
+a2=E.bw(g.b+" report \xb7 "+E.mf(a2.h(0,"from"))+" to "+E.mf(a2.h(0,"to"))+" \xb7 "+g.c+" rooms",f,f,f)
 x=g.d
 w=x.$1("Bookings and rooms")
 v=g.e
@@ -2247,7 +2247,7 @@ t=A.ac(t==null?0:t)
 t=A.b([r,l,j,m,k,A.b(["Guests still owe (today)","N$ "+A.aO(e).N(t)],q)],p)
 r=n.h(0,d)
 if(A.ac(r==null?0:r)>0){r=A.ac(n.h(0,d))
-t.push(A.b(["Commission to NamStay","N$ "+A.aO(e).N(r)],q))}t=v.$1(t)
+t.push(A.b(["Commission to NamCheckin","N$ "+A.aO(e).N(r)],q))}t=v.$1(t)
 r=x.$1("Guests")
 o=g.as
 n=o.h(0,a0)
@@ -2273,14 +2273,14 @@ m=m.h(0,"cost")
 m=A.ac(m==null?0:m)
 x=A.b([a3,a2,w,u,s,t,r,o,n,v.$1(A.b([l,k,A.b(["Cost","N$ "+A.aO(e).N(m)],q)],p)),x.$1("Team")],y.o)
 a2=g.ch
-if(a2.length===0)x.push(E.bA("No employees.",f,f,f))
+if(a2.length===0)x.push(E.bw("No employees.",f,f,f))
 else{a3=A.b([],y.t)
 for(w=a2.length,i=0;i<a2.length;a2.length===w||(0,A.G)(a2),++i){h=a2[i]
 v=A.f(h.h(0,"name"))
 u=h.h(0,"job")==null?"":" ("+A.f(h.h(0,"job"))+")"
 a3.push([v+u,A.f(h.h(0,"hours")),A.f(h.h(0,"tasks_done")),A.f(h.h(0,"leave_days"))])}a2=E.dx(f,f,f,f,f,f,f,f,f,G.b5,f,f,f,f,G.bb,f,!0,f,f,f,f)
 x.push(E.tt(N.BN(K.hZ),f,f,a3,1,a2,["Employee","Hours worked","Tasks done","Leave days"]))}x.push(new E.dR(f,20,f))
-x.push(E.bA("Made with NamStay on "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1)),Q.a_N,f,f))
+x.push(E.bw("Made with NamCheckin on "+A.aQ("d MMM yyyy HH:mm").N(new A.am(Date.now(),0,!1)),Q.AP,f,f))
 return x},
 $S:z+7};(function installTearOffs(){var x=a.installInstanceTearOff,w=a._instance_0u
 x(B.WH.prototype,"gaO6",0,0,null,["$1$reset","$0"],["t9","aO7"],1,0,0)
@@ -2300,119 +2300,119 @@ return{U:x("ul"),n:x("e2<h>"),l:x("c<h,h>"),r:x("eK<h>"),R:x("A<@>"),i:x("F<e2<h
 D.a9u=new A.ab(0,12,0,6)
 D.a9z=new E.kK(0,14,0,6)
 D.a9J=new A.ab(10,8,10,8)
-D.Ej=new A.ab(16,8,16,90)
-D.aaJ=new A.cq(C.fF,"Add your employees: managers, receptionists, cleaners, security, kitchen. Each one sees only their own work.",null,null)
-D.abb=new A.cq(C.fF,"You are not on the team of this place.",null,null)
+D.Ek=new A.ab(16,8,16,90)
+D.aaI=new A.cq(C.fF,"Add your employees: managers, receptionists, cleaners, security, kitchen. Each one sees only their own work.",null,null)
+D.aba=new A.cq(C.fF,"You are not on the team of this place.",null,null)
 D.acz=new A.a1(57584,"MaterialIcons",!1)
-D.Fh=new A.a1(57673,"MaterialIcons",!1)
+D.Fi=new A.a1(57673,"MaterialIcons",!1)
 D.adf=new A.a1(58572,"MaterialIcons",!1)
 D.ps=new A.a1(58736,"MaterialIcons",!1)
-D.FO=new A.a1(58908,"MaterialIcons",!1)
+D.FP=new A.a1(58908,"MaterialIcons",!1)
 D.adv=new A.a1(58886,"MaterialIcons",!1)
 D.aev=new A.a6(D.adv,18,null,null,null)
 D.x6=new A.a1(59011,"MaterialIcons",!1)
-D.G6=new A.a6(D.x6,null,null,null,null)
-D.af9=new A.a6(D.FO,null,null,null,null)
+D.G7=new A.a6(D.x6,null,null,null,null)
+D.af9=new A.a6(D.FP,null,null,null,null)
 D.acr=new A.a1(57435,"MaterialIcons",!1)
 D.afe=new A.a6(D.acr,null,null,null,null)
 D.afu=new A.a6(D.ps,null,null,null,null)
-D.afw=new A.a6(C.Fc,null,null,null,null)
+D.afw=new A.a6(C.Fd,null,null,null,null)
 D.afK=new A.a6(F.ph,48,C.W,null,null)
-D.ag7=new A.a6(D.Fh,null,null,null,null)
-D.ag8=new A.a6(F.FE,null,null,null,null)
-D.agd=new A.a6(L.FG,18,null,null,null)
+D.ag7=new A.a6(D.Fi,null,null,null,null)
+D.ag8=new A.a6(F.FF,null,null,null,null)
+D.agd=new A.a6(L.FH,18,null,null,null)
 D.xj=new A.a6(F.pb,null,null,null,null)
 D.xk=new A.a6(H.hi,null,null,null,null)
 D.xl=new A.a6(C.m4,null,null,null,null)
-D.ahl=new A.hx("My work","Tasks your manager gave you, and your leave days.",null)
-D.ahp=new A.hx("Team management","Team: who is working now and what they are doing. Tasks: give work and follow it (to do, doing, done). Leave: days off and holidays. Front desk: how your team uses the app. The buttons at the top open Reports and History.",null)
-D.ZD=new A.p("Download PDF",null,null,null,null,null)
-D.ahh=new A.hx("History","Everything that happened at your guesthouse: who did it and when. Use it to check what happened, for example who confirmed a payment or who cleaned a room. History older than 6 months is deleted.",null)
-D.b1n=x([D.ahh],y.p)
-D.ahr=new A.hx("Reports",'A summary of everything at your guesthouse: bookings, money in and out, profit, guests, complaints, repairs and your team. Choose day, week, month or year, then press "Download PDF" to save or share it.',null)
-D.b3p=x([D.ahr],y.p)
-D.b3K=x([1,2,3,6,12,24,48],A.a9("F<x>"))
+D.ahi=new A.hx("My work","Tasks your manager gave you, and your leave days.",null)
+D.ahm=new A.hx("Team management","Team: who is working now and what they are doing. Tasks: give work and follow it (to do, doing, done). Leave: days off and holidays. Front desk: how your team uses the app. The buttons at the top open Reports and History.",null)
+D.ZE=new A.p("Download PDF",null,null,null,null,null)
+D.ahf=new A.hx("History","Everything that happened at your guesthouse: who did it and when. Use it to check what happened, for example who confirmed a payment or who cleaned a room. History older than 6 months is deleted.",null)
+D.b1p=x([D.ahf],y.p)
+D.ahq=new A.hx("Reports",'A summary of everything at your guesthouse: bookings, money in and out, profit, guests, complaints, repairs and your team. Choose day, week, month or year, then press "Download PDF" to save or share it.',null)
+D.b3t=x([D.ahq],y.p)
+D.b3N=x([1,2,3,6,12,24,48],A.a9("F<x>"))
 D.bME={own_devices:0,shared_desk:1,supervisor:2}
-D.bUT=new A.a_("Each employee uses their own phone or tablet","Every employee has a NamStay account and logs in on their own phone, tablet or the front-desk computer. They start their shift, see their tasks and ask for leave themselves.")
+D.bU0=new A.a_("Each employee uses their own phone or tablet","Every employee has a NamCheckin account and logs in on their own phone, tablet or the front-desk computer. They start their shift, see their tasks and ask for leave themselves.")
 D.bTK=new A.a_("One shared front-desk computer or tablet","The front-desk device stays logged in with the manager's account. Employees work on it; the manager starts and ends their shifts and marks tasks done for them. Employees can still have the app on their phone.")
 D.bUc=new A.a_("The supervisor enters everything for the team","Good for staff who do not use smartphones. The supervisor or manager uses the app and records shifts, tasks and leave for each employee.")
-D.S0=new A.c(D.bME,[D.bUT,D.bTK,D.bUc],A.a9("c<h,+(h,h)>"))
+D.S1=new A.c(D.bME,[D.bU0,D.bTK,D.bUc],A.a9("c<h,+(h,h)>"))
 D.bmq=new A.cI([null,"Everything","bookings","Bookings","money","Money","rooms","Rooms & repairs","guests","Guests","team","Team","place","Place & menu"],A.a9("cI<h?,h>"))
 D.bMB={day:0,week:1,month:2,year:3}
-D.S8=new A.c(D.bMB,["Daily","Weekly","Monthly","Yearly"],y.l)
+D.S9=new A.c(D.bMB,["Daily","Weekly","Monthly","Yearly"],y.l)
 D.bN0={annual:0,sick:1,family:2,maternity:3,study:4,unpaid:5,other:6}
 D.hV=new A.c(D.bN0,["Annual leave","Sick leave","Family responsibility","Maternity leave","Study leave","Unpaid leave","Other"],y.l)
 D.bNe={rooms:0,bookings:1,walkins:2,cash:3,proofs:4,checkin:5}
-D.Sl=new A.c(D.bNe,["See the room board","See bookings","Book walk-in guests","Record money received","Accept proofs of payment","Check guests in and out, cleaning"],y.l)
-D.bVV=new A.bq("Manager",F.Fy,"Runs the guesthouse: front desk, team, reports, guest feedback. Not your money or bank details.")
+D.Sm=new A.c(D.bNe,["See the room board","See bookings","Book walk-in guests","Record money received","Accept proofs of payment","Check guests in and out, cleaning"],y.l)
+D.bVW=new A.bq("Manager",F.Fz,"Runs the guesthouse: front desk, team, reports, guest feedback. Not your money or bank details.")
 D.bWc=new A.bq("Receptionist",C.hR,"Front desk: bookings, walk-ins, book in and out, payments, cleaning lists.")
-D.bVW=new A.bq("Cleaner / housekeeper",C.fa,'Only the rooms to clean and "clean my room" requests. Marks rooms clean.')
+D.bVX=new A.bq("Cleaner / housekeeper",C.fa,'Only the rooms to clean and "clean my room" requests. Marks rooms clean.')
 D.adr=new A.a1(58729,"MaterialIcons",!1)
 D.bVA=new A.bq("Security / gate",D.adr,"Guests on the way and at the gate (alarm). Lets guests in and tells reception.")
-D.bW3=new A.bq("Kitchen / restaurant / shop",C.pq,"Only guest orders: breakfast, restaurant and shop. Marks them ready.")
+D.bW4=new A.bq("Kitchen / restaurant / shop",C.pq,"Only guest orders: breakfast, restaurant and shop. Marks them ready.")
 D.bVS=new A.bq("Maintenance",M.km,'Only repairs and "something not working" reports from guests.')
 D.bWe=new A.bq("Other (choose what they can do)",D.x6,"You tick exactly what this person may do.")
-D.Ss=new A.c(C.SJ,[D.bVV,D.bWc,D.bVW,D.bVA,D.bW3,D.bVS,D.bWe],A.a9("c<h,+(h,a1,h)>"))
-D.bRU=new A.br("Working",C.M,C.W,null)
-D.bRX=new A.br("On leave",C.ax,C.aT,null)
-D.bS2=new A.br("Joined",C.U,C.ak,null)
-D.bS5=new A.br("Invited",C.ax,C.aT,null)
-D.bS6=new A.br("To do",C.ax,C.aT,null)
-D.bSl=new A.br("Off",C.aJ,C.e7,null)
-D.WB=new A.br("Approved",C.U,C.ak,null)
-D.WC=new A.br("Not approved",C.a_,C.b4,null)
+D.St=new A.c(C.SK,[D.bVW,D.bWc,D.bVX,D.bVA,D.bW4,D.bVS,D.bWe],A.a9("c<h,+(h,a1,h)>"))
+D.bRT=new A.br("Working",C.M,C.W,null)
+D.bRW=new A.br("On leave",C.ax,C.aT,null)
+D.bS1=new A.br("Joined",C.U,C.ak,null)
+D.bS4=new A.br("Invited",C.ax,C.aT,null)
+D.bS5=new A.br("To do",C.ax,C.aT,null)
+D.bSk=new A.br("Off",C.aJ,C.e7,null)
+D.WC=new A.br("Approved",C.U,C.ak,null)
+D.WD=new A.br("Not approved",C.a_,C.b4,null)
 D.bSu=new A.br("On shift",C.U,C.ak,null)
 D.bXp=new A.c7("Leave",null,null)
 D.bXx=new A.c7("Booking rules",null,null)
-D.c0I=new A.p('No leave days set yet. Tap "Set leave days".',C.a9,null,null,null,null)
-D.c0V=new A.p("Team (employees)",null,null,null,null,null)
-D.c12=new A.p("Lock: no leave on this day",null,null,null,null,null)
-D.c14=new A.p("In every mode the manager can start and end shifts, give tasks and record leave for an employee. NamStay works on a computer browser, a tablet or a phone.",C.at,null,null,null,null)
-D.c1z=new A.p("Give a task",null,null,null,null,null)
-D.c1A=new A.p("Send invite again",null,null,null,null,null)
-D.c1C=new A.p("Full front-desk access",null,null,null,null,null)
-D.c2m=new A.p("They get a WhatsApp message. If they already use NamStay (even as a guest), the invite also appears in their app.",C.at,null,null,null,null)
-D.c2r=new A.p("Ask for leave",null,null,null,null,null)
-D.c2Y=new A.p("Add employees",null,null,null,null,null)
-D.c32=new A.p("Access",null,null,null,null,null)
-D.c34=new A.p("Send to my manager",null,null,null,null,null)
-D.c3b=new A.p("No employees.",C.a9,null,null,null,null)
-D.c3p=new A.p("History",null,null,null,null,null)
-D.c3F=new A.p("Mark as done",null,null,null,null,null)
-D.c3X=new A.p("No tasks for you right now.",C.a9,null,null,null,null)
-D.c41=new A.p("How does your front desk work? You can change this any time.",C.a9,null,null,null,null)
-D.c4c=new A.p("For busy days. Sick leave is still possible.",null,null,null,null,null)
-D.ZJ=new A.p("Sell annual leave days",null,null,null,null,null)
-D.c4z=new A.p("Team management",null,null,null,null,null)
-D.c4A=new A.p("What changed",null,null,null,null,null)
-D.c4E=new A.p("Record leave for an employee",C.dr,null,null,null,null)
-D.c5_=new A.p("Set leave days",null,null,null,null,null)
-D.ZN=new A.p("Start",null,null,null,null,null)
-D.c59=new A.p('Tip: open a guest complaint and tap "Give to employee" to turn it into a task.',C.at,null,null,null,null)
-D.c5c=new A.p("Add employee",null,null,null,null,null)
-D.c5h=new A.p("Start shift",null,null,null,null,null)
-D.c5l=new A.p("Role",C.a3,null,null,null,null)
-D.c5K=new A.p("Lock these days",null,null,null,null,null)
-D.c5Q=new A.p("Cancel task",null,null,null,null,null)
-D.c5X=new A.p("The employee cannot take more than this.",null,null,null,null,null)
-D.c6A=new A.p("Accept asked amount",null,null,null,null,null)
-D.c6T=new A.p("Add your managers, receptionists, cleaners and security. Each one uses NamStay on their own phone.",C.a9,C.aY,null,null,null)
-D.c6U=new A.p("Approve",null,null,null,null,null)
-D.c75=new A.p("Record leave",null,null,null,null,null)
-D.c7d=new A.p("End shift",null,null,null,null,null)
-D.c7w=new A.p("Your manager has not set your leave days yet.",C.a9,null,null,null,null)
-D.c7W=new A.p("Do not approve",null,null,null,null,null)
-D.c8A=new A.p("Record (approved)",null,null,null,null,null)
-D.c9u=new A.p("Last things done",C.hu,null,null,null,null)
-D.c9K=new A.p("Optional. The employee asks, you make an offer, they accept or say no. Sold days count as taken.",null,null,null,null,null)
-D.caG=new A.p("My work",null,null,null,null,null)
-D.caN=new A.p("Reports",null,null,null,null,null)
-D.caW=new A.p("Ask for leave",C.dr,null,null,null,null)
+D.c0E=new A.p('No leave days set yet. Tap "Set leave days".',C.a9,null,null,null,null)
+D.c0S=new A.p("Team (employees)",null,null,null,null,null)
+D.c0Z=new A.p("Lock: no leave on this day",null,null,null,null,null)
+D.c1y=new A.p("Give a task",null,null,null,null,null)
+D.c1z=new A.p("Send invite again",null,null,null,null,null)
+D.c1B=new A.p("Full front-desk access",null,null,null,null,null)
+D.c2l=new A.p("Ask for leave",null,null,null,null,null)
+D.c2V=new A.p("Add employees",null,null,null,null,null)
+D.c2Z=new A.p("Access",null,null,null,null,null)
+D.c30=new A.p("Send to my manager",null,null,null,null,null)
+D.c34=new A.p("No employees.",C.a9,null,null,null,null)
+D.c3l=new A.p("History",null,null,null,null,null)
+D.c3B=new A.p("Mark as done",null,null,null,null,null)
+D.c3T=new A.p("No tasks for you right now.",C.a9,null,null,null,null)
+D.c3Y=new A.p("How does your front desk work? You can change this any time.",C.a9,null,null,null,null)
+D.c47=new A.p("For busy days. Sick leave is still possible.",null,null,null,null,null)
+D.ZK=new A.p("Sell annual leave days",null,null,null,null,null)
+D.c4j=new A.p("In every mode the manager can start and end shifts, give tasks and record leave for an employee. NamCheckin works on a computer browser, a tablet or a phone.",C.at,null,null,null,null)
+D.c4s=new A.p("Team management",null,null,null,null,null)
+D.c4t=new A.p("What changed",null,null,null,null,null)
+D.c4x=new A.p("Record leave for an employee",C.dr,null,null,null,null)
+D.c4H=new A.p("Add your managers, receptionists, cleaners and security. Each one uses NamCheckin on their own phone.",C.a9,C.aY,null,null,null)
+D.c4T=new A.p("Set leave days",null,null,null,null,null)
+D.ZO=new A.p("Start",null,null,null,null,null)
+D.c52=new A.p('Tip: open a guest complaint and tap "Give to employee" to turn it into a task.',C.at,null,null,null,null)
+D.c55=new A.p("Add employee",null,null,null,null,null)
+D.c59=new A.p("Start shift",null,null,null,null,null)
+D.c5c=new A.p("Role",C.a3,null,null,null,null)
+D.c5y=new A.p("Lock these days",null,null,null,null,null)
+D.c5D=new A.p("Cancel task",null,null,null,null,null)
+D.c5L=new A.p("The employee cannot take more than this.",null,null,null,null,null)
+D.c6q=new A.p("Accept asked amount",null,null,null,null,null)
+D.c6I=new A.p("Approve",null,null,null,null,null)
+D.c6V=new A.p("Record leave",null,null,null,null,null)
+D.c72=new A.p("End shift",null,null,null,null,null)
+D.c79=new A.p("They get a WhatsApp message. If they already use NamCheckin (even as a guest), the invite also appears in their app.",C.at,null,null,null,null)
+D.c7q=new A.p("Your manager has not set your leave days yet.",C.a9,null,null,null,null)
+D.c7R=new A.p("Do not approve",null,null,null,null,null)
+D.c8x=new A.p("Record (approved)",null,null,null,null,null)
+D.c9r=new A.p("Last things done",C.hu,null,null,null,null)
+D.c9E=new A.p("Optional. The employee asks, you make an offer, they accept or say no. Sold days count as taken.",null,null,null,null,null)
+D.caF=new A.p("My work",null,null,null,null,null)
+D.caO=new A.p("Reports",null,null,null,null,null)
+D.caV=new A.p("Ask for leave",C.dr,null,null,null,null)
 D.cb2=new A.p("No employees yet",C.ei,null,null,null,null)
 D.cb8=new A.p("Employees may sell annual leave days",null,null,null,null,null)
 D.cb9=new A.p("Holiday / locked day",null,null,null,null,null)
-D.c2s=new A.p("Front desk",null,null,null,null,null)
-D.cbr=new A.qa(null,D.c2s,null)
-D.c81=new A.p("My leave",null,null,null,null,null)
-D.cbs=new A.qa(null,D.c81,null)})()};
-(a=>{a["KObOy2n5ZwyV+ssx45AjGM+/Nf8="]=a.current})($__dart_deferred_initializers__);
+D.c2n=new A.p("Front desk",null,null,null,null,null)
+D.cbr=new A.qa(null,D.c2n,null)
+D.c7X=new A.p("My leave",null,null,null,null,null)
+D.cbs=new A.qa(null,D.c7X,null)})()};
+(a=>{a["/jA0FfYVXJLkOkEqjGJhuYBWQJY="]=a.current})($__dart_deferred_initializers__);

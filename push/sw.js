@@ -4,14 +4,14 @@ self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 
 self.addEventListener('push', (e) => {
   let d = {};
-  try { d = e.data ? e.data.json() : {}; } catch (_) { d = { title: 'NamStay', body: e.data ? e.data.text() : '' }; }
+  try { d = e.data ? e.data.json() : {}; } catch (_) { d = { title: 'NamCheckin', body: e.data ? e.data.text() : '' }; }
   const app = new URL('../', self.registration.scope).href;
   // Guest at the gate: long, strong vibration (like a call) and it stays until someone taps it.
   const gate = (d.tag || '').indexOf('guest_here') === 0;
   // Chats (questions and booking chats), orders and arrivals always come in loud.
   const kind = (d.tag || '').split('-')[0];
   if (['message', 'chat', 'request_order', 'guest_near', 'arrived', 'cancel_request', 'checkout_due'].indexOf(kind) >= 0) d.urgent = true;
-  e.waitUntil(self.registration.showNotification(d.title || 'NamStay', {
+  e.waitUntil(self.registration.showNotification(d.title || 'NamCheckin', {
     body: d.body || '',
     icon: app + 'icons/Icon-192.png',
     badge: app + 'icons/Icon-192.png',

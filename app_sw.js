@@ -1,6 +1,6 @@
 // NamStay app copy kept on the phone / computer, so the app opens fast even on slow internet.
-// Each version (231a3218 is replaced at build time) has its own copy; old copies are removed.
-const V = 'namstay-app-231a3218';
+// Each version (aec17e23 is replaced at build time) has its own copy; old copies are removed.
+const V = 'namstay-app-aec17e23';
 const EXT = 'namstay-ext-1';      // Flutter engine and fonts from Google (never change for the same address)
 const PHOTOS = 'namstay-photos-1'; // guesthouse photos: shown from the saved copy, refreshed in the background
 // Nothing is downloaded twice: files are saved the first time the app itself loads them.
@@ -46,10 +46,9 @@ self.addEventListener('fetch', (e) => {
 
   // The app itself: from the saved copy of this version; anything missing comes from the internet and is saved.
   const nav = req.mode === 'navigate';
-  // App parts loaded later (owner, staff, admin screens; PDF maker) have the same file names in
-  // every version: always take them fresh from the server, never from an old browser copy.
-  const part = url.pathname.endsWith('.part.js');
-  e.respondWith(caches.open(V).then((c) => c.match(nav ? 'index.html' : req, { ignoreSearch: nav }).then((hit) => hit || fetch(req, part ? { cache: 'reload' } : undefined).then((r) => {
+  // The files have the same names in every version: what is not saved yet always comes fresh from the server, never from
+  // an old browser copy. Otherwise somebody who used the app just before a new version could keep a mix of old and new files.
+  e.respondWith(caches.open(V).then((c) => c.match(nav ? 'index.html' : req, { ignoreSearch: nav }).then((hit) => hit || fetch(req, { cache: 'reload' }).then((r) => {
     if (r.ok) c.put(nav ? 'index.html' : req, r.clone());
     return r;
   }).catch(() => Response.error()))));
